@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<workspace>
+  <project>
+    <path>$WS_DIR$\cm0plus_cm4\lqcyt2bl3cm0p.ewp</path>
+  </project>
+  <project>
+    <path>$WS_DIR$\cm4_mc\lqcyt2bl3cm4.ewp</path>
+  </project>
+  <batchBuild>
+    <batchDefinition name="All">
+      <member>lqcyt2bl3cm0p/Debug</member>
+      <member>lqcyt2bl3cm4/Debug</member>
+    </batchDefinition>
+  </batchBuild>
+</workspace>

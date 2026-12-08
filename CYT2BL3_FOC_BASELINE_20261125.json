@@ -1,0 +1,1953 @@
+{
+  "record_date": "2026-11-25",
+  "purpose": "Immutable source and development-copy identity record before the first IDE save or build in this task",
+  "verification_scope": "Read-only file-list and SHA256 comparison; not an IAR build, flash, simulation, or hardware test",
+  "source_root": "D:\\桌面\\无刷电机学习\\龙邱轮腿机器人FOC及主控参考例程521\\LQCYT2FOCspeed521\\LQCYT2FOCspeed521",
+  "development_root": "D:\\桌面\\无刷电机学习\\CYT2BL3_foc\\firmware",
+  "source_file_count": 385,
+  "development_file_count": 385,
+  "missing_files": [],
+  "different_files": [],
+  "additional_files": [],
+  "hash_algorithm": "SHA256",
+  "files": [
+    {
+      "path": "龙邱开源协议.txt",
+      "sha256": "0E3D57E14C8B14DF3C9F98CDF184B35F652C2DE2959BF34D38E98A5EC45271BA",
+      "bytes": 13374
+    },
+    {
+      "path": "龙邱轮腿车模介绍",
+      "sha256": "D69CA701970CC9F4DADEC5A8876132C5D87F5E43E00A0040AE2664FC0C634F55",
+      "bytes": 414
+    },
+    {
+      "path": "一键删除工程下的临时文件.bat",
+      "sha256": "A21D6DD00A60FBAFF7519392DD42032CE9FE4FD05B9714F8475E1C18D1C51CD6",
+      "bytes": 464
+    },
+    {
+      "path": "CAN FD 终端电阻异常 典型现场故障 + 真实解决案例.txt",
+      "sha256": "E9FC90610C374199B84CA18F7FB14C61F250DA9ABD56C82E89F7B1C5F3516B07",
+      "bytes": 4878
+    },
+    {
+      "path": "CANFD总线常见故障诊断及解决.txt",
+      "sha256": "0102CE6883F5E62A06BA20180750192DF582BA8D4EDF687E13D45781308BDCE6",
+      "bytes": 6034
+    },
+    {
+      "path": "cm0plus_cm4_setup_rev_a.xml",
+      "sha256": "8F432C08CB5D34D29343B4B4D9E5FB998C43C24BA4983BAE2936F55685664E67",
+      "bytes": 446
+    },
+    {
+      "path": "lqcyt2bl3cm4.custom_argvars",
+      "sha256": "F62A291CC034FE123E70676FFCAD32DA3AC0D55E211C1662560E09D06E08C573",
+      "bytes": 388
+    },
+    {
+      "path": "lqcyt2bl3cm4.eww",
+      "sha256": "6C9BAE621C40A997F78B13F4B68D5C6FE4BB26B49BD1EF9854B6BF9187B9339C",
+      "bytes": 173
+    },
+    {
+      "path": "LQCYT2FOCspeed521.custom_argvars",
+      "sha256": "5A68615D3DE28E3BF2947A87AE48238C3AF4FCED423770D1CDC9F7A277B4653A",
+      "bytes": 404
+    },
+    {
+      "path": "LQCYT2FOCspeed521.eww",
+      "sha256": "891FE9E0E99430560708780F6CE36DE2CA071B1FF8431DB639182311C65606EF",
+      "bytes": 410
+    },
+    {
+      "path": "cm0plus_cm4\\lqcyt2bl3cm0p.ewd",
+      "sha256": "7573EC90CD1E37C548AAFA7BCAD5B6E56BEB5DA6BC21AD8E43D81C76524BD9D0",
+      "bytes": 58619
+    },
+    {
+      "path": "cm0plus_cm4\\lqcyt2bl3cm0p.ewp",
+      "sha256": "78005FCAD9D2CA82484894DF1B5B615F5C45767A17BB42115736C9DE18DEEB03",
+      "bytes": 64267
+    },
+    {
+      "path": "cm0plus_cm4\\lqcyt2bl3cm0p.ewt",
+      "sha256": "57D88520C6EBB307D2F1460F9A492715BC5DCEAC520690616D9FB211BB097D5D",
+      "bytes": 129545
+    },
+    {
+      "path": "cm4_mc\\lqcyt2bl3cm0p.hex",
+      "sha256": "504373FF022B9644096EDC4C41A1D47026DA3244B23FD9F648C51757A5343F05",
+      "bytes": 12666
+    },
+    {
+      "path": "cm4_mc\\lqcyt2bl3cm4.ewd",
+      "sha256": "CD6F37835050B56277A1369C2109D33110E86BFA6747CD6F05048DD2EDBCC437",
+      "bytes": 58539
+    },
+    {
+      "path": "cm4_mc\\lqcyt2bl3cm4.ewp",
+      "sha256": "24E1C9F88F9E4C22F6DA411054ADCF4ED24610692BA0F9BC64A3CEF6DDFD6489",
+      "bytes": 66835
+    },
+    {
+      "path": "cm4_mc\\lqcyt2bl3cm4.ewt",
+      "sha256": "91A1FB8727009113587AEDDF80BAF1A7F857AD68904D8425B108AD12388BBE8C",
+      "bytes": 132046
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\.ninja_deps",
+      "sha256": "0BFBB491CF28E10616A5EA4BBE22C1FB2C2A9ABA4EC79DA0BC5CB5264D5DB001",
+      "bytes": 74940
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\.ninja_log",
+      "sha256": "3E5518FE9FAB291C4917ED95CBD981BE8C30EEA8FF1E021767F4825DC2584151",
+      "bytes": 33180
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\build.ninja",
+      "sha256": "9AC24795EF85EB52B54F710EBFC362DE08A7791F65E4F6CE05F85E5D08B01A2C",
+      "bytes": 558718
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part0.pbi",
+      "sha256": "375DA122C44B79BC11ACDD3C9C2DFC387812416D3D8CBA480F4E522412DDCC15",
+      "bytes": 6090117
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part1.pbi",
+      "sha256": "D148EA2D4F803E6922B0C45399276CB36ED3AFB201525499CF6E6CB26A7CB0CB",
+      "bytes": 5934017
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part2.pbi",
+      "sha256": "44A330050046519E578C0DD77E0585CFA85D7C4B87D9A895DC5237C163ABD6D5",
+      "bytes": 6119059
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part3.pbi",
+      "sha256": "F09898BF4EF9150D21A551CD4B18AF567FCCA22C5C87F707FEB219396F509E38",
+      "bytes": 6119112
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part4.pbi",
+      "sha256": "857C3B400159EEC219FD02A7BDEA78E14AF0C1929F51687A6651CF394E9E89E1",
+      "bytes": 5661280
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part5.pbi",
+      "sha256": "7592F8C03095C807982311A7BA2B14025A70902FC4C22047B0E9C8B7FF7EC542",
+      "bytes": 6993788
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part6.pbi",
+      "sha256": "307AAB4387764AF2110E93BBD9F5BE672EF66E2EA0C2A8D982A266B8EE354DD2",
+      "bytes": 6934334
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4_part7.pbi",
+      "sha256": "D3CA32CB1C123A8F859AD40131FA50DFDF640460CACB14EA672AA1C28BA69F15",
+      "bytes": 6834994
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4.pbd",
+      "sha256": "3C7CBD9DCD1DEFEA70C80B5671D0111C2806A54A02AD9A71BBF344E3024D1A71",
+      "bytes": 8122954
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lqcyt2bl3cm4.pbw",
+      "sha256": "C4D51333854C84A45708E6A8C56C1E76BC2E54010BC3F66C2C2C9555E8DC7ABA",
+      "bytes": 38525545
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\main_cm4.pbi",
+      "sha256": "1C3A165A0143C47030E7F1B384DBF7362D67486739F9EFB2359A276F1B054BBF",
+      "bytes": 6910910
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\main_cm4.xcl",
+      "sha256": "EAB534D230B695F38027464CCA04B8FC5E8CEA6434F94CFD0A2B0BB0A25C9726",
+      "bytes": 25536
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\adc_1156576016067624573.dir\\cy_adc.pbi",
+      "sha256": "BC026036E05D0ECC8ABD82EDAA79048271275475597C3819F3AD8771C53FB317",
+      "bytes": 5748599
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\adc_1156576016067624573.dir\\cy_adc.xcl",
+      "sha256": "DE4932761561F30D4A1AC0AD75B5993258B566BCFD5759FD08815885A32D14A3",
+      "bytes": 25624
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\canfd_10233433437108052004.dir\\cy_canfd.pbi",
+      "sha256": "BE3DA242E5F509FA65EA410F8F2070607E8FC631DA8748A89C730C18253B4FEA",
+      "bytes": 5642148
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\canfd_10233433437108052004.dir\\cy_canfd.xcl",
+      "sha256": "A73419438A14B9701FF14756DC4FD8225F88895625C70CCAA952709D9469BF55",
+      "bytes": 25640
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\cpu_889128160371034900.dir\\cy_cpu.pbi",
+      "sha256": "9227CCC3E8ABDA0D163F083A84585B89D1369CF7E68722C8F503E4D3759DE7F1",
+      "bytes": 5645052
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\cpu_889128160371034900.dir\\cy_cpu.xcl",
+      "sha256": "821CB8D34FFA8EE96E2A417FFBE3EA7254F5024E4F61D03F1BF8A86E6E7E3A77",
+      "bytes": 25608
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\crypto_16086985470715705885.dir\\cy_crypto_config.pbi",
+      "sha256": "11FFD822423663E2442CABC58BBBF6FC2FBA87A408F2BCEFBF8E5783D67C2449",
+      "bytes": 5609881
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\crypto_16086985470715705885.dir\\cy_crypto_config.xcl",
+      "sha256": "9A469BAF689D17B895050C94AC2FAB85DB59CEEF4108AC22363E1F70C59CBD47",
+      "bytes": 25668
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\cxpi_2444393533405624800.dir\\cy_cxpi.pbi",
+      "sha256": "1729471B94AAFAFB43F180AE828B68E73CC3C38693682E818295CB13A0FED620",
+      "bytes": 5647448
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\cxpi_2444393533405624800.dir\\cy_cxpi.xcl",
+      "sha256": "C8275A4CDDBDA2D0568779F4112B28DC7EF5390781C8972F616B34B12D5B1B13",
+      "bytes": 25631
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\dma_4155879149181253644.dir\\cy_mdma.pbi",
+      "sha256": "4DDF7FDC284DA1E3D1D3C52DA3327F9E0816AC02DCF67CFB0FAC1C8D6098C50F",
+      "bytes": 5601583
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\dma_4155879149181253644.dir\\cy_mdma.xcl",
+      "sha256": "2F35E9F74A0D9F49FF1300628CADD57095DBC5AD157955F8D43E0207C3E9B67E",
+      "bytes": 25627
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\dma_4155879149181253644.dir\\cy_pdma.pbi",
+      "sha256": "E66648760D03BD8B43B9D10EB97C76E19B0D1F7FAC2A2D81301CC4F81B090FF0",
+      "bytes": 5601925
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\dma_4155879149181253644.dir\\cy_pdma.xcl",
+      "sha256": "985A6CB8E952B07F019FCD48EE4B4D5692053455A35A842409E243FCF7EA63CB",
+      "bytes": 25627
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\evtgen_334823483382997616.dir\\cy_evtgen.pbi",
+      "sha256": "6C38F094E89F9B2ADC857C76E112E3A28511ABBA56E9CC91EB221FAC7A4EF8CE",
+      "bytes": 5583122
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\evtgen_334823483382997616.dir\\cy_evtgen.xcl",
+      "sha256": "EE7837C1EA7AC0C4C16E0C1F5A3FFD3B11CB3FAE19725453C9716FEC6EB9E80C",
+      "bytes": 25643
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\flash_10771900796023901406.dir\\cy_flash.pbi",
+      "sha256": "B7CE261FD250BAA6BB8A46A38D9E0B18CB52B9512A1B65960358190980FA913F",
+      "bytes": 5746834
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\flash_10771900796023901406.dir\\cy_flash.xcl",
+      "sha256": "38BE1F0209770249A25DBDA2644D213F8107DF541CBA7B44E1E6CFB96AEAA64B",
+      "bytes": 25640
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\flash_2118235965851946798.dir\\cy_mw_flash.pbi",
+      "sha256": "F4B62249216451480D734A741BD665C2E8740045CA9FE54680F60186266DAE31",
+      "bytes": 6831779
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\flash_2118235965851946798.dir\\cy_mw_flash.xcl",
+      "sha256": "DDBE2F67B082D31BA8E788B098B876252612E788DBED8B7A77DE16C3E3C13177",
+      "bytes": 25637
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\gpio_7767138475947869699.dir\\cy_gpio.pbi",
+      "sha256": "C9F6E9044907299A8FF35993D329E758A0487DEA118779AA03803E7AFD89107E",
+      "bytes": 5605528
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\gpio_7767138475947869699.dir\\cy_gpio.xcl",
+      "sha256": "AC622135AE58C4CC1372779D42C3A847BB9A86F3D7292EC5F4F43DC28F471E36",
+      "bytes": 25631
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\ipc_10127663802532944517.dir\\cy_ipc_drv.pbi",
+      "sha256": "258133704A9BE0A9B8D8042CFC92D90D411348ED900AF6BCF73CF68FB81F9926",
+      "bytes": 5578832
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\ipc_10127663802532944517.dir\\cy_ipc_drv.xcl",
+      "sha256": "E1583C564E799D33AF2B106DB5748FF7F3CD7170DBC4E2CA1FFC1349DE7AF133",
+      "bytes": 25638
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\ipc_10127663802532944517.dir\\cy_ipc_pipe.pbi",
+      "sha256": "29410E67ED0A5477902690CAF7BCA6E6B137FA7CEAE70E26B44FD2CF1EF64B90",
+      "bytes": 5604000
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\ipc_10127663802532944517.dir\\cy_ipc_pipe.xcl",
+      "sha256": "6C54DC76211A44784FA78D58274AE5DF32BF0EFD6E025A3DF2C1323D79BA7A6B",
+      "bytes": 25641
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\ipc_10127663802532944517.dir\\cy_ipc_sema.pbi",
+      "sha256": "821D70D169B3067F0BB202692F1FEF30B6E65A86B0347C3F510A9E045CE11968",
+      "bytes": 5588667
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\ipc_10127663802532944517.dir\\cy_ipc_sema.xcl",
+      "sha256": "40FA77AA6C7D2EA73580D8F57BD149F6AE0C796AF952EBE40920FD0BE4293E79",
+      "bytes": 25641
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lin_8200394899258153020.dir\\cy_lin.pbi",
+      "sha256": "20D2F6F5660374E961B9AF88BB009DC73C82206681DA9686F913CB41CC56E1FC",
+      "bytes": 5585199
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lin_8200394899258153020.dir\\cy_lin.xcl",
+      "sha256": "679992C76400316D8310F88E7D3759352C5F282790E518235D3C99A93BF8AF6A",
+      "bytes": 25624
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_adc.pbi",
+      "sha256": "F6C635B7D4F11F8D312F255BD6F3B83099338D13770AD7A7C9684CFB9EDE098F",
+      "bytes": 6917504
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_adc.xcl",
+      "sha256": "9599B321E8A84395852E257A434EF12B884DCD822C347EB54B4C8417E9A1DF0C",
+      "bytes": 25618
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_as5047p.pbi",
+      "sha256": "C6BB92CFD832837CA4BAF6C1D82D3CA8E636AFFA8341B61DF79CC2AE005E1B12",
+      "bytes": 6918418
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_as5047p.xcl",
+      "sha256": "5FBA0C2EAF19BFFE835D8BE6A3983F35F2512B805B04D426A835256524B1DBA8",
+      "bytes": 25630
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_led_key.pbi",
+      "sha256": "3B80707E795A9E532A58A1B98450B7A932787FD247B59812FE6C772F77C8DAEC",
+      "bytes": 6911359
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_led_key.xcl",
+      "sha256": "AB128C36F98963372953451EDC63EFA78A1A599088CA559624BC556EEC9010B3",
+      "bytes": 25630
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_timer.pbi",
+      "sha256": "6CFF7EC456B608D70746069687DB4A0CBE96377D3F2223B0388174D2FC5B5485",
+      "bytes": 6913040
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_timer.xcl",
+      "sha256": "D24989D59EEFB3C54D9AB7C68CD6447821E79420CDD9C83B047254F8E633F256",
+      "bytes": 25624
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_uart.pbi",
+      "sha256": "997D6DB826123885822D0ABC1FAED2EAD47671E85DA131B39E4F29350795856A",
+      "bytes": 6918239
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\lq_uart.xcl",
+      "sha256": "58CD5E8F3F4AB0F553D72CD90D87B378761F007F013EAB4BE44FA085AB89C6E3",
+      "bytes": 25621
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\sys_tick.pbi",
+      "sha256": "FB7BBA0F0FEEA4B91544694A65D1771D07E44A4CE52D442300E153CB1EA3EADE",
+      "bytes": 6912550
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_driver_9640745905842905491.dir\\sys_tick.xcl",
+      "sha256": "5DE20BDD11E297305E28BD2D75222FD20A9ACF2E264A4FB7204AA33ABD6C18C3",
+      "bytes": 25624
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_can.pbi",
+      "sha256": "96254365374522FE74DCD34EEB76032522D5A4EF72522A7EA85EE18DB91D29C1",
+      "bytes": 6930688
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_can.xcl",
+      "sha256": "21F01EA939165B7E8D122BC67A57D369141CC58B7827A6F4567B9A76231F508B",
+      "bytes": 25611
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_control.pbi",
+      "sha256": "98B72B24A36DA108B68E891FD1DCC82700A45885FB62757E9EDDCF38781DED8F",
+      "bytes": 6953148
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_control.xcl",
+      "sha256": "DD464B5698881849DB667634690756F2268026C89EA65C1BB7BCCAC4A1420E9C",
+      "bytes": 25623
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_homing.pbi",
+      "sha256": "88ADB2F0FE0F4337B40F3096F30C19EC25084CBA8EA477488DFD603532BDB9CB",
+      "bytes": 6916126
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_homing.xcl",
+      "sha256": "58DDE906B35B2F91982B5043B757DB0913050A33DDA6BE5DB6CE5BD0E2EB47CB",
+      "bytes": 25620
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_pwm_adc.pbi",
+      "sha256": "0389C1F88E950357B3BBF4F57EA62230676633035CA2CED2127F8304C6C800BD",
+      "bytes": 6943944
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_pwm_adc.xcl",
+      "sha256": "324C3D510A076EBEF50A330E968C98ECFD83FE0ACB963516CC6A0B1154A06527",
+      "bytes": 25623
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_transform.pbi",
+      "sha256": "97B66BA941DDC3C1B5A114181B173CB444FD6AF87383E18A159F0E5AD18D1222",
+      "bytes": 6938804
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lq_foc_16396062323989875141.dir\\foc_transform.xcl",
+      "sha256": "E530740D6A18C58F48464C31B38BA63A0E5A804FC4734E1CA013A219B8B6C676",
+      "bytes": 25629
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lvd_6956398666230766099.dir\\cy_lvd.pbi",
+      "sha256": "B8F2BC5484EDD9666FDC4514F63E35FCA24097E34D05EADEBC2232BBF297DE75",
+      "bytes": 5619707
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\lvd_6956398666230766099.dir\\cy_lvd.xcl",
+      "sha256": "BEB1A6E44438E53690979E43425EABBD09A582CE9CBFE8D6A796523CE208BBF0",
+      "bytes": 25624
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\mcwdt_1345752545237883416.dir\\cy_mcwdt.pbi",
+      "sha256": "5873D50DB41C508B18294812B622323E17F7166966FE5059DEAD9129544670F2",
+      "bytes": 5617871
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\mcwdt_1345752545237883416.dir\\cy_mcwdt.xcl",
+      "sha256": "57E6B805243EED0D68E9C6FB537E80ED1C775226D35DEB6490F6ED805C19FCC0",
+      "bytes": 25638
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\mpu_18232046351963915028.dir\\cy_mpu.pbi",
+      "sha256": "2B11327AD40B9B4DF9C5AA9D79B4FD2E127B673969CEB2F919A3D4ECAFFFF38C",
+      "bytes": 5577803
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\mpu_18232046351963915028.dir\\cy_mpu.xcl",
+      "sha256": "EA145A698AA09AC062DD410B8438471FD55465168B9B089F7136F2E309759F50",
+      "bytes": 25626
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\prot_12064970501132512912.dir\\cy_prot.pbi",
+      "sha256": "9D1BFE4AB1C9507880AD9157F40CF1D2F60EE367E97DEE3748C20DB297311F19",
+      "bytes": 5681832
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\prot_12064970501132512912.dir\\cy_prot.xcl",
+      "sha256": "E4E2B922CFCAC7B63D5A517B9DF049366F81F3325073F019BCB8C34A502CBEF0",
+      "bytes": 25633
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\rev_a_3149401780912056222.dir\\cy_interrupt_map.pbi",
+      "sha256": "5B4910BFA9010F58023876D461DF1105CA0F80DF52721DCABEA74F7D58CEC7B1",
+      "bytes": 5666281
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\rev_a_3149401780912056222.dir\\cy_interrupt_map.xcl",
+      "sha256": "86D233C838C6FC102AE8ECF83523D76B4B64D6A698E56AEBE02666D281D90C3F",
+      "bytes": 25654
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\rev_a_6382579372787222559.dir\\system_tviibe4m_cm4.pbi",
+      "sha256": "02D09958CDC5B7953533DFBDA6147DB71B148A0DF30249DCE533997EE8B9ACA6",
+      "bytes": 6824783
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\rev_a_6382579372787222559.dir\\system_tviibe4m_cm4.xcl",
+      "sha256": "088832C80A93F913C5954FFE589E81742525300F170D8A529BAFB1CBE0A19ACA",
+      "bytes": 25655
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_common.pbi",
+      "sha256": "3E3B575371D3302DAC207DE650DFE76E295A47532073C1687C15BFBF29E0B2B1",
+      "bytes": 5659677
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_common.xcl",
+      "sha256": "0FB42E52C34498CFE2BC9EF67210689CF503576E6C542936FDDA0D7C4A44416E",
+      "bytes": 25647
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_ezi2c.pbi",
+      "sha256": "3354B91FC99DCBA6BF5E071E2C0C42CAD509EA99320B5C9F8827FAF5FFA84E54",
+      "bytes": 5698895
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_ezi2c.xcl",
+      "sha256": "7694806E3A676F8F8AB39287C0FEFAEAE179A874055D87148028CEE5FBABB7D2",
+      "bytes": 25644
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_i2c.pbi",
+      "sha256": "51224326D7334716F856FAB10D8436508BEE7CE554994C7175A98BACC5834FDA",
+      "bytes": 5781562
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_i2c.xcl",
+      "sha256": "2118472C284D20509BCD96DB582FE6C6C7FED23846468905CC6341FC7071E005",
+      "bytes": 25638
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_spi.pbi",
+      "sha256": "ACBE91C4C8042C04AAF51B0E990469B0755F5EDAE51D4094837D46B6BDAE8080",
+      "bytes": 5710735
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_spi.xcl",
+      "sha256": "833D3AEE3AF4CCAFB64ED32C5B93C70464908BCA1A768FD1719517AA67B43314",
+      "bytes": 25638
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_uart.pbi",
+      "sha256": "426C0683A3200F5C58BA92FE8940BE0582E0394894246858D469277682F25141",
+      "bytes": 5727346
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\scb_15977949093504369079.dir\\cy_scb_uart.xcl",
+      "sha256": "F3E5A5CB6190D85C8E7F7E014B4C68AEF5867F2342C845977AA305250D12557E",
+      "bytes": 25641
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\semihosting_12082109071974072162.dir\\cy_semihosting.pbi",
+      "sha256": "728E67B5512B5B96DF09BA3E245040ACDD6655337541D0DDF68F6BB5FBEAECE0",
+      "bytes": 6831056
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\semihosting_12082109071974072162.dir\\cy_semihosting.xcl",
+      "sha256": "A893430D032030FDF886D8F941B3004325490569A42E39F7D21C686B00F4A5F0",
+      "bytes": 25672
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\smartio_7086124066709229425.dir\\cy_smartio.pbi",
+      "sha256": "E8B6333B72098C3D0DCFA9EF4FDACBE5AF8F1E4E6F1D80DA7A614149BF4D5EE7",
+      "bytes": 5609437
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\smartio_7086124066709229425.dir\\cy_smartio.xcl",
+      "sha256": "6ABD11B3B8147C48B18A9AF7825A02970F924241FFDAFA0B5B2386A6AC620F9A",
+      "bytes": 25652
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\srom_4398536432118695858.dir\\cy_srom.pbi",
+      "sha256": "E21EEA5612B56EF60591323485BAB70E5B0715A28F1C630AFCAA8C787EECC3D1",
+      "bytes": 5680122
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\srom_4398536432118695858.dir\\cy_srom.xcl",
+      "sha256": "842BFD2D71B603FEE136381A442FDB9D2481E9804CA188962A6B4D4945D188C4",
+      "bytes": 25631
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\startup_18000311003899089109.dir\\startup.pbi",
+      "sha256": "72E04FF4E6C33B8CD57AE31FB5086BE22CA2CEF40E5E9817988AECCA8AAF87D4",
+      "bytes": 6830725
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\startup_18000311003899089109.dir\\startup.xcl",
+      "sha256": "710A8730DB1D6E79446A57B40F16F2F26D647F188E27FC3D88EFF87FD43D6EE4",
+      "bytes": 25629
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sw_timer_8738516842358506273.dir\\cy_sw_tmr.pbi",
+      "sha256": "CB4B711E7F236E196FC25B3AC13E70C342354610EDEFEBE530DF3457A4A89123",
+      "bytes": 6833338
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sw_timer_8738516842358506273.dir\\cy_sw_tmr.xcl",
+      "sha256": "6567801FC806F5036D6127AA85D371BB1FD45A00915EDAD076D44BB6D6E012F6",
+      "bytes": 25643
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysclk_13813994980502423378.dir\\cy_sysclk.pbi",
+      "sha256": "0885607DF3BB7A448FE8F38D095AA2F864E61AE185D969C0BDA86ACA80898056",
+      "bytes": 5910574
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysclk_13813994980502423378.dir\\cy_sysclk.xcl",
+      "sha256": "5753D152A2B98F1A8701DB6618A1B1A4973213898D5526CF55494857E63B3C5F",
+      "bytes": 25633
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysflt_8397175726863736672.dir\\cy_sysflt.pbi",
+      "sha256": "DFED51BAA365861628435EF1F7E14E1D47D0ACABDE1CC88DD0211245B9F0FDE4",
+      "bytes": 5573277
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysflt_8397175726863736672.dir\\cy_sysflt.xcl",
+      "sha256": "D2D0641EBA070811A4221F39999E136EFA5CC4B32871F1027341C275DBEB991D",
+      "bytes": 25645
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysint_9887598671781806691.dir\\cy_sysint.pbi",
+      "sha256": "99E1F94FA1CA65A70AC0EDA6105ACD463802E750B1A474E0A30065EA7F0F2A29",
+      "bytes": 5566830
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysint_9887598671781806691.dir\\cy_sysint.xcl",
+      "sha256": "28FD1352167EDCA1A1E981C86FF23F8773A5B9461B9CD0518028F0BD9111AA34",
+      "bytes": 25645
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\syslib_9257125598890002547.dir\\cy_syslib.pbi",
+      "sha256": "9F3063530B816DAE7544322F2386CD7EAFAE32D54DC2C0325A8B0B49E5BC23C8",
+      "bytes": 5585157
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\syslib_9257125598890002547.dir\\cy_syslib.xcl",
+      "sha256": "CA2841F2AF614F4F0CA80929C37907F1FB6A94EA0353E5A61C72A2D41B1A560A",
+      "bytes": 25645
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\syspm_12106361516953655693.dir\\cy_syspm.pbi",
+      "sha256": "4CFE5417913B21391871BB854CFF18DAB3036B5B52A6551E638399AE33B9CF4E",
+      "bytes": 5630646
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\syspm_12106361516953655693.dir\\cy_syspm.xcl",
+      "sha256": "96BF02BA6DD9A6008FA67EF78109664DA4FA90D1BAD6A00160498CB7AB2FF966",
+      "bytes": 25640
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysreset_16093452661247008466.dir\\cy_sysreset.pbi",
+      "sha256": "439C811CBFC9F2D4DA8165378D29E6FE4D6DA3085C015D8FE2BFEAA5C4B1B837",
+      "bytes": 5578856
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysreset_16093452661247008466.dir\\cy_sysreset.xcl",
+      "sha256": "F3247206D76557E96EC3E5567A3216013DC4F8B230560F13174A5082E2FA870D",
+      "bytes": 25661
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysrtc_12671704776804296374.dir\\cy_sysrtc.pbi",
+      "sha256": "06147F047FC74A489698DFECEF4EC17166524865108B2E206BBAD4D4B6CB541A",
+      "bytes": 5637069
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\sysrtc_12671704776804296374.dir\\cy_sysrtc.xcl",
+      "sha256": "3CD765591CF29059D93AA79A256840BD4C1FF03D1B7784321AC9DFA979821759",
+      "bytes": 25647
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\systick_9027353831800503133.dir\\cy_systick.pbi",
+      "sha256": "64F77711EEF50BFD1AAA988DB24377709C2C3CF1EFF42387EF261CB992A77313",
+      "bytes": 5564459
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\systick_9027353831800503133.dir\\cy_systick.xcl",
+      "sha256": "7A0FD0D96EB3A5CB4DBF28061498043B6B30D1735E226C090C9E52DB36768CDA",
+      "bytes": 25652
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\syswdt_7847643897677045957.dir\\cy_syswdt.pbi",
+      "sha256": "165E2E52E9DE6B3F1945EEC4794EBC91A8099BC684CAB9F3D71A248F82F4A8E9",
+      "bytes": 5564002
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\syswdt_7847643897677045957.dir\\cy_syswdt.xcl",
+      "sha256": "A3B9A0346493B5F9E8411EB557C47A1ED6D6103F8913E1A26F435E5BF58EA4D3",
+      "bytes": 25645
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_counter.pbi",
+      "sha256": "06A590853E76925EE5D149A84DB24D0162296D1AF250959A9AD6BED5FFD2157E",
+      "bytes": 5600314
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_counter.xcl",
+      "sha256": "CB0A3C37861AD20EB1FA41DC773CE670E9FFC9C089C1E4F1343F61C7696F8BB0",
+      "bytes": 25664
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_pwm.pbi",
+      "sha256": "618C0323D6253B65A10ABEC4C696B47333A67F128ED84ABEAE4F6869445DA907",
+      "bytes": 5619303
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_pwm.xcl",
+      "sha256": "A027462D196103F9B3730DC4F84D6BBB44A96C8617E35DAB2526B45206856F66",
+      "bytes": 25652
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_quaddec.pbi",
+      "sha256": "0F958937691B8C2A2CD43AB8DEC1539537D2D46E6FF0BB45AAE25A14CC3DA43A",
+      "bytes": 5590406
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_quaddec.xcl",
+      "sha256": "98EA69B855155848F5B67FFAD01F00A2592549EFF9542B3F0C8F2C7F9E0B42B1",
+      "bytes": 25664
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_sr.pbi",
+      "sha256": "9FE4E0453067E1D7A7F39270B7D8CAE001BDA79467FF74C706BC6DCB01E95FD8",
+      "bytes": 5605247
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm_sr.xcl",
+      "sha256": "1AEBA897CBD394DE59DA00D42DA5B1DFD2BCFAB7CF193DC3F5FD2365EF32D745",
+      "bytes": 25649
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm.pbi",
+      "sha256": "12C4420F8E7F89558B5412AB09C28C5CF88B62CB6C5287DA5E1C1DEB92F02A01",
+      "bytes": 5568373
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\tcpwm_17404376965914126457.dir\\cy_tcpwm.xcl",
+      "sha256": "265BFD0C21396341576A6CA0099997EA6C4BD75792C73EF6639A509C85264A7A",
+      "bytes": 25640
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\trigmux_13069766844612980316.dir\\cy_trigmux.pbi",
+      "sha256": "28AF68B3636D623B438B27DC50F0360D428B42283855C4E200DCD6E8C4023AD0",
+      "bytes": 5561846
+    },
+    {
+      "path": "cm4_mc\\debug\\BrowseInfo\\trigmux_13069766844612980316.dir\\cy_trigmux.xcl",
+      "sha256": "85A4425EB76F23AF9D1A6081AD71DFFD8962118710F846787EA1C98524A83E42",
+      "bytes": 25654
+    },
+    {
+      "path": "cm4_mc\\settings\\lqcyt2bl3cm4.debug.cspy.bat",
+      "sha256": "4349E0EE8ABD510986A0A0E7A23F0B695B9A79F0A0D35C5E9050F3821AB1A2CF",
+      "bytes": 2114
+    },
+    {
+      "path": "cm4_mc\\settings\\lqcyt2bl3cm4.debug.cspy.ps1",
+      "sha256": "0453B1740C644C52933000D956DF5DB5A7E13F20D7D15AFE0E0CF69BBF12DB56",
+      "bytes": 2055
+    },
+    {
+      "path": "cm4_mc\\settings\\lqcyt2bl3cm4.debug.driver.xcl",
+      "sha256": "76D71A49CDD4324F5E27C1DDA4CB037122325F3A7847DC5F39D96C6038361275",
+      "bytes": 851
+    },
+    {
+      "path": "cm4_mc\\settings\\lqcyt2bl3cm4.debug.general.xcl",
+      "sha256": "3740111A4B47D9C42027283CC2DE632ABC349A28C09BCB95CC4BFE269911FBE5",
+      "bytes": 1046
+    },
+    {
+      "path": "cm4_mc\\settings\\lqcyt2bl3cm4.dnx",
+      "sha256": "816B9848845E17513D176240EAD09E6B001C069ADE30DAAA49113C951F5DBA3F",
+      "bytes": 54
+    },
+    {
+      "path": "common\\linker_directives_tviibe4m.icf",
+      "sha256": "353051D3ACB7735315FE931A53998147C1149367F946BE6A912AC6A9BBE55F98",
+      "bytes": 12264
+    },
+    {
+      "path": "common\\hdr\\cy_project.h",
+      "sha256": "16454EBF8F6E3DEA4E85031C051309B191BEDE6090440B304056098CEE0B9B0A",
+      "bytes": 7685
+    },
+    {
+      "path": "common\\hdr\\cmsis\\LICENSE.txt",
+      "sha256": "B40930BBCF80744C86C46A12BC9DA056641D722716C378F5659B9E555EF833E1",
+      "bytes": 11357
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\cmsis_armcc.h",
+      "sha256": "5BC0D7ED8E36E9BCB868C4042FFF350C702ECA305DF4162FB00384789E35EE1C",
+      "bytes": 27999
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\cmsis_armclang_ltm.h",
+      "sha256": "3E8FFB284F4F155DE3EA93841CCA853B41D5E812B53E52C64C3D4A67B7F1EC7C",
+      "bytes": 56021
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\cmsis_armclang.h",
+      "sha256": "D5DA2B48204F0D0CF1FF38FFCCB527E5706CD0A091FF0A331EB41D6596C33FE5",
+      "bytes": 48417
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\cmsis_compiler.h",
+      "sha256": "FEAF6BAA50AFC25328ACD68E582D9632B5D9CF763001BC83EB6D14980B609E50",
+      "bytes": 9653
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\cmsis_iccarm.h",
+      "sha256": "DF42B260274816C711A8C1A7E8F801BC27A567C7B73DEA9323E97CB48A2ECB5B",
+      "bytes": 29318
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\cmsis_version.h",
+      "sha256": "184C19FD3EE73632EDF35A0B4D49CD48BE75FBF49E6CCB19D9DB05FA83BEA4B3",
+      "bytes": 1680
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\core_cm0plus.h",
+      "sha256": "BDEB20F0D409CBAA2E8B9A76E0D02FA9991205BD66D012A894251546C1469A0D",
+      "bytes": 50034
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\core_cm4.h",
+      "sha256": "79EC162DFFC827B1875F2A423D9FE03120ADDBEC6E261A5B66559D0091586E7C",
+      "bytes": 121322
+    },
+    {
+      "path": "common\\hdr\\cmsis\\include\\mpu_armv7.h",
+      "sha256": "29206B52EE02290ED6F5A5415EBD4187DE802CF176D9B3CB844390D8E5571372",
+      "bytes": 11731
+    },
+    {
+      "path": "common\\src\\drivers\\adc\\cy_adc.c",
+      "sha256": "F448F8B13E0A69D4668EAF7D16897D2C8BAF0A1116A5BADA5D8FE21FA310F23F",
+      "bytes": 52534
+    },
+    {
+      "path": "common\\src\\drivers\\adc\\cy_adc.h",
+      "sha256": "81C02A536810578BB8499E9A69FB122705A69EC676FAA91630127702A5CB57A2",
+      "bytes": 29492
+    },
+    {
+      "path": "common\\src\\drivers\\canfd\\cy_canfd.c",
+      "sha256": "2BE3DC52B81BB1905BFE69C5BA89130339CEBF0A6A8A484332037C6791525FFD",
+      "bytes": 58573
+    },
+    {
+      "path": "common\\src\\drivers\\canfd\\cy_canfd.h",
+      "sha256": "8D8148CA59E873F8DAF1E90598F13E6A85C6FF4756F0C40BF456C709BC52C735",
+      "bytes": 45645
+    },
+    {
+      "path": "common\\src\\drivers\\crypto\\cy_crypto_common.h",
+      "sha256": "10C3819CC303090A03A28946C5E1CC73645ED222BB0D42A47A61808A005DA2C0",
+      "bytes": 26316
+    },
+    {
+      "path": "common\\src\\drivers\\crypto\\cy_crypto_config.c",
+      "sha256": "F14C2E9D6D581154E4B115C6EE2E8624048CDD7A7A5FC414BA63700C9270E142",
+      "bytes": 1965
+    },
+    {
+      "path": "common\\src\\drivers\\crypto\\cy_crypto_config.h",
+      "sha256": "E3924399B2E27DF726A408294EF7A12E1001C390E947ABDF09F54725366A03B4",
+      "bytes": 2063
+    },
+    {
+      "path": "common\\src\\drivers\\crypto\\cy_crypto_server.h",
+      "sha256": "F31F1FFBA3391359228CA7BC0E278A819F5AB2A7C231EAC1E75818FCBA706B47",
+      "bytes": 4320
+    },
+    {
+      "path": "common\\src\\drivers\\crypto\\cy_crypto.h",
+      "sha256": "398268E54C8BFA6A2EDD121FA24D24CE2A8C2F46D48CBB57ACF36BA519E5E48C",
+      "bytes": 63882
+    },
+    {
+      "path": "common\\src\\drivers\\cxpi\\cy_cxpi.c",
+      "sha256": "0B0B939D90B243201C997B293BACAB54F1EA56BDC03CD71172A000C16E21BB08",
+      "bytes": 60705
+    },
+    {
+      "path": "common\\src\\drivers\\cxpi\\cy_cxpi.h",
+      "sha256": "23CE50990460E0FB2861C57D99C8003ED56CD54AA63876B475182FB59A28E0D1",
+      "bytes": 24011
+    },
+    {
+      "path": "common\\src\\drivers\\dma\\cy_mdma.c",
+      "sha256": "55214264ADB3C5FA9015C7A6FB1643DCDB9DE016A2B977E557F88C62709ABEBF",
+      "bytes": 16771
+    },
+    {
+      "path": "common\\src\\drivers\\dma\\cy_mdma.h",
+      "sha256": "C3C99F416BF3B5F65D752F8C3022357BBBA58CA66394DF46B82BA124362E135F",
+      "bytes": 40178
+    },
+    {
+      "path": "common\\src\\drivers\\dma\\cy_pdma.c",
+      "sha256": "1DA66CCDB41A74F527CEFE84A08C4EE8F811655406687C5DAFCB68DEB9A5D612",
+      "bytes": 18300
+    },
+    {
+      "path": "common\\src\\drivers\\dma\\cy_pdma.h",
+      "sha256": "A301A83404AED84BA4D5937DF1C15373E93A0D2A44DA06E1A17EC9540F2FFF30",
+      "bytes": 39977
+    },
+    {
+      "path": "common\\src\\drivers\\evtgen\\cy_evtgen.c",
+      "sha256": "6E842E71DC0067E975F80DE066C039A075C5DAC426CB8312671DABDFA974B109",
+      "bytes": 10105
+    },
+    {
+      "path": "common\\src\\drivers\\evtgen\\cy_evtgen.h",
+      "sha256": "ADD5DFF2671858A39D6BA4CC010B82D16949470C42B23617F0ED4EFEE1E28981",
+      "bytes": 18024
+    },
+    {
+      "path": "common\\src\\drivers\\flash\\cy_flash.c",
+      "sha256": "F997D4C3B4023D52ECD45DF6D48D4EFE328C93E9B778FAC34396D4B4534AE61D",
+      "bytes": 76179
+    },
+    {
+      "path": "common\\src\\drivers\\flash\\cy_flash.h",
+      "sha256": "76690394B4B68B19026AA98BB64852F7A99D7A4E407E497335EAC2B63C086CA6",
+      "bytes": 61793
+    },
+    {
+      "path": "common\\src\\drivers\\gpio\\cy_gpio.c",
+      "sha256": "DFD7A11B54592B6C6D5413EC87F62274A05DC9B025983FFCB4C1197360F19E7D",
+      "bytes": 5167
+    },
+    {
+      "path": "common\\src\\drivers\\gpio\\cy_gpio.h",
+      "sha256": "E800D0C8C530B76B17EAA43FE2F1A2B048745EB304BFE2744415FCBA4CDC0B9C",
+      "bytes": 63587
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_config.h",
+      "sha256": "491EC11BC4D08EFAE450F32AE423F142A686D8D986821027C5B675BF395A7FF8",
+      "bytes": 5981
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_drv.c",
+      "sha256": "94D5D2FC5B21CCA4C181F92BAA1E22C7F0548457BF2998C90541A0D28175FA1C",
+      "bytes": 11673
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_drv.h",
+      "sha256": "C66544435B7B96F1C045A785FCBA433E3CBF477CF0C3DB5672906FE7997E3AA9",
+      "bytes": 29438
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_pipe.c",
+      "sha256": "EF815CFE31D70FDCC75B2E6D868A3255B1190C7B7D35C2D67D516A7782B2B5FD",
+      "bytes": 19214
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_pipe.h",
+      "sha256": "6DA3129C226946605FAF519434BA804FBD1C13EE0C3EBA97225A677AAB05A0B1",
+      "bytes": 8838
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_sema.c",
+      "sha256": "7283A9592F4E0C60A68DD3963BD5C68BC431D659CDBDF89FF2C1CAD7941B71A2",
+      "bytes": 16181
+    },
+    {
+      "path": "common\\src\\drivers\\ipc\\cy_ipc_sema.h",
+      "sha256": "D15B473090D9C67FFC4B58DAC73523D556AEFFD1035AB94D71B95AD834ABD81B",
+      "bytes": 4471
+    },
+    {
+      "path": "common\\src\\drivers\\lin\\cy_lin.c",
+      "sha256": "07ADED0775482887C030A401B6345B8612F0803F134617B27D230CA941286986",
+      "bytes": 24382
+    },
+    {
+      "path": "common\\src\\drivers\\lin\\cy_lin.h",
+      "sha256": "8888D7C1E02CAE64E79B6AE6BE4257435B65D52350EE1904B365143BF4C969C9",
+      "bytes": 12644
+    },
+    {
+      "path": "common\\src\\drivers\\lvd\\cy_lvd.c",
+      "sha256": "3BEAFC14D2786EC17AC739ED44C1B12D98689EDF824B05C8FB9833FC24E0776B",
+      "bytes": 1979
+    },
+    {
+      "path": "common\\src\\drivers\\lvd\\cy_lvd.h",
+      "sha256": "2898DE833722AFFC8424D1F58F91B4AF05853A515B92F80BB34CB9D11890BDF7",
+      "bytes": 21989
+    },
+    {
+      "path": "common\\src\\drivers\\mcwdt\\cy_mcwdt.c",
+      "sha256": "8B77A71DDFFAA79ACE7CEB3B507EAD26D48021FD848F3D638102606AF3B234C5",
+      "bytes": 6834
+    },
+    {
+      "path": "common\\src\\drivers\\mcwdt\\cy_mcwdt.h",
+      "sha256": "0FA0EB1DADB444335F10F0FA37020127A108DFB87D8F2AC23D9626F7A9488D9A",
+      "bytes": 63220
+    },
+    {
+      "path": "common\\src\\drivers\\mpu\\cy_mpu.c",
+      "sha256": "87248A186BB7D4757A43A724C4B99D4610D795CBD3BEE93C93C6DE5C43BBF46A",
+      "bytes": 10271
+    },
+    {
+      "path": "common\\src\\drivers\\mpu\\cy_mpu.h",
+      "sha256": "0B46EED0437AEB52F138173F4D757B434CB60451687CED4336A4704BFABE27F0",
+      "bytes": 21539
+    },
+    {
+      "path": "common\\src\\drivers\\prot\\cy_prot.c",
+      "sha256": "BFBBA3897A5B3976945153F5E7345E44EF979B48C26DF3F2432EF2FC9370D6E5",
+      "bytes": 98783
+    },
+    {
+      "path": "common\\src\\drivers\\prot\\cy_prot.h",
+      "sha256": "72C4A7CA85A5188EA02083401B046C67B7F13555438481BFB578D94DC5F1CCE6",
+      "bytes": 27816
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_common.c",
+      "sha256": "593360AAA6B92E8920C27D7121405771C1D3BE59B0950D8A46C858C6D4BBD44C",
+      "bytes": 12815
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_common.h",
+      "sha256": "10A2694956C48CA8E13ADEAC45A8C0D7A12E1586D30D9C6B6D7584A44D1BB7CD",
+      "bytes": 60593
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_ezi2c.c",
+      "sha256": "97BB0AB4F18A28867B6FE28F8D6E2E59B06DE013B1CF75925498546EC736D1D6",
+      "bytes": 47743
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_ezi2c.h",
+      "sha256": "005479D3BEC3EC97103E2541FC9704521AECC6264A4D1A79658A7098D870067C",
+      "bytes": 16864
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_i2c.c",
+      "sha256": "C836ADF30122D86DDFA4B6BF749749F66D2C337C0C8252D9D93E8CCE80EAF087",
+      "bytes": 120444
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_i2c.h",
+      "sha256": "333A54408199E6A471B29A135EEF932E69036EBAF47F618A9648374A21E2B021",
+      "bytes": 46686
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_spi.c",
+      "sha256": "006CAE49885A04925687002589F806BCDD83E85131C81DFEB044AD93753D5ECE",
+      "bytes": 38515
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_spi.h",
+      "sha256": "BB44C51D6424FE09169F63C6CF6389C3C72A57160287484F420CE0DB5B0FD8CF",
+      "bytes": 46114
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_uart.c",
+      "sha256": "AA4A7775CDF173A5FE251064DCDB7B2C678C797FEB3531A93E9E5AD1D478E7DA",
+      "bytes": 50884
+    },
+    {
+      "path": "common\\src\\drivers\\scb\\cy_scb_uart.h",
+      "sha256": "97E0DA909036ECA4A93ABCC60BC4ECA61961B101F6FF3A18D4E6133531BA8841",
+      "bytes": 49064
+    },
+    {
+      "path": "common\\src\\drivers\\smartio\\cy_smartio.c",
+      "sha256": "A2F816609C60E7F67A6194A90BAD428AEE62FECFA812EE9FD2AD5AB7A36230E7",
+      "bytes": 37215
+    },
+    {
+      "path": "common\\src\\drivers\\smartio\\cy_smartio.h",
+      "sha256": "B0E507B589A7EF730DCA3AF59C79C125585C1FBC33F338C784742633B2BED50E",
+      "bytes": 24687
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\common\\cy_smif_memslot.c",
+      "sha256": "15C7CAD29ABC805277B3DEC8A531D2D0DB1EDF8F3638FB12EF96E5CC9FCEE4F5",
+      "bytes": 42848
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\common\\cy_smif_memslot.h",
+      "sha256": "A1ED1E605D4C051B8962A24D356965F3659BE65B199513794FB41FA733C45677",
+      "bytes": 15633
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\common\\cy_smif.c",
+      "sha256": "7787BE8908F31C16C01E0D8FF17E384B3E0BFC1629683A78A34A4FF36B8054A9",
+      "bytes": 119445
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\common\\cy_smif.h",
+      "sha256": "855C5703B5DD96DC403CA32311F4D05EEA3CC529D408D73FFB8768328DE4B750",
+      "bytes": 52922
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver2\\cy_smif_ver_specific.c",
+      "sha256": "8DE3A32440A6777E977F270EC0FB365D35D1923256E54D004FA3DB2396760C65",
+      "bytes": 31244
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver2\\cy_smif_ver_specific.h",
+      "sha256": "95AB83D45515F11D190EC6CD3B876B5249B75ADB2B1CF9A4C0E5960233CC51DB",
+      "bytes": 11996
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver2\\Readme.txt",
+      "sha256": "F87B81F907375D2E8F25C04ACAFC99A2AC09B6A9CA0EDF02201DAC90F5AF2C04",
+      "bytes": 64
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver3_1\\cy_smif_ver_specific.c",
+      "sha256": "28B5C716527375A8CA473A7210E9B3911D63F20201F2E931E356C4F90C39D739",
+      "bytes": 31803
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver3_1\\cy_smif_ver_specific.h",
+      "sha256": "5BB32B52F597D2798930B3F79E89EFB4761DB2698BD65408FFC531314295F554",
+      "bytes": 12637
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver3_1\\Readme.txt",
+      "sha256": "519451FB798B206E30E393EF8293AD6A7B6A64928984DF8F1DE93D5895F693F3",
+      "bytes": 57
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver4\\cy_smif_ver_specific.c",
+      "sha256": "F75C7A07791F82AC56A3AF5E2D605C6A6D2BE283B45AACE1D893C139F2E326DE",
+      "bytes": 45610
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver4\\cy_smif_ver_specific.h",
+      "sha256": "E2381AF6E961D166D1C36F0844226B2981C64B15BE47536D209FBEB6C1D18218",
+      "bytes": 21401
+    },
+    {
+      "path": "common\\src\\drivers\\smif\\ver4\\Readme.txt",
+      "sha256": "61CDBC29A2B5223217170A2D2803ECD5197EBAF7BCF7D00BADDB12AE47930E13",
+      "bytes": 82
+    },
+    {
+      "path": "common\\src\\drivers\\srom\\cy_srom.c",
+      "sha256": "945C90E0BC7D6AE8EFD09B624C2C2A8402BCA3D54342B5227468E477F3F26FD6",
+      "bytes": 18848
+    },
+    {
+      "path": "common\\src\\drivers\\srom\\cy_srom.h",
+      "sha256": "64709CD54E60AE62158424DF35A154A0259B75BDE47B29914E7BF19A5E0BB767",
+      "bytes": 48660
+    },
+    {
+      "path": "common\\src\\drivers\\sysflt\\cy_sysflt.c",
+      "sha256": "03604AE08FB76EF7E110B42E9057442DE4AACCC10451195F3D456E7687E53FE0",
+      "bytes": 14482
+    },
+    {
+      "path": "common\\src\\drivers\\sysflt\\cy_sysflt.h",
+      "sha256": "79BB95FB3981DB17FB3DC6F273EF4C8F23C7D4A8E76ED1F15B7F5D82E3D1E028",
+      "bytes": 13717
+    },
+    {
+      "path": "common\\src\\drivers\\sysint\\cy_sysint.c",
+      "sha256": "8EE79DECADE239C566CA21864E9F4A5840D3DF0947F9C6C23F8E7BA2A367C81D",
+      "bytes": 26881
+    },
+    {
+      "path": "common\\src\\drivers\\sysint\\cy_sysint.h",
+      "sha256": "94342D6B749EB453B796B163CB552F49259C25F17AF3B2FAFEC86D43EACCBE29",
+      "bytes": 9275
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\cy_syslib.c",
+      "sha256": "96CD904040CF7D660628BD1DAF1A9A2A74D37517C8E138914329799843F933FD",
+      "bytes": 23794
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\cy_syslib.h",
+      "sha256": "C20F7179ED91D621B21B24DCA1CBE6CF595F3FD39241F52EB952E0F96B49917D",
+      "bytes": 43733
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\diab\\cy_syslib_diab.s",
+      "sha256": "99C629DFA0AB6CD66870B0AB2DF301FD5EF584872519BFDBDC12FCE820B1ABDB",
+      "bytes": 3512
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\gcc\\cy_syslib_gcc.S",
+      "sha256": "F815C923B742C439DAD18E8A49342E4B1875932594FA17147A58A9DF5CCE0C7C",
+      "bytes": 3891
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\gcc\\cy_syslib_newlib_systemcalls.c",
+      "sha256": "7CE509D61A6B702BF69A09B6B6A7C3EF84342ED5F1EB2B38C4E2BAD226C2503F",
+      "bytes": 1804
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\ghs\\cy_syslib_ghs.arm",
+      "sha256": "C1174EBF6F92125531FF3739AB6157C365718A4CAB41C73E5C6B1E576CD08137",
+      "bytes": 3607
+    },
+    {
+      "path": "common\\src\\drivers\\syslib\\iar\\cy_syslib_iar.s",
+      "sha256": "889E07145547E97B73CE543BC23F08C0E434FCB014F2599CBD9C98C8C527C9AC",
+      "bytes": 3461
+    },
+    {
+      "path": "common\\src\\drivers\\syspm\\cy_syspm.c",
+      "sha256": "789133BCD293556A0D5107473C541BA8064BA09D55909B63916428A546D66C31",
+      "bytes": 82939
+    },
+    {
+      "path": "common\\src\\drivers\\syspm\\cy_syspm.h",
+      "sha256": "786A484EE032CE5834F4506DCFEEB2485EBB7EFC83A3704B6E121E20466F7415",
+      "bytes": 90710
+    },
+    {
+      "path": "common\\src\\drivers\\sysreset\\cy_sysreset.c",
+      "sha256": "ADB5664FC1D6CED32257AC8FECBA7D90231262957EA32090EA5094B1C209B9A1",
+      "bytes": 6637
+    },
+    {
+      "path": "common\\src\\drivers\\sysreset\\cy_sysreset.h",
+      "sha256": "21C0E86ACFF6FE9AD206CD4D9EE8CCAAC23059888E7DF74E3276008A8A659DF0",
+      "bytes": 7065
+    },
+    {
+      "path": "common\\src\\drivers\\sysrtc\\cy_sysrtc.c",
+      "sha256": "CF5ECEB41B0AB4CEEFB9FFFA626B17ACACE0B817D9A7B31EBEEE280A470525A3",
+      "bytes": 78491
+    },
+    {
+      "path": "common\\src\\drivers\\sysrtc\\cy_sysrtc.h",
+      "sha256": "72727B23B4D653E3A8E79278B57BEB6DFB7EFE794EB4357C1319E5CF339B0C3A",
+      "bytes": 54229
+    },
+    {
+      "path": "common\\src\\drivers\\systick\\cy_systick.c",
+      "sha256": "3D497F9D687B80472CD11C3C9FA246E07305236240F323E3AB7A7B55F937E109",
+      "bytes": 16228
+    },
+    {
+      "path": "common\\src\\drivers\\systick\\cy_systick.h",
+      "sha256": "40DAEADCFBF7AC7F35B59C971CB4ECF8DD7A400FCCC360196C64EC7419D3A3B4",
+      "bytes": 17606
+    },
+    {
+      "path": "common\\src\\drivers\\syswdt\\cy_syswdt.c",
+      "sha256": "E34D9FC5D0CAB68F83F7FA1A0FD42093A850CDDBFE038F655C4B5C785E9C07F5",
+      "bytes": 5559
+    },
+    {
+      "path": "common\\src\\drivers\\syswdt\\cy_syswdt.h",
+      "sha256": "CA0030148CB641D5752A1FAEFC285255A541F966E999C6F09D5E6153573351B3",
+      "bytes": 18054
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_counter.c",
+      "sha256": "20EDE37CA55EDB3D46636D7901491475585A24A42C1C48D95C44978992A04F70",
+      "bytes": 35704
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_counter.h",
+      "sha256": "44C78C3E9B4A315709BFD8421BF49179F9FA3E771B6F4AEF47C8106B3CAC68C8",
+      "bytes": 10657
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_pwm.c",
+      "sha256": "AD2077B13140096261645597C7421DA29E28BCCD2FAA84B29C93924E4A1E8AED",
+      "bytes": 30554
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_pwm.h",
+      "sha256": "DFAE76FE372DF1CF5B1D2D737FCC0D294B29E0A1F7414B2690BD97A02AF6BC90",
+      "bytes": 14217
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_quaddec.c",
+      "sha256": "F0D4D6C97ECFD89A479EB666B4D8CA021A7A4AE8D5873D300B036F34572CF5B7",
+      "bytes": 23870
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_quaddec.h",
+      "sha256": "84BEB63ED3CB35279CB88C7E39274A1154A928851CF83E43F8E8638B488C3B4E",
+      "bytes": 8656
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_sr.c",
+      "sha256": "EF467F7FDDB194E5E70BC13F2204595E9371C2F6392AF729069ACE5B2FAF0D74",
+      "bytes": 22914
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm_sr.h",
+      "sha256": "186BCC334E81EDD098D7B4EA51BFC63FD93818F029399A4D706ED1867230C172",
+      "bytes": 7723
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm.c",
+      "sha256": "F119F1F7A32F5DE35078FECDFAA58D72693FCD2666F765E5B00159CD604A01FF",
+      "bytes": 10532
+    },
+    {
+      "path": "common\\src\\drivers\\tcpwm\\cy_tcpwm.h",
+      "sha256": "FBCCD6412E2585C1FD57A8720A0A155281EB86B45FC2FC0CE3D7770FF65E7F00",
+      "bytes": 14567
+    },
+    {
+      "path": "common\\src\\drivers\\trigmux\\cy_trigmux.c",
+      "sha256": "7156BFC626A37521C58C706DBE07A30EE4CBB969B24042C0506A0BBBA31A4E53",
+      "bytes": 11517
+    },
+    {
+      "path": "common\\src\\drivers\\trigmux\\cy_trigmux.h",
+      "sha256": "B8CE233BB9B9FFED6587A2493516E011C6FE9FE03EB3D39CB579A2BB553EDBF1",
+      "bytes": 8758
+    },
+    {
+      "path": "common\\src\\mw\\button\\cy_button.c",
+      "sha256": "138517523D4A1F571271DB1E3756401C864409367B20741C8FD5BE433265344E",
+      "bytes": 8289
+    },
+    {
+      "path": "common\\src\\mw\\button\\cy_button.h",
+      "sha256": "51E9B67618C6E894095E3944C6B7D8E3909F13328F28669F3031EE002E50CB57",
+      "bytes": 5126
+    },
+    {
+      "path": "common\\src\\mw\\flash\\cy_mw_flash.c",
+      "sha256": "28C639DA4846D95B05374CE72882DFD762EBABB41E85E48FB934106A1FED26B4",
+      "bytes": 19786
+    },
+    {
+      "path": "common\\src\\mw\\flash\\cy_mw_flash.h",
+      "sha256": "1814C0E88CE1E0C1D69A1376E3A3C6CF151FF110F2E1A7F191A1B3351BEFCEEE",
+      "bytes": 2193
+    },
+    {
+      "path": "common\\src\\mw\\semihosting\\cy_semihosting.c",
+      "sha256": "854DAD35845B56DA67FDDE33F5DCA7740D7B35ABB03D44CB3340D492DC7BDAFB",
+      "bytes": 15123
+    },
+    {
+      "path": "common\\src\\mw\\semihosting\\cy_semihosting.h",
+      "sha256": "B2F0D495853DA33A0C0A586C8477241DF84399BF5E47B26EB7514183C1C589D5",
+      "bytes": 6488
+    },
+    {
+      "path": "common\\src\\mw\\sw_timer\\cy_sw_tmr.c",
+      "sha256": "2546029BD600865D406CCD565429AAC20A79ECD46F73DCAAE529B9CB36E9473F",
+      "bytes": 16910
+    },
+    {
+      "path": "common\\src\\mw\\sw_timer\\cy_sw_tmr.h",
+      "sha256": "B37742562EA1E2F3D96C9BB66F2B4A3C7F4827084DDBD1AF01CB37BC0C2787CE",
+      "bytes": 5484
+    },
+    {
+      "path": "common\\src\\startup\\startup_cm4.s",
+      "sha256": "BEF755E86D888C5411E5A0F4E07FB2550D01F2C5C388A7D9E0761EC0B2736DB8",
+      "bytes": 13426
+    },
+    {
+      "path": "common\\src\\startup\\startup_customize.h",
+      "sha256": "72977E160529C90A7FFC9821CAD31DE9ED509470128D7F4445269D9095E7E856",
+      "bytes": 3281
+    },
+    {
+      "path": "common\\src\\startup\\startup.c",
+      "sha256": "2107F1798D1740C34825CDD90BB07D099E3853AB1C031E114F9B569F5E0B5E58",
+      "bytes": 13864
+    },
+    {
+      "path": "common\\src\\startup\\iar\\startup_cm0plus.s",
+      "sha256": "BB55EA27A835AB081411A69E126A3491C5FDCF2133D04B5984F3FF8FF259405F",
+      "bytes": 13812
+    },
+    {
+      "path": "hdr\\rev_a\\bb_bsp_tviibe4m_reva.h",
+      "sha256": "D9DB33F23F9B4F3D218C25F2D1EB48B38BF0EC062ED0F93D66077B6C32094F36",
+      "bytes": 33505
+    },
+    {
+      "path": "hdr\\rev_a\\bb_bsp_tviibe4m_revc.h",
+      "sha256": "B3139F3816676A9C391DACDB8BC35F23F8828B2288E4418802AC616FC4FFFE9B",
+      "bytes": 33487
+    },
+    {
+      "path": "hdr\\rev_a\\bb_bsp_tviibe4m.h",
+      "sha256": "6E0BBE3E796B957B3177DED9FC6C0C634B41FE9F219F2B16E92E5417B31EFF7C",
+      "bytes": 1231
+    },
+    {
+      "path": "hdr\\rev_a\\cy_device_headers.h",
+      "sha256": "15BCEF21E6ADF3B9A179CFC80D14D6B23F7CAC6F391292121AD920E2856CFDD2",
+      "bytes": 2060
+    },
+    {
+      "path": "hdr\\rev_a\\cyt2bl_config.h",
+      "sha256": "B331EC0A98A833C0DB7DD9D3B24340D7C5FCF307AA853C490C6B6C4085981936",
+      "bytes": 335372
+    },
+    {
+      "path": "hdr\\rev_a\\cyt2bl3cae.h",
+      "sha256": "5D9DB0C0AE7207A094D18BAFB72ECB6DAB63DB3A03276C5E9F8C26E8942870E6",
+      "bytes": 191097
+    },
+    {
+      "path": "hdr\\rev_a\\cyt2bl3cas.h",
+      "sha256": "DE16E750A771A8BB28004726E86AB8894704D880D6684D056717A6CA2E541E43",
+      "bytes": 191097
+    },
+    {
+      "path": "hdr\\rev_a\\cyt2bl8cae.h",
+      "sha256": "EB632FA179C6619779AE3A1645F60EDDC4E91F83D2BA92CED0F9371FA59D9B2A",
+      "bytes": 191098
+    },
+    {
+      "path": "hdr\\rev_a\\cyt2bl8cas.h",
+      "sha256": "3788764BA8F2AC44F261D4D2A4BA7E3B0DD493B729ABFD86B670487AEB3DB97E",
+      "bytes": 191098
+    },
+    {
+      "path": "hdr\\rev_a\\gpio_cyt2bl_176_lqfp.h",
+      "sha256": "02443A60F193FF985B069657387073D9AE27AB6AAC4BF7FE5A1224957396D5DE",
+      "bytes": 203739
+    },
+    {
+      "path": "hdr\\rev_a\\gpio_cyt2bl_64_lqfp.h",
+      "sha256": "B333A58E032E4888A156972ED59C706720627212643A8BF4274E6D6E3EC3C953",
+      "bytes": 71663
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_backup_v3.h",
+      "sha256": "4F7875ABA3BA26ED9CA576745F85A8189166E775F8F1070EAD9561CD213F6190",
+      "bytes": 27022
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_canfd.h",
+      "sha256": "AED260EDE52FDF52093D5D1BD1D9B80D48530AAB0B735C7E39BCAFB96784B89C",
+      "bytes": 102984
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_coredefines.h",
+      "sha256": "81471FB7A2539AF391BBFE09466FD869641FFA0637080E337A5D1960A86B72FA",
+      "bytes": 6584
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_cpuss_v2.h",
+      "sha256": "BA783B4CE7421D8DFA5102EAA0D0745F4250A317BF843E44F6A8D806C4E70353",
+      "bytes": 59285
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_crypto_v2.h",
+      "sha256": "ED9F7B44F1890035690AEB54A9F01E1ADE3EC2FC9023617A1DF726F33AC51986",
+      "bytes": 58336
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_cxpi.h",
+      "sha256": "77947BA9FB80BE208C1018074E0DC4F3484142AFDA4A322F3F8413EA2A968FF3",
+      "bytes": 43964
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_dmac_v2.h",
+      "sha256": "BEE6176860BC7E831E9CDE1DEEAE00ED35B36B21DC17B3E973F1A7B2D00093AB",
+      "bytes": 24499
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_dw_v2.h",
+      "sha256": "2FC90A1886A332AA1FA3045DFD156D636F5D18E7AEF5E50637B294181ADD5404",
+      "bytes": 25517
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_efuse_data_v2.h",
+      "sha256": "6587EF9DB9EEA7F241B27B8816831A08B2ED87FA1CA7B8B62C1D7578840038E0",
+      "bytes": 3768
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_efuse_v2.h",
+      "sha256": "2DE1B7FF8824039D1C06B29DB86A52837CF7EA18D4D6B843654BDF8B3887E671",
+      "bytes": 31414
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_evtgen.h",
+      "sha256": "FB613AC2B0611E421F2A38ACEB1F8C63707CA3A33EAAC2857AE16AB2B309BC7D",
+      "bytes": 17040
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_fault_v2.h",
+      "sha256": "498D9281D6A69CCD0595B2B19E0A596D90CFA5AE2EEA092F3B051960EA843D3D",
+      "bytes": 11612
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_flashc_v2.h",
+      "sha256": "D6F34F5A35C10DD2D8B2F8B717AC1E1ED592B0B656E503E9A97488C94ECF1984",
+      "bytes": 42208
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_gpio_v2.h",
+      "sha256": "2C8A2BA2BE635C725DFD77345E60169FD8355A9E9EB89201F342C5F72A989466",
+      "bytes": 45101
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_headers.h",
+      "sha256": "F8573C829347C289ADA4420DA1FC1F09E14B6B99C9279913A4E8974E69AB4E73",
+      "bytes": 1216
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_hsiom_v2.h",
+      "sha256": "516CE3E5E0052218EC2C669FC823FC1D89856B19AA254D319ADB83EE6E2E5C4B",
+      "bytes": 9899
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_ipc_v2.h",
+      "sha256": "5ADFF955E5112CC8BF68017C360E156F1D3C873B7E7CD9FDD7AF0B7C23DE9F91",
+      "bytes": 11239
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_lin.h",
+      "sha256": "0AB17832A6953783AA6813832C017EEFCEF0506891DF6DECE732E6C424632E8E",
+      "bytes": 31792
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_pass.h",
+      "sha256": "8EA12CD34FD0EB4F2A31F15F184153F98A7881B44BF8447AECA6DF07BC939BE7",
+      "bytes": 41975
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_peri_ms_v2.h",
+      "sha256": "F3700C718D5F661C15B8F0A981DDE5322C5783848CE20A65709E7E83B69E832E",
+      "bytes": 72086
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_peri_v2.h",
+      "sha256": "C31AB939425B5931856D9CB0EA00D8B7677F42514902B90992A95E3B980675F6",
+      "bytes": 21712
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_prot_v2.h",
+      "sha256": "12DD264033446EBB1B111D93D88C7DE1522427BE4165E62DE3C373C1A2B9EDFF",
+      "bytes": 38035
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_scb_v2.h",
+      "sha256": "E52AB91D3A6020DBFE706A7693775EBBBCAFEF77968898BDDBB68A29001DD819",
+      "bytes": 83179
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_sflash_v2.h",
+      "sha256": "463870883C4C4CBDE413FF4FAC379FFA44F1D68D74AABFB5AAF8B0DD63629616",
+      "bytes": 32143
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_smartio_v2.h",
+      "sha256": "921291A87760B20609996A66D03F8825D9A0AFDC8806C72F0FACB3F81E470C9D",
+      "bytes": 9652
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_srss_v3.h",
+      "sha256": "885B845E2A05144F2ADB9F5844FA5F650BBB9E6B0235CAD34288B219B6CA7E28",
+      "bytes": 128234
+    },
+    {
+      "path": "hdr\\rev_a\\ip\\cyip_tcpwm_v2.h",
+      "sha256": "A3A32E6BD1D4A7E24DFC3626EAF3829A604C8E12136246BD285681F61CBFBEE3",
+      "bytes": 28925
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_backup.h",
+      "sha256": "6AAF6F0B9611DF66C1B8A8BF6AC4C5608EAE98CB75ADC57D8700E07D26E0E0FC",
+      "bytes": 2592
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_canfd.h",
+      "sha256": "767D2CF62876C8968F3C7461CE4B0A83B4C0E6264F124F44078272F7314F4D4D",
+      "bytes": 51297
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_cpuss.h",
+      "sha256": "30B4444EB4FF1B78C73EF4BE8205BA0DEA2759346AFD77CA691EC80F671481D4",
+      "bytes": 83442
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_crypto.h",
+      "sha256": "AC644384879A495085AFE480F977CBB4B3053DFDD56AFFB77EA885D876E9E479",
+      "bytes": 189891
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_cxpi.h",
+      "sha256": "73CE7A57091F5E803740BB85F65503245C130E99381529B619E2DD4FA14914E5",
+      "bytes": 8552
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_dmac.h",
+      "sha256": "561676059139B08C8FED64DE017549851713CDBE7E06F26886273824DCE63615",
+      "bytes": 8131
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_dw.h",
+      "sha256": "CC65255E586B785FF7D38E37B37AA844AE4823ABCCF7B0EFDCA076ED28819AE3",
+      "bytes": 155606
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_efuse_data.h",
+      "sha256": "3E9102F37D254988B05F5950EDD2D1F5EBD733F9745AC370B1BB5142FDB3FA31",
+      "bytes": 2201
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_efuse.h",
+      "sha256": "7DF8A605F5BDC883DC6801627340BCC69734819E489562CECE4AF859D70721B0",
+      "bytes": 2402
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_evtgen.h",
+      "sha256": "0954C1E1E6F83A40B51AD2A5CC09339FF84FEA5A880E1A06E1DEBAC45515D376",
+      "bytes": 6458
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_fault.h",
+      "sha256": "979D0FD5CADF6CC916431ECFAA2FF7509C5F1C550F5609D5D118DD6E20E427D2",
+      "bytes": 7040
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_flashc.h",
+      "sha256": "4C7961BFE2EF75A53158742CECE05792477705BC4CFF5B7B84E37A1ECF4ACD80",
+      "bytes": 4595
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_gpio.h",
+      "sha256": "7576F4BA7FF4792A6210D3638AFC821578CE334D77AFEFC76AD5BEA3A685E66D",
+      "bytes": 33036
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_hsiom.h",
+      "sha256": "DDEA1987BE23835D07116E53A8DC5F94F01874DE0B57AA314EB1ED01B5034C01",
+      "bytes": 6725
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_ipc.h",
+      "sha256": "4994E9C8DC771CDA35471686252A0DAC4704E1940E486DD708C335385D124060",
+      "bytes": 9392
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_lin.h",
+      "sha256": "321051E915B6A27A1C4F2D0C5419C6D111336D2558D071A446D0F5F507568C0F",
+      "bytes": 14400
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_pass.h",
+      "sha256": "5654BAF8012298D7764D6544CCBE695420203490ED3216975F4AC4C07A9C5ADA",
+      "bytes": 88015
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_peri_ms.h",
+      "sha256": "2EE05BB8A1A21AE6E3685A0F74A69023612039446F485AA0ED9A96B9B389BA0B",
+      "bytes": 619035
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_peri.h",
+      "sha256": "0D74B2BA67F263BA7357F0BA039B98C0C7B33DE6D09495969B56FA19F95639CE",
+      "bytes": 53848
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_prot.h",
+      "sha256": "C24D958E6A97AAD54D5E72E24EABFB5B4D45B3D7E85C152B560FF18AD07B4A17",
+      "bytes": 50075
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_scb.h",
+      "sha256": "525ED5F12269C38D81AD6648E14392174B083DA4392BF02C7976761043719831",
+      "bytes": 208599
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_sflash.h",
+      "sha256": "F5046230B2FED0441B3CBCC05294F6DC10345DA96582B293083292009B62FD94",
+      "bytes": 350306
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_smartio.h",
+      "sha256": "3E90A00E4271EB0B6A42E331B484CE4895E3A36BC84C86684B6F7BFDE9F44777",
+      "bytes": 10957
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_srss.h",
+      "sha256": "EE1C6B2FE1F392C1CAD44E1BD283C424AE7F9FCBE2ADD455582C801D003C4C66",
+      "bytes": 13241
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\cyreg_tcpwm.h",
+      "sha256": "3D37879A7153B106895A409F9CEA3C1BFB891C868CFE3C656FF2DA08C2A53308",
+      "bytes": 170612
+    },
+    {
+      "path": "hdr\\rev_a\\mcureg\\mcureg.h",
+      "sha256": "A8819CA89F79617FE10D6B6E39B3480D0C27A2CD0EB515E58662F922FF6DEDFA",
+      "bytes": 1456
+    },
+    {
+      "path": "LQ_Foc\\Driver\\cy_mw_flash.c",
+      "sha256": "28C639DA4846D95B05374CE72882DFD762EBABB41E85E48FB934106A1FED26B4",
+      "bytes": 19786
+    },
+    {
+      "path": "LQ_Foc\\Driver\\cy_mw_flash.h",
+      "sha256": "1814C0E88CE1E0C1D69A1376E3A3C6CF151FF110F2E1A7F191A1B3351BEFCEEE",
+      "bytes": 2193
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_adc.c",
+      "sha256": "6950E2F1358F0C8CF391085D7197897CC32712EF9291447AEE47717554CB891B",
+      "bytes": 13593
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_adc.h",
+      "sha256": "2D559CA9A185739BAB66EC5FF0F6F467AF3B2BBABBF9300CAAB152C5860A2971",
+      "bytes": 5517
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_as5047p.c",
+      "sha256": "86BC014F1CAD409E1436C3D3C0FD1727B9D34920258F3F5A35CB6B9D06660318",
+      "bytes": 12567
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_as5047p.h",
+      "sha256": "34E18A13C21F092193692DD5ED2F30EEBBABD46FB88D92588B574B4E9AEC9D26",
+      "bytes": 1284
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_can.h",
+      "sha256": "8BAD3332C35BC6BBA27EC5B68064D6336F632642C9376E5886ED8D285B1DE8B4",
+      "bytes": 6879
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_can.o",
+      "sha256": "3439ABA0F237233D1D8294A41670E563BFB68CBFAAD4206A79D00D302771DC62",
+      "bytes": 140517
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_led_key.c",
+      "sha256": "D2D9311F53EB04DA09FA62DEEC7000B9FA94DA6FE768FFB97E8B11A229199ED1",
+      "bytes": 4785
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_led_key.h",
+      "sha256": "55B34F876F8C9DC16ACFE76D2B0E022566F26E2AFDA6B3FA84762F5D4CBFB7FB",
+      "bytes": 3344
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_timer.c",
+      "sha256": "494319B431EC8FC4591869046C537636CDAEF2F8E0402B5873590D4F1B2271DA",
+      "bytes": 4308
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_timer.h",
+      "sha256": "66197646A3CE55E0065DFFAE14C2432B8B7710697B9B221A16BD6047016B5295",
+      "bytes": 3410
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_uart.c",
+      "sha256": "27909438D7C117FC831223DE2E36EC328284016BEAE5506742315EE24A55F8D9",
+      "bytes": 15741
+    },
+    {
+      "path": "LQ_Foc\\Driver\\lq_uart.h",
+      "sha256": "C9484C4ED5FF5960E1FE0903ADCA6A70F2C18DA4675A9DCEDC2FBC15E0E9295D",
+      "bytes": 2382
+    },
+    {
+      "path": "LQ_Foc\\Driver\\sys_tick.c",
+      "sha256": "34AE3534504AD15B0521C5D14C6D21AE4113077732B3A4DF58C51A105F6255E9",
+      "bytes": 5955
+    },
+    {
+      "path": "LQ_Foc\\Driver\\sys_tick.h",
+      "sha256": "59E34D407BB1248BCBBB0464564299B4B74ACFD0566601AAC804F773BD88D867",
+      "bytes": 2410
+    },
+    {
+      "path": "LQ_Foc\\Foc\\allheader.h",
+      "sha256": "AF646FBD992F1F0F215A35E1167999E9FC8238778317D70716246B914CEA5A5C",
+      "bytes": 2707
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_calib_flash.h",
+      "sha256": "0EC98BE0D01E0BC6AF8C174242559F3D91DAAA0101904038F6C948C928EB5698",
+      "bytes": 3953
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_calib_flash.o",
+      "sha256": "0F2F423B0B7C9A4A219D9D8BB33ED5662901DB82F77DCC4A35093CEE9DA8DF4B",
+      "bytes": 71916
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_can.c",
+      "sha256": "ACEE99C3BBE482A66959E8550D7FECC479DA649AE45F91DF95C0DD2D748B9ECF",
+      "bytes": 16155
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_can.h",
+      "sha256": "BFB040C2A35A53F905E0280496A19E9293CB2E0B1DD96EC11A03210B33111EAE",
+      "bytes": 6048
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_control.c",
+      "sha256": "5BB2FC2048181F79AB1AFB43627C3D2D076AEE535D976332F79A40316DA285ED",
+      "bytes": 44221
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_control.h",
+      "sha256": "1BC47F22743D3CE700045C1B11D23BEC35BC6342F4A0645C987C0378D8035653",
+      "bytes": 21670
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_homing.c",
+      "sha256": "A40210C8A085690538D993099D752AF995C0857B67382E5E0525F60F893CB6E9",
+      "bytes": 8671
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_homing.h",
+      "sha256": "7C271B6A48414114E89523C2CC9DA8C3FFF1CC62E5A2052F97D99C732DE77528",
+      "bytes": 2173
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_pwm_adc.c",
+      "sha256": "CB44D4521B51C5ACEEC75B7902B51334BBDDE5C3BA568D66A1ECE100C0E81C2D",
+      "bytes": 28098
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_pwm_adc.h",
+      "sha256": "45324F32040AC09B8A90D16965B5843EDB729EA45D45F0E5D095D5675E28E545",
+      "bytes": 6508
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_transform.c",
+      "sha256": "658DE760D8A8E25228C121EC81CF70AE90301F4A81674B98A233DC3233B0D3CE",
+      "bytes": 30888
+    },
+    {
+      "path": "LQ_Foc\\Foc\\foc_transform.h",
+      "sha256": "A65ECECB4F3E5789F2C3965795449C518183C597A04275B6D8F0317A513E457E",
+      "bytes": 2928
+    },
+    {
+      "path": "src\\cm0_config_dump.c",
+      "sha256": "05B9695D486663137FD4D5FEB1F978E51E56A6ECB258D6B0951C490DE806F0A3",
+      "bytes": 2347
+    },
+    {
+      "path": "src\\cm0_config_dump.h",
+      "sha256": "2D88CE85CB229F3B43D356FF1AED84456589BF743FF0DCD4C7A6CF6F7D14BEE5",
+      "bytes": 663
+    },
+    {
+      "path": "src\\main_cm0plus_simple.c",
+      "sha256": "8F40D51F1BB3A50446D18E487BFC314023EC2942FD30ADC350C205863CFB1E11",
+      "bytes": 553
+    },
+    {
+      "path": "src\\main_cm0plus.c",
+      "sha256": "FC3565762C0ADAC83483EF78ABDBE8360D486F3672B5FD9D01B1C8FB0CDCA833",
+      "bytes": 609
+    },
+    {
+      "path": "src\\main_cm4.c",
+      "sha256": "293E384BF987C0BD33E4FBB2E7B25EFD31E4760F20BB5CC94BD3D02475F48FF3",
+      "bytes": 5623
+    },
+    {
+      "path": "src\\drivers\\canfd\\cy_canfd_config.h",
+      "sha256": "2B1A1A3DCA4ABE7CB10F5D9B4FB6CB6AE9A7C3E15CA4F67C2B00F0CBEE9ABB8A",
+      "bytes": 4255
+    },
+    {
+      "path": "src\\drivers\\cpu\\cy_cpu.c",
+      "sha256": "0FEB5B05873FE67EC23ABCD1D32FE8FA577B36958731EA9E14807C1C9CEA85F5",
+      "bytes": 21183
+    },
+    {
+      "path": "src\\drivers\\cpu\\cy_cpu.h",
+      "sha256": "A5061E6E49597F4528A803555B3B6F997F314C2BF13311DD0970A9A1349586D4",
+      "bytes": 5246
+    },
+    {
+      "path": "src\\drivers\\crypto\\libs\\libcrypto_client_cm4_iar.a",
+      "sha256": "1DBE583E51D2C17A8114C11BF4738AC5CF36EDFC9414B00D106FF58CD20F69A9",
+      "bytes": 66256
+    },
+    {
+      "path": "src\\drivers\\crypto\\libs\\libcrypto_server_cm0plus_iar.a",
+      "sha256": "8BB0149A376FA629E7992C225BDD327D9D77694ACA35B91F74794BF0A6964049",
+      "bytes": 128710
+    },
+    {
+      "path": "src\\drivers\\sysclk\\cy_sysclk.c",
+      "sha256": "8399AD71A5E76D9A617B7A18467B4ECA1214030BB957A3E494232481C2138418",
+      "bytes": 128643
+    },
+    {
+      "path": "src\\drivers\\sysclk\\cy_sysclk.h",
+      "sha256": "DCA4D9201DDF285A1203469203C188F490050D733C9EB133AB109A4D8980FF31",
+      "bytes": 142552
+    },
+    {
+      "path": "src\\drivers\\sysflt\\cy_sysflt_config.h",
+      "sha256": "D8FB935780D897AD5DE67A245293A0CE73B2FC72100AF6DFC5A767011EBE8948",
+      "bytes": 19263
+    },
+    {
+      "path": "src\\interrupts\\rev_a\\cy_interrupt_map_cm0plus.h",
+      "sha256": "EBE0C997A34132C6F8DCBD761A1E3D6B6AD8A09FF8782647676F64F39F2278E9",
+      "bytes": 127115
+    },
+    {
+      "path": "src\\interrupts\\rev_a\\cy_interrupt_map_cm4.h",
+      "sha256": "53059859986646320F47D2D5B5BA2ECC1B3269E048E870C3DDAC8D11BEB16F91",
+      "bytes": 127099
+    },
+    {
+      "path": "src\\interrupts\\rev_a\\cy_interrupt_map.c",
+      "sha256": "EBD596EF3E9E2FA33FD719B094F3257004CB09881914C18DE1266725F2591E50",
+      "bytes": 47271
+    },
+    {
+      "path": "src\\system\\rev_a\\system_cyt2bl.h",
+      "sha256": "35731549923857536E4089B8EBAFD65C58213DBAFA9A893C1C61D083655F9B5F",
+      "bytes": 8080
+    },
+    {
+      "path": "src\\system\\rev_a\\system_tviibe4m_cm0plus.c",
+      "sha256": "1780A25F778AFF134A5FEE060ABB2025577AAEF073311C30B9CC20262C33B168",
+      "bytes": 18953
+    },
+    {
+      "path": "src\\system\\rev_a\\system_tviibe4m_cm4.c",
+      "sha256": "9FE44633DE87048800E9EDD0176E40C323A9B095DCE566DE25A5790FD7414752",
+      "bytes": 5698
+    }
+  ],
+  "preexisting_hex_and_required_object_files": [
+    "cm4_mc\\lqcyt2bl3cm0p.hex",
+    "LQ_Foc\\Driver\\lq_can.o",
+    "LQ_Foc\\Foc\\foc_calib_flash.o"
+  ],
+  "note": "The two source .o files are required prebuilt dependencies. Other copied IDE and browse files are also included in the files list. Existing artifacts do not prove this source version has been built or tested.",
+  "iar_observed": {
+    "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.2\\common\\bin\\IarBuild.exe",
+    "file_version": "9.2.2.10770",
+    "build_and_license_status": "Not tested in this task"
+  },
+  "ownership": "Vendor reference copied by the user; source identity verified by Codex. This record does not establish independent authorship or learner understanding."
+}
+

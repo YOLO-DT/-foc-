@@ -1,0 +1,653 @@
+###############################################################################
+#
+# IAR ELF Linker V9.40.1.364/W64 for ARM                  08/Dec/2026  13:53:54
+# Copyright 2007-2023 IAR Systems AB.
+#
+#    Output file  =
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Exe\lqcyt2bl3cm0p.out
+#    Map file     =
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\List\lqcyt2bl3cm0p.map
+#    Command line =
+#        -f
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Exe\lqcyt2bl3cm0p.out.rsp
+#        (D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\adc_1156576016067624573.dir\cy_adc.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\canfd_10233433437108052004.dir\cy_canfd.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\cpu_889128160371034900.dir\cy_cpu.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\crypto_16086985470715705885.dir\cy_crypto_config.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\cxpi_2444393533405624800.dir\cy_cxpi.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\evtgen_334823483382997616.dir\cy_evtgen.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\flash_10771900796023901406.dir\cy_flash.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\gpio_7767138475947869699.dir\cy_gpio.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\rev_a_3149401780912056222.dir\cy_interrupt_map.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\ipc_10127663802532944517.dir\cy_ipc_drv.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\ipc_10127663802532944517.dir\cy_ipc_pipe.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\ipc_10127663802532944517.dir\cy_ipc_sema.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lin_8200394899258153020.dir\cy_lin.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lvd_6956398666230766099.dir\cy_lvd.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\mcwdt_1345752545237883416.dir\cy_mcwdt.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\dma_4155879149181253644.dir\cy_mdma.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\mpu_18232046351963915028.dir\cy_mpu.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\flash_2118235965851946798.dir\cy_mw_flash.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\dma_4155879149181253644.dir\cy_pdma.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\prot_12064970501132512912.dir\cy_prot.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir\cy_scb_common.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir\cy_scb_ezi2c.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir\cy_scb_i2c.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir\cy_scb_spi.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir\cy_scb_uart.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\smartio_7086124066709229425.dir\cy_smartio.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\srom_4398536432118695858.dir\cy_srom.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysclk_13813994980502423378.dir\cy_sysclk.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysflt_8397175726863736672.dir\cy_sysflt.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysint_9887598671781806691.dir\cy_sysint.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syslib_9257125598890002547.dir\cy_syslib.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syslib_9257125598890002547.dir\cy_syslib_iar.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syspm_12106361516953655693.dir\cy_syspm.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysreset_16093452661247008466.dir\cy_sysreset.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysrtc_12671704776804296374.dir\cy_sysrtc.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\systick_9027353831800503133.dir\cy_systick.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syswdt_7847643897677045957.dir\cy_syswdt.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_counter.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_pwm.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_quaddec.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_sr.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\trigmux_13069766844612980316.dir\cy_trigmux.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir\lq_adc.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir\lq_as5047p.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir\lq_led_key.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir\lq_timer.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir\lq_uart.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\main_cm0plus.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\startup_18000311003899089109.dir\startup.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\startup_18000311003899089109.dir\startup_cm0plus.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir\sys_tick.o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\rev_a_6382579372787222559.dir\system_tviibe4m_cm0plus.o
+#        --no_out_extension -o
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Exe\lqcyt2bl3cm0p.out
+#        --config_def _CORE_cm0plus_=0 --config_def _LINK_flash_=0 --map
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\List\lqcyt2bl3cm0p.map
+#        --config
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\..\common\linker_directives_tviibe4m.icf
+#        --semihosting
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\..\src\drivers\crypto\libs\libcrypto_server_cm0plus_iar.a
+#        --entry __iar_program_start --vfe --text_out locale --cpu=Cortex-M0+
+#        --fpu=None) --dependencies=n
+#        D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Exe\lqcyt2bl3cm0p.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at start of [from 0x1000'0000 to 0x1007'ffff] { section .intvec };
+"P1":  place in [from 0x1000'0000 to 0x1007'ffff] { ro };
+"P2":  place in [from 0x800'0800 to 0x801'ffff] { rw };
+define block HEAP with size = 512, alignment = 8 { };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block HEAP_STACK { block HEAP, last block CSTACK };
+"A2":  place at end of [from 0x800'0800 to 0x801'ffff] { block HEAP_STACK };
+do not initialize { section .intvec_ram };
+initialize by copy { rw };
+
+No sections matched the following patterns:
+
+  ro section .sflash_app_prot  in "P6"
+  ro section .sflash_nar       in "P4"
+  ro section .sflash_pkey      in "P5"
+  ro section .sflash_toc2      in "P7"
+  ro section .sflash_uf_rows   in "P3"
+  ro section .work_flash       in "P8"
+  section .cm4_rom             in "A1"
+
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"P2", part 1 of 3:                          0x604
+  P2-1                         0x800'0800   0x604  <Init block>
+    .data            inited    0x800'0800   0x5fc  cy_interrupt_map.o [19]
+    .data            inited    0x800'0dfc     0x4  cy_interrupt_map.o [19]
+    .data            inited    0x800'0e00     0x4  system_tviibe4m_cm0plus.o [20]
+                             - 0x800'0e04   0x604
+
+"P2", part 2 of 3:                           0x78
+  .bss               zero      0x800'0e04    0x24  cy_syslib.o [28]
+  .bss               zero      0x800'0e28    0x18  cy_syslib.o [28]
+  .bss               zero      0x800'0e40    0x10  cy_srom.o [23]
+  .bss               zero      0x800'0e50     0x4  cy_srom.o [23]
+  .bss               zero      0x800'0e54     0x4  cy_syslib.o [28]
+  .bss               zero      0x800'0e58     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e5c     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e60     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e64     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e68     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e6c     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e70     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e74     0x4  system_tviibe4m_cm0plus.o [20]
+  .bss               zero      0x800'0e78     0x1  cy_mw_flash.o [10]
+  .bss               zero      0x800'0e79     0x1  cy_mw_flash.o [10]
+                             - 0x800'0e7a    0x76
+
+"P2", part 3 of 3:                           0x80
+  .intvec_ram        uninit    0x800'0f00    0x80  startup_cm0plus.o [24]
+                             - 0x800'0f80    0x80
+
+"A2":                                       0x400
+  HEAP_STACK                   0x801'fc00   0x400  <Block>
+    CSTACK                     0x801'fc00   0x400  <Block>
+      CSTACK         uninit    0x801'fc00   0x400  <Block tail>
+                             - 0x802'0000   0x400
+
+"A0":                                        0x80
+  .intvec            ro code  0x1000'0000    0x80  startup_cm0plus.o [24]
+                            - 0x1000'0080    0x80
+
+"P1":                                      0x1129
+  .text              ro code  0x1000'0080   0x2ac  startup.o [24]
+  .text              ro code  0x1000'032c   0x250  system_tviibe4m_cm0plus.o [20]
+  .text              ro code  0x1000'057c    0x5c  cy_syswdt.o [33]
+  .text              ro code  0x1000'05d8    0xae  I32DivModFast.o [38]
+  .text              ro code  0x1000'0688   0x160  cy_mw_flash.o [10]
+  .text              ro code  0x1000'07e8     0x8  startup_cm0plus.o [24]
+  .text              ro code  0x1000'07f0     0x6  startup_cm0plus.o [24]
+  .text              ro code  0x1000'0800    0x1e  cy_syslib_iar.o [28]
+  .text              ro code  0x1000'0820     0x2  IntDivZer.o [38]
+  .text              ro code  0x1000'0824   0x1ac  cy_srom.o [23]
+  .text              ro code  0x1000'09d0    0xc0  strncpy.o [38]
+  .text              ro code  0x1000'0a90    0x46  cy_syslib.o [28]
+  .text              ro code  0x1000'0ad8    0x4e  ABImemcpy.o [38]
+  .text              ro code  0x1000'0b28    0x64  cy_sysint.o [27]
+  .text              ro code  0x1000'0b8c    0x42  ABImemset.o [38]
+  .text              ro code  0x1000'0bce     0x4  cy_syslib.o [28]
+  .text              ro code  0x1000'0bd4   0x184  cy_interrupt_map.o [19]
+  .text              ro code  0x1000'0d58    0x80  lz77_init_single.o [38]
+  .text              ro code  0x1000'0dd8    0x6c  startup_cm0plus.o [24]
+  .rodata            const    0x1000'0e44    0x58  cy_srom.o [23]
+  .rodata            const    0x1000'0e9c    0x54  cy_mw_flash.o [10]
+  .text              ro code  0x1000'0ef0    0x3c  zero_init3.o [38]
+  .text              ro code  0x1000'0f2c    0x28  data_init.o [38]
+  .iar.init_table    const    0x1000'0f54    0x20  - Linker created -
+  .text              ro code  0x1000'0f74    0x20  startup_cm0plus.o [24]
+  .text              ro code  0x1000'0f94    0x1e  cmain.o [38]
+  .text              ro code  0x1000'0fb4     0x4  startup_cm0plus.o [24]
+  .text              ro code  0x1000'0fb8    0x18  main_cm0plus.o [1]
+  .text              ro code  0x1000'0fd0     0x8  exit.o [36]
+  .text              ro code  0x1000'0fd8     0xa  cexit.o [38]
+  .text              ro code  0x1000'0fe4    0x14  exit.o [39]
+  .text              ro code  0x1000'0ff8    0x1c  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1014    0x1c  cstartup_M.o [38]
+  .text              ro code  0x1000'1030     0xc  cy_syslib.o [28]
+  .rodata            const    0x1000'103c     0x8  cy_srom.o [23]
+  .rodata            const    0x1000'1044     0x8  startup.o [24]
+  .rodata            const    0x1000'104c     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'1050     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'1054     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'1058     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'105c     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'1060     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'1064     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'1068     0x4  cy_interrupt_map.o [19]
+  .rodata            const    0x1000'106c     0x4  cy_srom.o [23]
+  .rodata            const    0x1000'1070     0x4  cy_srom.o [23]
+  .rodata            const    0x1000'1074     0x4  cy_sysint.o [27]
+  .text              ro code  0x1000'1078     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'107c     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1080     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1084     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1088     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'108c     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1090     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1094     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'1098     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'109c     0x2  startup_cm0plus.o [24]
+  .text              ro code  0x1000'10a0     0x2  startup_cm0plus.o [24]
+  .rodata            const    0x1000'10a2     0x0  zero_init3.o [38]
+  .rodata            const    0x1000'10a2     0x0  lz77_init_single.o [38]
+  Initializer bytes  const    0x1000'10a2    0x20  <for P2-1>
+                            - 0x1000'10c2  0x1042
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x800'0e7c   0x800'0eff      0x84
+   0x800'0f80   0x801'fbff  0x1'ec80
+  0x1000'11a9  0x1007'ffff  0x7'ee57
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x76:
+           0x800'0e04   0x76
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x20 (2% of destination):
+          0x1000'10a2   0x20
+    1 destination range, total size 0x604:
+           0x800'0800  0x604
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                     ro code  ro data  rw data
+    ------                     -------  -------  -------
+command line/config:
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj: [1]
+    main_cm0plus.o                  24
+    ----------------------------------------------------
+    Total:                          24
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\adc_1156576016067624573.dir: [2]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\canfd_10233433437108052004.dir: [3]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\cpu_889128160371034900.dir: [4]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\crypto_16086985470715705885.dir: [5]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\cxpi_2444393533405624800.dir: [6]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\dma_4155879149181253644.dir: [7]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\evtgen_334823483382997616.dir: [8]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\flash_10771900796023901406.dir: [9]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\flash_2118235965851946798.dir: [10]
+    cy_mw_flash.o                  352       84        2
+    ----------------------------------------------------
+    Total:                         352       84        2
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\gpio_7767138475947869699.dir: [11]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\ipc_10127663802532944517.dir: [12]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lin_8200394899258153020.dir: [13]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir: [14]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lvd_6956398666230766099.dir: [15]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\mcwdt_1345752545237883416.dir: [16]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\mpu_18232046351963915028.dir: [17]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\prot_12064970501132512912.dir: [18]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\rev_a_3149401780912056222.dir: [19]
+    cy_interrupt_map.o             388       63    1'536
+    ----------------------------------------------------
+    Total:                         388       63    1'536
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\rev_a_6382579372787222559.dir: [20]
+    system_tviibe4m_cm0plus.o      592        1       36
+    ----------------------------------------------------
+    Total:                         592        1       36
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir: [21]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\smartio_7086124066709229425.dir: [22]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\srom_4398536432118695858.dir: [23]
+    cy_srom.o                      428      104       20
+    ----------------------------------------------------
+    Total:                         428      104       20
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\startup_18000311003899089109.dir: [24]
+    startup.o                      684        8
+    startup_cm0plus.o              336               128
+    ----------------------------------------------------
+    Total:                       1'020        8      128
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysclk_13813994980502423378.dir: [25]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysflt_8397175726863736672.dir: [26]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysint_9887598671781806691.dir: [27]
+    cy_sysint.o                    100        4
+    ----------------------------------------------------
+    Total:                         100        4
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syslib_9257125598890002547.dir: [28]
+    cy_syslib.o                     86                64
+    cy_syslib_iar.o                 30
+    ----------------------------------------------------
+    Total:                         116                64
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syspm_12106361516953655693.dir: [29]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysreset_16093452661247008466.dir: [30]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysrtc_12671704776804296374.dir: [31]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\systick_9027353831800503133.dir: [32]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syswdt_7847643897677045957.dir: [33]
+    cy_syswdt.o                     92
+    ----------------------------------------------------
+    Total:                          92
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir: [34]
+    ----------------------------------------------------
+    Total:
+
+D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\trigmux_13069766844612980316.dir: [35]
+    ----------------------------------------------------
+    Total:
+
+dl6M_tln.a: [36]
+    exit.o                           8
+    ----------------------------------------------------
+    Total:                           8
+
+m6M_tl.a: [37]
+    ----------------------------------------------------
+    Total:
+
+rt6M_tl.a: [38]
+    ABImemcpy.o                     78
+    ABImemset.o                     66
+    I32DivModFast.o                174
+    IntDivZer.o                      2
+    cexit.o                         10
+    cmain.o                         30
+    cstartup_M.o                    28
+    data_init.o                     40
+    lz77_init_single.o             128
+    strncpy.o                      192
+    zero_init3.o                    60
+    ----------------------------------------------------
+    Total:                         808
+
+shb_l.a: [39]
+    exit.o                          20
+    ----------------------------------------------------
+    Total:                          20
+
+    Gaps                            46
+    Linker created                           32    1'024
+--------------------------------------------------------
+    Grand Total:                 3'994      296    2'810
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base   0x1000'0f54          --   Gb  - Linker created -
+.iar.init_table$$Limit  0x1000'0f74          --   Gb  - Linker created -
+?main                   0x1000'0f95         Code  Gb  cmain.o [38]
+CSTACK$$Base             0x801'fc00          --   Gb  - Linker created -
+CSTACK$$Limit            0x802'0000          --   Gb  - Linker created -
+CopyVectorTable         0x1000'023f   0x32  Code  Lc  startup.o [24]
+CpuUserInt0_Handler     0x1000'0bf1   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt10_Handler    0x1000'108d         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt11_Handler    0x1000'1091         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt12_Handler    0x1000'1095         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt13_Handler    0x1000'1099         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt14_Handler    0x1000'109d         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt15_Handler    0x1000'10a1         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt1_Handler     0x1000'0c15   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt2_Handler     0x1000'0c39   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt3_Handler     0x1000'0c5d   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt4_Handler     0x1000'0c81   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt5_Handler     0x1000'0ca5   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt6_Handler     0x1000'0cc9   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt7_Handler     0x1000'0ced   0x24  Code  Gb  cy_interrupt_map.o [19]
+CpuUserInt8_Handler     0x1000'1085         Code  Wk  startup_cm0plus.o [24]
+CpuUserInt9_Handler     0x1000'1089         Code  Wk  startup_cm0plus.o [24]
+Cy_DefaultUserHandler   0x1000'0bed    0x4  Code  Gb  cy_interrupt_map.o [19]
+Cy_FlashHandler         0x1000'0747   0x34  Code  Lc  cy_mw_flash.o [10]
+Cy_FlashInit            0x1000'077b   0x3c  Code  Gb  cy_mw_flash.o [10]
+Cy_Flashc_InvalidateFlashCacheBuffer
+                        0x1000'0719   0x16  Code  Lc  cy_mw_flash.o [10]
+Cy_Flashc_MainWriteEnable
+                        0x1000'072f    0xc  Code  Lc  cy_mw_flash.o [10]
+Cy_Flashc_WorkWriteEnable
+                        0x1000'073b    0xc  Code  Lc  cy_mw_flash.o [10]
+Cy_IPC_Drv_ClearInterrupt
+                        0x1000'086b   0x18  Code  Lc  cy_srom.o [23]
+Cy_IPC_Drv_GetInterruptStatusMasked
+                        0x1000'0867    0x4  Code  Lc  cy_srom.o [23]
+Cy_IPC_Drv_GetIntrBaseAddr
+                        0x1000'0825   0x2c  Code  Lc  cy_srom.o [23]
+Cy_IPC_Drv_SetInterruptMask
+                        0x1000'0851   0x16  Code  Lc  cy_srom.o [23]
+Cy_RestoreIRQ           0x1000'07f1         Code  Gb  startup_cm0plus.o [24]
+Cy_SaveIRQ              0x1000'07e9         Code  Gb  startup_cm0plus.o [24]
+Cy_Srom_GetApiResponse  0x1000'08d1   0x34  Code  Gb  cy_srom.o [23]
+Cy_Srom_GetResponseType
+                        0x1000'0895   0x34  Code  Gb  cy_srom.o [23]
+Cy_Srom_ISR_ResponseIPC
+                        0x1000'0969   0x54  Code  Lc  cy_srom.o [23]
+Cy_Srom_SetResponseHandler
+                        0x1000'0909   0x5c  Code  Gb  cy_srom.o [23]
+Cy_SysEnableApplCore    0x1000'04e1   0x2c  Code  Gb  system_tviibe4m_cm0plus.o [20]
+Cy_SysGetApplCoreStatus
+                        0x1000'04c1    0xa  Code  Gb  system_tviibe4m_cm0plus.o [20]
+Cy_SysInt_InitIRQ       0x1000'0b29   0x3e  Code  Gb  cy_sysint.o [27]
+Cy_SysInt_SetSystemIrqVector
+                        0x1000'0b67   0x14  Code  Gb  cy_sysint.o [27]
+Cy_SysInt_SystemIrqUserTableRamPointer
+                         0x800'0dfc    0x4  Data  Gb  cy_interrupt_map.o [19]
+Cy_SysLib_DelayCycles   0x1000'0801         Code  Gb  cy_syslib_iar.o [28]
+Cy_SysLib_EnterCriticalSection
+                        0x1000'0811         Code  Gb  cy_syslib_iar.o [28]
+Cy_SysLib_ExitCriticalSection
+                        0x1000'0819         Code  Gb  cy_syslib_iar.o [28]
+Cy_SysLib_FaultHandler  0x1000'0a97   0x34  Code  Gb  cy_syslib.o [28]
+Cy_SysLib_Halt          0x1000'0a91    0x6  Code  Gb  cy_syslib.o [28]
+Cy_SysLib_InvalidateCoreDCacheByAddr
+                        0x1000'0ad5    0x2  Code  Gb  cy_syslib.o [28]
+Cy_SysLib_ProcessingFault
+                        0x1000'0bcf    0x4  Code  Wk  cy_syslib.o [28]
+Cy_SysLib_SvcHandler    0x1000'1031    0xc  Code  Wk  cy_syslib.o [28]
+Cy_SystemIrqUserTable    0x800'0800  0x5fc  Data  Gb  cy_interrupt_map.o [19]
+Cy_WDT_Disable          0x1000'05b9   0x16  Code  Gb  cy_syswdt.o [33]
+Cy_WDT_Lock             0x1000'057d   0x16  Code  Gb  cy_syswdt.o [33]
+Cy_WDT_Unlock           0x1000'0593   0x26  Code  Gb  cy_syswdt.o [33]
+Cy_u32StartupStackEndAddress
+                        0x1000'0e40         Data  Gb  startup_cm0plus.o [24]
+Cy_u32StartupStackStartAddress
+                        0x1000'0e3c         Data  Gb  startup_cm0plus.o [24]
+HEAP_STACK$$Base         0x801'fc00          --   Gb  - Linker created -
+HEAP_STACK$$Limit        0x802'0000          --   Gb  - Linker created -
+HardFault_Handler       0x1000'0f75         Code  Wk  startup_cm0plus.o [24]
+InitRamEcc              0x1000'0121  0x10a  Code  Lc  startup.o [24]
+InitRamEccClearArea     0x1000'022b   0x14  Code  Lc  startup.o [24]
+NMI_Handler             0x1000'1079         Code  Wk  startup_cm0plus.o [24]
+PendSV_Handler          0x1000'107d         Code  Wk  startup_cm0plus.o [24]
+PrepareSystemCallInfrastructure
+                        0x1000'0271   0x92  Code  Lc  startup.o [24]
+Region$$Table$$Base     0x1000'0f54          --   Gb  - Linker created -
+Region$$Table$$Limit    0x1000'0f74          --   Gb  - Linker created -
+Reset_Handler           0x1000'0dd9         Code  Wk  startup_cm0plus.o [24]
+SVC_Handler             0x1000'0ff9         Code  Wk  startup_cm0plus.o [24]
+Startup_Init            0x1000'0111   0x10  Code  Gb  startup.o [24]
+SysTick_Handler         0x1000'1081         Code  Wk  startup_cm0plus.o [24]
+SystemCoreClock          0x800'0e00    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+SystemInit              0x1000'04b3    0xa  Code  Gb  system_tviibe4m_cm0plus.o [20]
+SystemInit_Config       0x1000'032d  0x186  Code  Gb  system_tviibe4m_cm0plus.o [20]
+__NVIC_ClearPendingIRQ  0x1000'0bd5   0x18  Code  Lc  cy_interrupt_map.o [19]
+__NVIC_EnableIRQ        0x1000'0689   0x18  Code  Lc  cy_mw_flash.o [10]
+__NVIC_EnableIRQ        0x1000'0081   0x18  Code  Lc  startup.o [24]
+__NVIC_SetPriority      0x1000'06a1   0x78  Code  Lc  cy_mw_flash.o [10]
+__NVIC_SetPriority      0x1000'0099   0x78  Code  Lc  startup.o [24]
+__Vectors               0x1000'0000          --   Gb  startup_cm0plus.o [24]
+__Vectors_End           0x1000'0080         Data  Gb  startup_cm0plus.o [24]
+__Vectors_Size {Abs}           0x80          --   Gb  startup_cm0plus.o [24]
+__aeabi_idiv0           0x1000'0821         Code  Gb  IntDivZer.o [38]
+__aeabi_memcpy          0x1000'0b0d         Code  Gb  ABImemcpy.o [38]
+__aeabi_memcpy4         0x1000'0ad9         Code  Gb  ABImemcpy.o [38]
+__aeabi_memcpy8         0x1000'0ad9         Code  Gb  ABImemcpy.o [38]
+__aeabi_uidiv           0x1000'05d9         Code  Gb  I32DivModFast.o [38]
+__aeabi_uidivmod        0x1000'05d9         Code  Gb  I32DivModFast.o [38]
+__cm4_vector_base_linker_symbol {Abs}
+                        0x1008'0000         Data  Gb  <internal module>
+__cmain                 0x1000'0f95         Code  Gb  cmain.o [38]
+__ecc_init_sram_end_address {Abs}
+                         0x801'ffff         Data  Gb  <internal module>
+__ecc_init_sram_start_address {Abs}
+                         0x800'0800         Data  Gb  <internal module>
+__exit                  0x1000'0fe5   0x14  Code  Gb  exit.o [39]
+__iar_Memcpy            0x1000'0b19         Code  Gb  ABImemcpy.o [38]
+__iar_Memset4_word      0x1000'0ba1         Code  Gb  ABImemset.o [38]
+__iar_Memset_word       0x1000'0b8d         Code  Gb  ABImemset.o [38]
+__iar_data_init3        0x1000'0f2d   0x28  Code  Gb  data_init.o [38]
+__iar_lz77_init_single3
+                        0x1000'0d59   0x80  Code  Gb  lz77_init_single.o [38]
+__iar_program_start     0x1000'1015         Code  Gb  cstartup_M.o [38]
+__iar_zero_init3        0x1000'0ef1   0x3c  Code  Gb  zero_init3.o [38]
+__low_level_init        0x1000'0fb5         Code  Gb  startup_cm0plus.o [24]
+__ramVectors             0x800'0f00         Data  Gb  startup_cm0plus.o [24]
+__vector_table          0x1000'0000         Data  Gb  startup_cm0plus.o [24]
+__vector_table_0x1c     0x1000'001c         Data  Gb  startup_cm0plus.o [24]
+_call_main              0x1000'0fa1         Code  Gb  cmain.o [38]
+_exit                   0x1000'0fd9         Code  Gb  cexit.o [38]
+cy_assertFileName        0x800'0e28   0x18  Data  Gb  cy_syslib.o [28]
+cy_assertLine            0x800'0e54    0x4  Data  Gb  cy_syslib.o [28]
+cy_delay32kMs            0x800'0e64    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+cy_delayFreqHz           0x800'0e58    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+cy_delayFreqKhz          0x800'0e5c    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+cy_delayFreqMhz          0x800'0e60    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+cy_faultFrame            0x800'0e04   0x24  Data  Gb  cy_syslib.o [28]
+exit                    0x1000'0fd1    0x8  Code  Gb  exit.o [36]
+g_NB_ModeEnabled         0x800'0e79    0x1  Data  Lc  cy_mw_flash.o [10]
+g_completeFlag           0x800'0e78    0x1  Data  Lc  cy_mw_flash.o [10]
+g_debug_error_code       0x800'0e70    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+g_debug_final_clock      0x800'0e74    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+g_debug_pll0_locked      0x800'0e6c    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+g_debug_step             0x800'0e68    0x4  Data  Gb  system_tviibe4m_cm0plus.o [20]
+g_scratch                0x800'0e40   0x10  Data  Lc  cy_srom.o [23]
+gp_srom_resp_handler     0x800'0e50    0x4  Data  Lc  cy_srom.o [23]
+main                    0x1000'0fb9   0x18  Code  Gb  main_cm0plus.o [1]
+strncpy                 0x1000'09d1         Code  Gb  strncpy.o [38]
+
+
+[1] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj
+[2] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\adc_1156576016067624573.dir
+[3] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\canfd_10233433437108052004.dir
+[4] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\cpu_889128160371034900.dir
+[5] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\crypto_16086985470715705885.dir
+[6] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\cxpi_2444393533405624800.dir
+[7] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\dma_4155879149181253644.dir
+[8] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\evtgen_334823483382997616.dir
+[9] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\flash_10771900796023901406.dir
+[10] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\flash_2118235965851946798.dir
+[11] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\gpio_7767138475947869699.dir
+[12] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\ipc_10127663802532944517.dir
+[13] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lin_8200394899258153020.dir
+[14] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lq_driver_9923629870042763350.dir
+[15] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\lvd_6956398666230766099.dir
+[16] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\mcwdt_1345752545237883416.dir
+[17] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\mpu_18232046351963915028.dir
+[18] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\prot_12064970501132512912.dir
+[19] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\rev_a_3149401780912056222.dir
+[20] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\rev_a_6382579372787222559.dir
+[21] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\scb_15977949093504369079.dir
+[22] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\smartio_7086124066709229425.dir
+[23] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\srom_4398536432118695858.dir
+[24] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\startup_18000311003899089109.dir
+[25] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysclk_13813994980502423378.dir
+[26] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysflt_8397175726863736672.dir
+[27] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysint_9887598671781806691.dir
+[28] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syslib_9257125598890002547.dir
+[29] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syspm_12106361516953655693.dir
+[30] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysreset_16093452661247008466.dir
+[31] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\sysrtc_12671704776804296374.dir
+[32] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\systick_9027353831800503133.dir
+[33] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\syswdt_7847643897677045957.dir
+[34] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\tcpwm_17404376965914126457.dir
+[35] = D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Obj\trigmux_13069766844612980316.dir
+[36] = dl6M_tln.a
+[37] = m6M_tl.a
+[38] = rt6M_tl.a
+[39] = shb_l.a
+
+  3'994 bytes of readonly  code memory
+    296 bytes of readonly  data memory
+  2'810 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

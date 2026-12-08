@@ -1,0 +1,120 @@
+Date: 2026-12-08 (Asia/Shanghai)
+Scope: Codex-issued build attempt in the writable development copy; no hardware download.
+Command: "C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\IarBuild.exe" "D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm4_mc\lqcyt2bl3cm4.ewp" -build debug -log all
+Observed initial output: Cleaning... 64 files.
+Build exit code: 1
+Capture limitation: This is a partial, filtered console record; early chunks were not retained in full. It is not a complete build log.
+
+cy_lvd.c
+cy_mcwdt.c
+cy_mpu.c
+cy_prot.c
+cy_scb_common.c
+cy_scb_spi.c
+cy_scb_ezi2c.c
+cy_scb_i2c.c
+cy_scb_uart.c
+cy_smartio.c
+cy_sysflt.c
+cy_sysclk.c
+cy_srom.c
+cy_syslib.c
+cy_sysreset.c
+cy_sysint.c
+cy_syspm.c
+cy_tcpwm.c
+cy_syswdt.c
+cy_tcpwm_counter.c
+cy_systick.c
+cy_sysrtc.c
+cy_mw_flash.c
+cy_semihosting.c
+cy_trigmux.c
+cy_tcpwm_pwm.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+cy_sw_tmr.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+cy_tcpwm_sr.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+cy_interrupt_map.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+cy_tcpwm_quaddec.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+startup.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+lq_timer.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+sys_tick.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+foc_control.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+foc_can.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+lq_adc.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+lq_as5047p.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+system_tviibe4m_cm4.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+lq_led_key.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+lq_uart.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+foc_homing.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+main_cm4.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+foc_transform.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+foc_pwm_adc.c
+Fatal Error[LMS001]: License check failed. Use the IAR License Manager to resolve the problem. 
+Failed to obtain feature: "ARM.EW.COMPILER_STD" version: "1.23".
+No license is available for this feature. Status code 0x12. [LicenseCheck:2.18.5.75, RMS:9.7.0.0036, Feature:ARM.EW.COMPILER, Version:1.23]
+Total number of errors: 19
+Total number of warnings: 0
+Build failed
+
+Subsequent read-only verification of artifacts generated by the user's later build:
+CM4 .out/.hex/.map LastWriteTime: 2026-12-08 14:01:38
+CM4 .out SHA256: 288F58082921EDF0ADC9FEFA0AC5CAACE71E9AE219A353F95D702ACADB05735D
+IAR disassembly at 0x10088424: MOV.W R0, #115200; next instruction calls uart_init.
+IAR disassembly of the 160 MHz / 115200 branch: integer field 0x55 (85); fractional field 26.
+Validation boundary: Artifact existence and disassembly only. The user's complete IDE build log was not captured. No flash readback, UART capture, or hardware validation was performed.
+Documentation correction: IarBuild -make is incremental; -build rebuilds and can clean outputs.
+

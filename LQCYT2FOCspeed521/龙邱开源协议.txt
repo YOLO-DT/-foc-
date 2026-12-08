@@ -1,0 +1,186 @@
+北京龙邱智能科技有限公司开源声明
+
+北京龙邱智能科技有限公司（以下简称“龙邱智能”）就旗下开源软件/硬件项目（以下简称“本项目”），特作如下声明，明确项目使用范围、权利义务及商业使用相关要求，供所有使用者遵守。
+
+一、开源范围
+
+本项目包含但不限于基于 CYT2BL3 芯片的 FOC 电机控制相关代码（如 SPI 驱动、闭环控制、模式切换、正弦查表等）、硬件设计原理图/PCB 文件、技术文档及示例工程，具体以项目仓库中标注的内容为准。
+
+注：本项目中明确标注“闭源”“商业授权”的核心模块，不纳入开源范围，禁止未经授权擅自使用、修改及分发。
+
+二、开源协议
+
+本项目（开源部分）采用 Apache License 2.0（Apache 开源许可证 2.0 版本）开源，非商业用途可遵循该协议的条款对本项目进行使用、修改、复制、分发及二次开发；商业用途需额外遵守本声明第三条第3款及第四条相关规定。
+
+Apache License 2.0 核心条款概要（非商业用途适用）：
+
+- 允许非商业使用：可将本项目开源部分代码用于个人学习、技术交流、非盈利性项目开发；
+
+- 保留版权声明：修改或分发本项目代码时，需保留原始版权、专利、商标及开源协议声明；
+
+- 免责声明：本项目的修改版本需明确标注修改内容，与龙邱智能的原始版本区分；
+
+- 专利授权：贡献者授予您非商业用途下使用其专利的权限，且无需额外授权费用；
+
+- 无担保条款：协议明确规定本项目“按现状提供”，不提供任何形式的明示或默示担保。
+
+三、权利与义务
+
+1. 龙邱智能的权利
+
+- 拥有本项目的原始著作权、专利权及相关知识产权，保留对开源协议及本声明的最终解释权；
+
+- 有权根据技术迭代更新本项目的代码、文档及开源范围，可随时调整开源模块及商业授权要求；
+
+- 有权对本项目的核心技术、未开源模块保留商业授权权限，禁止未经授权的商业使用；
+
+- 有权追究任何违反本声明及开源协议、擅自商业使用本项目的行为的法律责任。
+
+2. 非商业使用者的义务
+
+- 在使用、修改、分发本项目（开源部分）时，必须严格遵守 Apache License 2.0 协议及本声明的全部条款；
+
+- 禁止以龙邱智能的名义进行商业宣传、产品背书，不得将本项目用于违法违规、侵权及损害龙邱智能声誉的场景；
+
+- 基于本项目二次开发的非商业产品，如因代码修改、硬件适配不当导致的任何损失，龙邱智能不承担责任；
+
+- 如需将本项目用于学术研究、论文发表等场景，需标注项目来源及龙邱智能的贡献。
+
+3. 商业使用者的义务（核心条款）
+
+- 任何商业用途（包括但不限于：将本项目代码/硬件设计集成到商业产品、用于商业生产、商业销售、商业服务、盈利性项目开发等），必须提前联系龙邱智能官方，获得书面商业授权许可，未经授权不得擅自用于商业场景；
+
+- 商业授权需遵循龙邱智能的商业授权流程，签订正式授权协议，明确授权范围、使用期限及相关费用（如有）；
+
+- 获得商业授权后，需严格按照授权协议约定使用本项目，不得超出授权范围、擅自修改核心代码或规避授权要求；
+
+- 商业使用过程中，如需技术支持、代码适配等服务，可联系龙邱智能协商相关事宜。
+
+四、商业授权联系方式
+
+如需将本项目用于商业用途，请通过以下官方渠道联系龙邱智能，申请商业授权：
+
+- 官方咨询邮箱：（可填写龙邱智能官方商业授权邮箱）
+
+- 官方联系电话：（可填写龙邱智能商业合作联系电话）
+
+- 官方网址：（可填写龙邱智能官网地址）
+
+注：未通过官方渠道获得商业授权，擅自将本项目用于商业用途的，龙邱智能将依法追究其侵权责任，要求其停止使用、赔偿损失。
+
+五、免责声明
+
+- 本项目仅作为技术交流、学习使用的开源资源，龙邱智能不对本项目的功能性、稳定性、安全性做任何明示或默示的保证；
+
+- 因使用本项目（无论商业或非商业用途）导致的硬件损坏、数据丢失、商业损失、法律纠纷等任何直接或间接损失，龙邱智能不承担任何法律责任；
+
+- 本项目涉及的第三方库、芯片手册、参考资料等内容，其版权归原作者/厂商所有，龙邱智能仅做整合与适配，不享有相关权利，也不承担相关责任；
+
+- 未经商业授权的商业使用行为，产生的一切风险及损失由使用者自行承担，与龙邱智能无关。
+
+六、其他说明
+
+- 本开源声明未提及的事项，非商业用途以 Apache License 2.0 官方协议为准，商业用途以龙邱智能书面授权协议为准；
+
+- 如对本项目的开源范围、协议条款、商业授权有疑问，可通过本声明第四条的官方渠道咨询；
+
+- 本声明的生效、解释及争议解决均适用中华人民共和国法律；
+
+- 本声明自发布之日起生效，龙邱智能有权根据实际情况更新本声明，更新后将在项目仓库显著位置公示。
+
+北京龙邱智能科技有限公司
+
+日期：2026年3月
+Open Source Declaration of Beijing Longqiu Intelligent Technology Co., Ltd.
+
+Beijing Longqiu Intelligent Technology Co., Ltd. (hereinafter referred to as "Longqiu Intelligent") hereby issues the following declaration regarding its open-source software/hardware projects (hereinafter referred to as "this Project"), clarifying the scope of use, rights and obligations of the Project, as well as relevant requirements for commercial use, for all users to abide by.
+
+I. Open Source Scope
+
+This Project includes but is not limited to FOC motor control related codes based on the CYT2BL3 chip (such as SPI driver, closed-loop control, mode switching, sine lookup table, etc.), hardware design schematics/PCB files, technical documents and sample projects. The specific content shall be subject to the annotations in the project repository.
+
+Note: Core modules clearly marked as "Closed Source" or "Commercial Authorization" in this Project are not included in the open-source scope, and any unauthorized use, modification and distribution are prohibited.
+
+II. Open Source License
+
+The open-source part of this Project adopts the Apache License 2.0 (Version 2.0 of the Apache Open Source License) for open source. For non-commercial use, users may use, modify, copy, distribute and redevelop this Project in accordance with the terms of this License; for commercial use, users shall additionally comply with the relevant provisions of Section 3.3 and Chapter IV of this Declaration.
+
+Summary of core terms of the Apache License 2.0 (applicable to non-commercial use):
+
+- Non-commercial use is permitted: The open-source part of this Project may be used for personal learning, technical exchange and non-profit project development;
+
+- Copyright notice shall be retained: When modifying or distributing the code of this Project, the original copyright, patent, trademark and open-source license notices shall be retained;
+
+- Disclaimer: Modified versions of this Project shall clearly indicate the modified content to be distinguished from the original version of Longqiu Intelligent;
+
+- Patent license: Contributors grant you the right to use their patents for non-commercial purposes without additional license fees;
+
+- No warranty clause: The License clearly stipulates that this Project is provided "as is" without any express or implied warranty.
+
+III. Rights and Obligations
+
+1. Rights of Longqiu Intelligent
+
+- It owns the original copyright, patent right and related intellectual property rights of this Project, and reserves the final interpretation right of the open-source license and this Declaration;
+
+- It has the right to update the code, documents and open-source scope of this Project according to technical iteration, and may adjust the open-source modules and commercial authorization requirements at any time;
+
+- It has the right to reserve commercial authorization rights for the core technologies and non-open-source modules of this Project, and any unauthorized commercial use is prohibited;
+
+- It has the right to pursue legal liability for any act that violates this Declaration and the open-source license and arbitrarily uses this Project for commercial purposes.
+
+2. Obligations of Non-Commercial Users
+
+- When using, modifying and distributing the open-source part of this Project, they must strictly abide by the Apache License 2.0 and all terms of this Declaration;
+
+- They are prohibited from conducting commercial promotion or product endorsement in the name of Longqiu Intelligent, and shall not use this Project for illegal, infringing or reputation-damaging scenarios of Longqiu Intelligent;
+
+- For non-commercial products redeveloped based on this Project, Longqiu Intelligent shall not be liable for any losses caused by improper code modification or hardware adaptation;
+
+- If this Project is to be used for academic research, paper publication and other scenarios, the project source and the contribution of Longqiu Intelligent shall be indicated.
+
+3. Obligations of Commercial Users (Core Terms)
+
+- Any commercial use (including but not limited to: integrating the code/hardware design of this Project into commercial products, using it for commercial production, commercial sales, commercial services, profitable project development, etc.) must contact the official of Longqiu Intelligent in advance to obtain a written commercial authorization. Unauthorized use in commercial scenarios is prohibited;
+
+- Commercial authorization shall follow the commercial authorization process of Longqiu Intelligent, and a formal authorization agreement shall be signed to clarify the scope of authorization, term of use and relevant fees (if any);
+
+- After obtaining commercial authorization, users shall use this Project in strict accordance with the provisions of the authorization agreement, and shall not exceed the scope of authorization, arbitrarily modify core codes or evade authorization requirements;
+
+- During commercial use, if technical support, code adaptation and other services are needed, users may contact Longqiu Intelligent to negotiate relevant matters.
+
+IV. Commercial Authorization Contact Information
+
+If you need to use this Project for commercial purposes, please contact Longqiu Intelligent through the following official channels to apply for commercial authorization:
+
+- Official Consultation Email: (Please fill in the official commercial authorization email of Longqiu Intelligent)
+
+- Official Contact Phone: (Please fill in the commercial cooperation contact phone of Longqiu Intelligent)
+
+- Official Website: (Please fill in the official website address of Longqiu Intelligent)
+
+Note: Any unauthorized commercial use of this Project without obtaining commercial authorization through official channels shall result in Longqiu Intelligent pursuing legal liability for infringement, requiring the user to stop use and compensate for losses.
+
+V. Disclaimer
+
+- This Project is only an open-source resource for technical exchange and learning. Longqiu Intelligent does not make any express or implied guarantee for the functionality, stability and security of this Project;
+
+- Longqiu Intelligent shall not be liable for any direct or indirect losses (such as hardware damage, data loss, commercial losses, legal disputes, etc.) caused by the use of this Project (whether for commercial or non-commercial purposes);
+
+- The copyright of third-party libraries, chip manuals, reference materials and other contents involved in this Project belongs to the original authors/manufacturers. Longqiu Intelligent only integrates and adapts them, does not enjoy relevant rights, and does not bear relevant responsibilities;
+
+- All risks and losses arising from unauthorized commercial use shall be borne by the user themselves, and have no connection with Longqiu Intelligent.
+
+VI. Other Instructions
+
+- For matters not mentioned in this Open Source Declaration, non-commercial use shall be subject to the official Apache License 2.0, and commercial use shall be subject to the written authorization agreement of Longqiu Intelligent;
+
+- If you have any questions about the open-source scope, license terms and commercial authorization of this Project, you may consult through the official channels in Chapter IV of this Declaration;
+
+- The entry into force, interpretation and dispute resolution of this Declaration shall be governed by the laws of the People's Republic of China;
+
+- This Declaration shall take effect from the date of issuance. Longqiu Intelligent has the right to update this Declaration according to actual circumstances, and the updated version shall be publicly displayed in a prominent position of the project repository.
+
+Beijing Longqiu Intelligent Technology Co., Ltd.
+
+Date: March 2026

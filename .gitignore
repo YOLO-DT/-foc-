@@ -1,0 +1,21 @@
+# IAR browse cache
+**/BrowseInfo/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Vendor RSA example private-key files; kept only in the original directory
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_IMU521/LQ_Cyt4bb7_WFR_IMU521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key.pem
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_IMU521/LQ_Cyt4bb7_WFR_IMU521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key.txt
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_IMU521/LQ_Cyt4bb7_WFR_IMU521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key_2048.pem
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_IMU521/LQ_Cyt4bb7_WFR_IMU521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key_3072.pem
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_UART_521/LQ_Cyt4bb7_WFR_UART_521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key.pem
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_UART_521/LQ_Cyt4bb7_WFR_UART_521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key.txt
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_UART_521/LQ_Cyt4bb7_WFR_UART_521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key_2048.pem
+/龙邱轮腿机器人FOC及主控参考例程521/LQ_Cyt4bb7_WFR_UART_521/LQ_Cyt4bb7_WFR_UART_521/tviibh4m/src/examples/crypto/ClientRunsOnCM7_0/RSA/key_data/private_key_3072.pem

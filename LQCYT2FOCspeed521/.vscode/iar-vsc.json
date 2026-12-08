@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\lqcyt2bl3cm4.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\lqcyt2bl3cm4.eww": {
+      "configs": {
+        "${workspaceFolder}\\cm4_mc\\lqcyt2bl3cm4.ewp": "debug"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\cm4_mc\\lqcyt2bl3cm4.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.2"
+  }
+}

@@ -1,0 +1,11 @@
+# LQ-CYT2FOC-V3 firmware
+
+- Target: CYT2BL3 CM4, IAR Embedded Workbench 9.2 project `cm4_mc/lqcyt2bl3cm4.ewp` (`debug`). CM0+ is a separate project.
+- Keep hardware drivers in `LQ_Foc/Driver`, FOC control and communications in `LQ_Foc/Foc`, and application scheduling in `src/main_cm4.c`. New C sources must be listed in the CM4 IAR project.
+- Preserve UTF-8 text, existing Chinese comments, vendor sources, and the prebuilt `foc_calib_flash.o`. Do not overwrite calibration storage during software-only validation.
+- UART control profile: SCB5 P7.0/P7.1, 460800 8N1, motor ID 0x56. UART commands are the sole remote control source. MIT-form control uses amperes, radians and seconds, not calibrated torque units.
+- Boot and loss of valid UART commands must leave PWM output at STOP. A deliberate calibration is required before enabling MIT on each boot until calibration storage can identify the motor and pole-pair configuration. The two buttons held during boot request calibration; during normal operation both buttons stop the motor.
+- First bench profile: ZH3620-1, 7 pole pairs inferred from the supplied 14-pole datasheet image, 12 V adjustable supply initially limited to 2 A, q-axis command limit +/-1 A and phase-current trip at 3 A. The 12 A stall figure is not a continuous-current rating. Verify pole-pair count, encoder direction, electrical offset, and protection thresholds on the actual motor before motion tests.
+- Verify host-side framing and control calculations, then build the CM4 project with IAR and test on hardware. Record toolchain/license failures explicitly; host checks do not establish target build or motor safety.
+- `tests/` contains host-only C tests named for the module under test. Build outputs belong in the system temporary directory and may be discarded; never add them to the IAR project.
+- `tools/uart_motor_host/` contains the Windows UART bench application, its launcher, and protocol self-test. Source files stay here. Normal runs and tests build in the system temporary directory, which may be cleared after use. The double-click distribution file `tools/uart_motor_host/UartMotorHost.exe` is built with `Run.ps1 -Package`, may be replaced by a deliberate rebuild, and is not automatically cleaned. This host tool is separate from both IAR firmware projects.

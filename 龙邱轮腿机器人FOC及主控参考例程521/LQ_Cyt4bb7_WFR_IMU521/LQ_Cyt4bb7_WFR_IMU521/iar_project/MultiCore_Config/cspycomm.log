@@ -1,0 +1,492 @@
+apr 30/16:12:19.711 DEBUG2 : 		
+
+StartSession()
+
+apr 30/16:12:19.711 INFO   : Debug Log(info): Loading the CMSIS-DAP driver
+apr 30/16:12:19.711 DEBUG2 : 		-> ConnectToHardware()
+apr 30/16:12:19.711 DEBUG2 : 		-> CreateJetTerminal()
+apr 30/16:12:19.711 DEBUG2 : 		<- CreateJetTerminal()
+apr 30/16:12:19.711 DEBUG2 : 		-> AcquireSigAPIPtr()
+apr 30/16:12:19.711 DEBUG2 : 		  SigAPISetPath('D:\IAR_System\IAR_9.4\arm\bin\jet\bin')
+apr 30/16:12:19.714 DEBUG2 : 		<- AcquireSigAPIPtr()
+apr 30/16:12:19.714 DEBUG2 : 		-> CreateSigProbe()
+apr 30/16:12:19.714 DEBUG2 : 		  SigProbe version: 1.24
+apr 30/16:12:19.714 DEBUG2 : 		<- CreateSigProbe()
+apr 30/16:12:19.714 DEBUG2 : 		-> SigProbeInit()
+apr 30/16:12:19.714 DEBUG2 : 		<- SigProbeInit()
+apr 30/16:12:19.715 INFO   : Debug Log(info): Probe: CMSIS-DAP probe SW module ver 1.24
+
+apr 30/16:12:19.715 INFO   : Probe: CMSIS-DAP probe SW module ver 1.24
+
+apr 30/16:12:19.715 DEBUG2 : 		-> ConnectToProbe()
+apr 30/16:12:19.715 DEBUG2 : 		  ISigProbe::EnumScan()
+apr 30/16:12:19.718 DEBUG2 : 		  scanning finished: found 1 probes
+apr 30/16:12:19.719 DEBUG2 : 		    connection Serial No: LQLink-CMSIS-DAP:LQLINK-V1.0893716803322384944126303134900000
+apr 30/16:12:19.720 DEBUG2 : 		    connection found probes: 
+apr 30/16:12:19.722 INFO   : Debug Log(info): Probe: Connecting to LQLink-CMSIS-DAP:LQLINK-V1.0893716803322384944126303134900000 firmware v.2.1.1
+
+apr 30/16:12:19.722 INFO   : Probe: Connecting to LQLink-CMSIS-DAP:LQLINK-V1.0893716803322384944126303134900000 firmware v.2.1.1
+
+apr 30/16:12:19.722 DEBUG2 : 		<- ConnectToProbe()
+apr 30/16:12:19.722 DEBUG2 : 		-> CreateSigEmus()
+apr 30/16:12:19.722 DEBUG2 : 		  ISigAPI::CreateInstance('ISigEmu', 'EARM', '')
+apr 30/16:12:19.723 DEBUG2 : 		Core 0: sigEmu->LinkAttach(ISigProbe)
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('Emulator', 'cmsisdap')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('Processor', 'Cortex-M0+')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('JtagHeader', 'ARM-SWD')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('CoreSightSWJ', 'SWD')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('JTagSpeed', 'auto')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('BoardCfg', 'D:\IAR_System\IAR_9.4\arm/config/debugger/Infineon/CYT4.ProbeConfig')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('JtagInitDelay', '200,r:300')
+apr 30/16:12:19.723 DEBUG2 : 		  core 0: IsigEmu::ParamSet('BigEndian', '0')
+apr 30/16:12:19.723 DEBUG2 : 		  ISigEmu::LinkAttach('SigTerminalLog'...)
+apr 30/16:12:19.723 DEBUG2 : 		Core 0: sigEmu->LinkAttach(SigTerminalLog)
+apr 30/16:12:19.723 DEBUG2 : 		<- CreateSigEmus()
+apr 30/16:12:19.723 DEBUG2 : 		-> CreateInterfaceComProtocol()
+apr 30/16:12:19.723 DEBUG2 : 		  ISigProbe::AcquireInterface('ComProtocol')
+apr 30/16:12:19.723 DEBUG2 : 		<- CreateInterfaceComProtocol()
+apr 30/16:12:19.723 DEBUG2 : 		-> CollectCoreNames()
+apr 30/16:12:19.724 DEBUG2 : 		<- CollectCoreNames()
+apr 30/16:12:19.724 DEBUG2 : 		-> DoIceConnect()
+apr 30/16:12:19.724 DEBUG2 : 		  core 0: IsigEmu::ParamSet('BoardDID', 'M0+')
+apr 30/16:12:19.724 DEBUG2 : 		Core 0: IceConnect(...)
+apr 30/16:12:19.725 DEBUG2 : 		<- DoIceConnect()
+apr 30/16:12:19.725 DEBUG2 : 		-> DoIceInit()
+apr 30/16:12:19.725 DEBUG2 : 		Core 0: IceInit(...)
+apr 30/16:12:19.727 DEBUG2 : 		ISigEmu::IceVersion(209)
+apr 30/16:12:19.727 INFO   : Debug Log(info): Emulation layer version 5.21
+apr 30/16:12:19.727 DEBUG2 : 		ISigEmu::IceStatus(0)
+apr 30/16:12:19.727 DEBUG2 : 		<- DoIceInit()
+apr 30/16:12:19.727 DEBUG2 : 		-> CreateCmdInterpreter()
+apr 30/16:12:19.727 DEBUG2 : 		  ISigProbe::CreateInstance(..., 'SigCmdInterpreter', '')
+apr 30/16:12:19.728 DEBUG2 : 		<- CreateCmdInterpreter()
+apr 30/16:12:19.728 DEBUG2 : 		  ISigCmdInterpreter::LinkAttach('ISigEmu',...)
+apr 30/16:12:19.728 DEBUG2 : 		-> AcquireA2DInterface()
+apr 30/16:12:19.728 DEBUG2 : 		  ISigProbe::AcquireInterface('ISigA2D')
+apr 30/16:12:19.728 ERROR  :   ConnectToHardware(): Failed to create sigA2D object
+apr 30/16:12:19.729 INFO   : Debug Log(info): Notification to core-connect hookup.
+
+apr 30/16:12:19.729 INFO   : Notification to core-connect hookup.
+
+apr 30/16:12:19.729 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:19.729 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:19.730 INFO   : Debug Log(info): Connected DAP v2 on SWD. Detected DP ID=0x6ba02477.
+
+apr 30/16:12:19.730 INFO   : Connected DAP v2 on SWD. Detected DP ID=0x6ba02477.
+
+apr 30/16:12:19.731 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.APr 0 0x1')
+apr 30/16:12:19.732 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:19.732 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:19.764 INFO   : Debug Log(info): Connecting to TAP#0 DAP AHB-AP port 0x1 (IDR=0x8477'0001).
+
+apr 30/16:12:19.764 INFO   : Connecting to TAP#0 DAP AHB-AP port 0x1 (IDR=0x8477'0001).
+
+apr 30/16:12:19.764 INFO   : Debug Log(info): Recognized CPUID=0x410cc601 Cortex-M0+ r0p1 arch ARMv6-M
+
+apr 30/16:12:19.764 INFO   : Recognized CPUID=0x410cc601 Cortex-M0+ r0p1 arch ARMv6-M
+
+apr 30/16:12:19.765 INFO   : Debug Log(info): Debug resources: 4 instruction comparators, 2 data watchpoints.
+
+apr 30/16:12:19.765 INFO   : Debug resources: 4 instruction comparators, 2 data watchpoints.
+
+apr 30/16:12:19.772 DEBUG2 : 		  ConnectToHardware(), checking status (#1): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:19.772 INFO   : Debug Log(minor): CPU status OK
+apr 30/16:12:19.772 DEBUG2 : 		<- AcquireA2DInterface()
+apr 30/16:12:19.772 DEBUG2 : 		-> AcquireEmuVectInterface()
+apr 30/16:12:19.772 DEBUG2 : 		  ISigEmu::AcquireInterface('ISigEmuVect') (core 0)
+apr 30/16:12:19.772 DEBUG2 : 		<- AcquireEmuVectInterface()
+apr 30/16:12:19.772 DEBUG2 : 		-> AcquireEmuWptInterface()
+apr 30/16:12:19.772 DEBUG2 : 		  ISigEmu::AcquireInterface('ISigEmuWpt')
+apr 30/16:12:19.773 DEBUG2 : 		<- AcquireEmuWptInterface()
+apr 30/16:12:19.773 DEBUG2 : 		-> AcquirePcSamplerInterface()
+apr 30/16:12:19.773 DEBUG2 : 		  ISigEmu::AcquireInterface('ISigPcSampler')
+apr 30/16:12:19.773 DEBUG2 : 		<- AcquirePcSamplerInterface()
+apr 30/16:12:19.773 DEBUG2 : 		<- ConnectToHardware()
+apr 30/16:12:19.774 DEBUG2 : 		>Calling _ExecDevicePreReset
+apr 30/16:12:19.774 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.r 0x17000000 1')
+apr 30/16:12:19.774 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0xf0000fec 0x01')
+apr 30/16:12:19.774 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0x17002004 0x01')
+apr 30/16:12:19.775 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0x17007df8 0x01')
+apr 30/16:12:19.775 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0x402020c4 0x01')
+apr 30/16:12:19.775 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0x17002018 0x01')
+apr 30/16:12:19.776 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0xf0000fe0 0x01')
+apr 30/16:12:19.776 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0xf0000fe4 0x01')
+apr 30/16:12:19.776 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.r 0xf0000fe8 0x01')
+apr 30/16:12:19.777 INFO   : Debug Log(user): DMAC: Family ID: 0x107, Series: CYT3BB/CYT4BB, Major.Minor Rev.: 1.2, Silicon ID: 0xe91e
+apr 30/16:12:19.777 INFO   : Debug Log(user): DMAC: FlashBoot Ver.: 3.1.0.554, TOC2 Flags: 0x243, Protection: NORMAL
+apr 30/16:12:19.777 DEBUG2 : 		<Call to _ExecDevicePreReset completed successfully
+apr 30/16:12:19.777 DEBUG2 : 		<Call to execUserPreReset: macro undefined
+apr 30/16:12:19.777 DEBUG2 : 		->   LowLevelReset(system, delay 200)
+apr 30/16:12:19.777 INFO   : Debug Log(info): LowLevelReset(system, delay 200)
+apr 30/16:12:19.777 DEBUG2 : 		  core 0: IsigEmu::ParamSet('JtagInitDelay', '200,r:300')
+apr 30/16:12:19.777 DEBUG2 : 		  core 0: IsigEmu::ParamSet('ResetStyle', 'SYSTEM')
+apr 30/16:12:19.777 DEBUG2 : 		Core 0: system reset
+apr 30/16:12:19.991 INFO   : Debug Log(info): Processor did not stop on system reset.
+
+apr 30/16:12:19.991 INFO   : Processor did not stop on system reset.
+
+apr 30/16:12:19.991 DEBUG2 : 		->   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:19.993 INFO   : Debug Log(info): The processor cannot be debugged.
+
+apr 30/16:12:19.993 INFO   : The processor cannot be debugged.
+
+apr 30/16:12:19.993 INFO   : Debug Log(info): The debug registers are not accessible or
+
+apr 30/16:12:19.993 INFO   : The debug registers are not accessible or
+
+apr 30/16:12:19.994 INFO   : Debug Log(info): the CPU clock is stalled by the memory controller.
+
+apr 30/16:12:19.994 INFO   : the CPU clock is stalled by the memory controller.
+
+apr 30/16:12:19.994 INFO   : Debug Log(info): Reset or power cycle the board.
+
+apr 30/16:12:19.994 INFO   : Reset or power cycle the board.
+
+apr 30/16:12:19.994 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x81: CPU_STATUS_MPOWER | CPU_STATUS_MERR>) = 0
+apr 30/16:12:19.994 INFO   : Debug Log(info): CPU status FAILED
+apr 30/16:12:19.995 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:19.995 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:19.998 DEBUG2 : 		ISigCmdInterpreter::Execute('dap.APr 0 0x1')
+apr 30/16:12:19.998 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:19.998 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:20.031 INFO   : Debug Log(info): Connecting to TAP#0 DAP AHB-AP port 0x1 (IDR=0x8477'0001).
+
+apr 30/16:12:20.031 INFO   : Connecting to TAP#0 DAP AHB-AP port 0x1 (IDR=0x8477'0001).
+
+apr 30/16:12:20.031 INFO   : Debug Log(info): Recognized CPUID=0x410cc601 Cortex-M0+ r0p1 arch ARMv6-M
+
+apr 30/16:12:20.031 INFO   : Recognized CPUID=0x410cc601 Cortex-M0+ r0p1 arch ARMv6-M
+
+apr 30/16:12:20.032 INFO   : Debug Log(info): Debug resources: 4 instruction comparators, 2 data watchpoints.
+
+apr 30/16:12:20.032 INFO   : Debug resources: 4 instruction comparators, 2 data watchpoints.
+
+apr 30/16:12:20.037 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.037 INFO   : Debug Log(minor): CPU status OK
+apr 30/16:12:20.037 DEBUG2 : 		<-   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.240 DEBUG2 : 		->   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.240 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.240 DEBUG2 : 		<-   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.240 ERROR  : LowLevelReset() returned Failure while executing the operation
+apr 30/16:12:20.240 DEBUG2 : 		<-   LowLevelReset(system, delay 200)
+apr 30/16:12:20.240 DEBUG2 : 		->   StartSession(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.241 DEBUG2 : 		  StartSession(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.241 DEBUG2 : 		<-   StartSession(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.241 DEBUG2 : 		StartSession() checking powerCore 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.241 DEBUG2 : 		Core 0: IceInfo(0, ...)
+apr 30/16:12:20.248 DEBUG2 : 		============== Starting flash pass 0
+apr 30/16:12:20.248 DEBUG2 : 		============== Downloading flashloader
+apr 30/16:12:20.248 DEBUG2 : 		<Call to _ExecDeviceFlashInit: macro undefined
+apr 30/16:12:20.248 DEBUG2 : 		>Calling execUserFlashInit
+apr 30/16:12:20.249 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0xe000ed00, 4 bytes [by 4] = [ 01 c6 0c 41 ])
+apr 30/16:12:20.249 DEBUG2 : 		<Call to execUserFlashInit completed successfully
+apr 30/16:12:20.535 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040000, 2304 bytes [by 0] = [ 00 00 08 28 51 08 04 28 ... ])
+apr 30/16:12:20.543 DEBUG2 : 		============== Running flashloader
+apr 30/16:12:20.543 INFO   : Debug Log(info): Loaded debugee: D:\IAR_System\IAR_9.4\arm/config/flashloader/Infineon/FlashTVIIBH_256K.out
+apr 30/16:12:20.543 DEBUG2 : 		<Call to _ExecDeviceFlashPreReset: macro undefined
+apr 30/16:12:20.544 DEBUG2 : 		<Call to execUserFlashPreReset: macro undefined
+apr 30/16:12:20.544 DEBUG2 : 		-> LowLevelReset(0)
+apr 30/16:12:20.544 DEBUG2 : 		->   LowLevelReset(software, delay 200)
+apr 30/16:12:20.544 DEBUG2 : 		  core 0: IsigEmu::ParamSet('JtagInitDelay', '200,r:300')
+apr 30/16:12:20.544 DEBUG2 : 		LowLevelSoftwareReset(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.544 DEBUG2 : 		  core 0: IsigEmu::ParamSet('ResetStyle', 'SOFTWARE')
+apr 30/16:12:20.544 DEBUG2 : 		Core 0: LowLevelSoftwareReset()
+apr 30/16:12:20.555 DEBUG2 : 		->   LowLevelSoftwareReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.560 DEBUG2 : 		  LowLevelSoftwareReset(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.560 DEBUG2 : 		<-   LowLevelSoftwareReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.770 DEBUG2 : 		->   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.770 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.770 DEBUG2 : 		<-   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:20.770 DEBUG2 : 		<-   LowLevelReset(software, delay 200)
+apr 30/16:12:20.770 DEBUG2 : 		<- LowLevelReset(0)
+apr 30/16:12:20.771 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040000, 4 bytes [by 4] = [ 00 00 08 28 ])
+apr 30/16:12:20.771 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040004, 4 bytes [by 4] = [ 51 08 04 28 ])
+apr 30/16:12:20.771 DEBUG2 : 		CpuRegSet(Core 0, SP_Main ->17) = 0x28080000 (671612928)
+apr 30/16:12:20.773 DEBUG2 : 		CpuRegSet(Core 0, PC ->15) = 0x28040850 (671352912)
+apr 30/16:12:20.773 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:20.773 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:20.774 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x28040850 (671352912)
+apr 30/16:12:20.774 INFO   : Debug Log(info): Target reset
+apr 30/16:12:20.774 DEBUG2 : 		<Call to _ExecDeviceFlashReset: macro undefined
+apr 30/16:12:20.774 DEBUG2 : 		>Calling execUserFlashReset
+apr 30/16:12:20.775 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0xe000ed00, 4 bytes [by 4] = [ 01 c6 0c 41 ])
+apr 30/16:12:20.775 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0xe000ed08, 4 bytes [by 4] = [ 00 00 00 00 ])
+apr 30/16:12:20.775 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0xe000e100, 4 bytes [by 4] = [ 03 00 00 00 ])
+apr 30/16:12:20.776 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0xe000e400, 4 bytes [by 4] = [ 40 00 00 00 ])
+apr 30/16:12:20.776 DEBUG2 : 		<Call to execUserFlashReset completed successfully
+apr 30/16:12:20.778 DEBUG2 : 		SetCodeBreak(<9:0xf000000000000000>, 1 units, 'C-SPY Terminal I/O && library support module')
+apr 30/16:12:20.779 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe3c, 4 bytes [by 4] = [ 00 00 00 00 ])
+apr 30/16:12:20.779 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 10 00 00 00 00 ... ])
+apr 30/16:12:20.780 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040850 (671352912)
+apr 30/16:12:20.780 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352912)
+apr 30/16:12:20.781 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:20.781 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:20.782 DEBUG2 : 		SetCodeBreak(<0:0x280400cc>, 1 units, '')
+apr 30/16:12:20.782 DEBUG2 : 		  SetCodeBreak(): BreakSetAttr(bank 0, count 1, addr 0x280400cc, attr <0x2000d: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_HW>)
+apr 30/16:12:20.785 DEBUG2 : 		  SetBreakpoint(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:20.786 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:20.786 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:20.786 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040850 (671352912)
+apr 30/16:12:20.787 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040850, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:20.787 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.787 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:20.797 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:20.797 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:20.797 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:20.797 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 2 polls in 0.001s
+apr 30/16:12:20.797 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:20.797 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:20.797 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:20.797 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:20.797 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:20.798 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 10 00 00 00 00 ... ])
+apr 30/16:12:20.798 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040900, 16 bytes [by 0] = [ 00 00 00 10 00 80 00 00 ... ])
+apr 30/16:12:20.799 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 00 02 00 00 00 ... ])
+apr 30/16:12:20.799 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040860 (671352928)
+apr 30/16:12:20.799 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352928)
+apr 30/16:12:20.800 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x41000000 (1090519040)
+apr 30/16:12:20.800 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x41000000 (1090519040)
+apr 30/16:12:20.801 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:20.801 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:20.801 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040860 (671352928)
+apr 30/16:12:20.801 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040860, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:20.802 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:20.802 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:20.919 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:20.919 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:20.919 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:20.919 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 411 polls in 0.111s
+apr 30/16:12:20.920 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:20.920 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:20.920 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:20.920 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:20.920 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:20.921 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 00 00 00 00 00 ... ])
+apr 30/16:12:20.921 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040900, 43008 bytes [by 0] = [ 00 00 02 28 6d 9c 00 10 ... ])
+apr 30/16:12:21.061 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 10 00 a8 00 00 ... ])
+apr 30/16:12:21.062 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040858 (671352920)
+apr 30/16:12:21.062 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352920)
+apr 30/16:12:21.063 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.063 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.064 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:21.064 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:21.064 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040858 (671352920)
+apr 30/16:12:21.064 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040858, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:21.064 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:21.064 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:21.112 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:21.112 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:21.112 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:21.112 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 144 polls in 0.04s
+apr 30/16:12:21.112 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:21.112 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:21.112 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:21.112 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:21.112 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:21.113 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 10 00 00 00 00 ... ])
+apr 30/16:12:21.113 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040900, 8 bytes [by 0] = [ 00 00 08 10 00 80 00 00 ])
+apr 30/16:12:21.114 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 00 01 00 00 00 ... ])
+apr 30/16:12:21.114 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040860 (671352928)
+apr 30/16:12:21.114 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352928)
+apr 30/16:12:21.115 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.115 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.116 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:21.116 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:21.116 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040860 (671352928)
+apr 30/16:12:21.117 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040860, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:21.117 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:21.117 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:21.175 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:21.175 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:21.175 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:21.175 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 187 polls in 0.051s
+apr 30/16:12:21.175 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:21.176 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:21.176 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:21.176 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:21.176 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:21.176 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 00 00 00 00 00 ... ])
+apr 30/16:12:21.176 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040900, 11776 bytes [by 0] = [ 00 00 08 28 6d 25 08 10 ... ])
+apr 30/16:12:21.214 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 08 10 00 2e 00 00 ... ])
+apr 30/16:12:21.215 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040858 (671352920)
+apr 30/16:12:21.215 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352920)
+apr 30/16:12:21.216 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.216 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.216 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:21.217 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:21.217 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040858 (671352920)
+apr 30/16:12:21.217 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040858, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:21.217 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:21.217 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:21.235 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:21.235 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:21.235 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:21.235 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 40 polls in 0.011s
+apr 30/16:12:21.235 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:21.236 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:21.236 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:21.236 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:21.236 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:21.236 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 08 10 00 00 00 00 ... ])
+apr 30/16:12:21.237 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040900, 8 bytes [by 0] = [ 00 00 28 10 00 80 00 00 ])
+apr 30/16:12:21.237 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 00 01 00 00 00 ... ])
+apr 30/16:12:21.238 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040860 (671352928)
+apr 30/16:12:21.238 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352928)
+apr 30/16:12:21.238 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.238 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.239 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:21.239 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:21.239 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040860 (671352928)
+apr 30/16:12:21.239 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040860, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:21.240 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:21.240 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:21.299 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:21.299 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:21.299 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:21.299 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 193 polls in 0.053s
+apr 30/16:12:21.299 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:21.300 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:21.300 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:21.300 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:21.300 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:21.300 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 00 00 00 00 00 00 ... ])
+apr 30/16:12:21.301 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x28040900, 11264 bytes [by 0] = [ 00 00 0c 28 ed 24 28 10 ... ])
+apr 30/16:12:21.337 DEBUG2 : 		  WritePostCache(): MemWrite(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 28 10 00 2c 00 00 ... ])
+apr 30/16:12:21.338 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040858 (671352920)
+apr 30/16:12:21.338 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352920)
+apr 30/16:12:21.339 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.339 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.340 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:21.340 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:21.340 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040858 (671352920)
+apr 30/16:12:21.340 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040858, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:21.340 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:21.340 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:21.358 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:21.358 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:21.358 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:21.358 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 38 polls in 0.01s
+apr 30/16:12:21.358 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:21.359 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:21.359 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:21.359 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:21.359 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:21.360 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 28 10 00 00 00 00 ... ])
+apr 30/16:12:21.360 DEBUG2 : 		Write reg 1 of 1: PC[0x1f0] = 0x28040868 (671352936)
+apr 30/16:12:21.360 DEBUG2 : 		CpuRegSet(Core 0, 15, 671352936)
+apr 30/16:12:21.360 DEBUG2 : 		CpuRegGet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.360 DEBUG2 : 		CpuRegSet(Core 0, XPSR ->16) = 0x61000000 (1627389952)
+apr 30/16:12:21.361 DEBUG2 : 		PlDriver::Go(core 0): mIsExecuting[0] = true
+apr 30/16:12:21.361 DEBUG2 : 		-> LowLevelGo(core 0)
+apr 30/16:12:21.361 DEBUG2 : 		CpuRegGet(Core 0, PC ->15) = 0x28040868 (671352936)
+apr 30/16:12:21.362 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x28040868, 2 bytes [by 2] = [ ff f7 ])
+apr 30/16:12:21.362 DEBUG2 : 		  LowLevelGo(core 0) [multi = false], CpuStatus(): Core 0: CpuStatus(status = <0x1: CPU_STATUS_MPOWER>) = 0
+apr 30/16:12:21.362 DEBUG2 : 		Core 0:   LowLevelGo(core 0) [multi = false], CpuGo()
+apr 30/16:12:21.369 DEBUG2 : 		CpuRegGet(Core 0, PC -> 15) = 0x280400cc (671350988)
+apr 30/16:12:21.369 DEBUG2 : 		LowLevelGo(core 0): errNo == ERR_OK, cpu status = not running, not sleeping, cpu power = 1 --> Exit LowLevelGo loop
+apr 30/16:12:21.369 DEBUG2 : 		LowLevelGo(core 0): Setting single mIsExecuting[0] = false [multi == false]
+apr 30/16:12:21.369 DEBUG2 : 		LowLevelGo(core 0): CPU core 0 is now stopped, after 2 polls in 0s
+apr 30/16:12:21.370 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x280400cc, 2 bytes [by 2] = [ fe e7 ])
+apr 30/16:12:21.370 DEBUG2 : 		  GetStopBreaks(): BreakGetAttr(bank 0, count 1, addr 0x280400cc, attr <0x20405: CPUMODE(THUMB) | SIGEMU_BRK_ATTR_SET | SIGEMU_BRK_ATTR_SW | SIGEMU_BRK_ATTR_LITTLEENDIAN>)
+apr 30/16:12:21.370 DEBUG2 : 		LowLevelGo(core 0): Stopped at breakpoint
+apr 30/16:12:21.370 DEBUG2 : 		<- LowLevelGo(core 0)
+apr 30/16:12:21.370 DEBUG2 : 		PlDriver::Go(core 0): goStatus = 0
+apr 30/16:12:21.371 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x2807fe28, 20 bytes [by 0] = [ 00 00 28 10 00 00 00 00 ... ])
+apr 30/16:12:21.371 DEBUG2 : 		CpuRegGet(Core 0, LR -> 14) = 0x28040871 (671352945)
+apr 30/16:12:21.371 DEBUG2 : 		CpuRegGet(Core 0, XPSR -> 16) = 0x61000000 (1627389952)
+apr 30/16:12:21.415 DEBUG2 : 		ClearCodeBreak(<0:0x280400cc>, 1 units)
+apr 30/16:12:21.415 DEBUG2 : 		  ClearCodeBreak(): BreakClr(bank 0, count 1, addr 0x280400cc)
+apr 30/16:12:21.417 DEBUG2 : 		<Call to _ExecDeviceFlashExit: macro undefined
+apr 30/16:12:21.417 DEBUG2 : 		<Call to execUserFlashExit: macro undefined
+apr 30/16:12:21.417 INFO   : Debug Log(info): Unloaded macro file: D:\IAR_System\IAR_9.4\arm/config/flashloader/Infineon/FlashTVII.mac
+apr 30/16:12:21.435 INFO   : Debug Log(info): Downloaded F:\LQ_Project\CYT\CYT4\LQ_CYT4BB7_Library260421\iar_project\Debug_m0_plus\Exe\cyt4bb7_cm0_plus.out to flash memory.
+apr 30/16:12:21.437 INFO   : Debug Log(info): 65160 bytes downloaded into FLASH (29.02 Kbytes/sec)
+apr 30/16:12:21.461 DEBUG2 : 		============== Finishing flash pass
+apr 30/16:12:21.461 DEBUG2 : 		============== Start loading application
+apr 30/16:12:21.461 DEBUG2 : 		PrepareDownload()
+apr 30/16:12:21.461 DEBUG2 : 		->   LowLevelReset(system, delay 200)
+apr 30/16:12:21.461 DEBUG2 : 		  core 0: IsigEmu::ParamSet('JtagInitDelay', '200,r:300')
+apr 30/16:12:21.461 DEBUG2 : 		  core 0: IsigEmu::ParamSet('ResetStyle', 'SYSTEM')
+apr 30/16:12:21.461 DEBUG2 : 		Core 0: system reset
+apr 30/16:12:21.667 INFO   : Processor did not stop on system reset.
+
+apr 30/16:12:21.667 DEBUG2 : 		->   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:21.668 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x81: CPU_STATUS_MPOWER | CPU_STATUS_MERR>) = 0
+apr 30/16:12:21.669 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:21.669 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:21.669 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:21.669 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:21.670 INFO   : Cannot initialize DAP access.
+
+apr 30/16:12:21.670 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x80: CPU_STATUS_MERR>) = 0
+apr 30/16:12:21.670 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:21.670 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:21.670 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:21.670 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:21.671 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x80: CPU_STATUS_MERR>) = 0
+apr 30/16:12:21.671 DEBUG2 : 		<-   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:21.885 DEBUG2 : 		->   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:21.886 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:21.886 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:21.887 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:21.887 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:21.887 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x80: CPU_STATUS_MERR>) = 0
+apr 30/16:12:21.888 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:21.888 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:21.888 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:21.888 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:21.889 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x80: CPU_STATUS_MERR>) = 0
+apr 30/16:12:21.889 DEBUG2 : 		>Calling _ExecDeviceCoreConnect
+apr 30/16:12:21.889 DEBUG2 : 		ISigCmdInterpreter::Execute('/noerror dap.RDPr 0')
+apr 30/16:12:21.890 DEBUG2 : 		<Call to _ExecDeviceCoreConnect completed successfully
+apr 30/16:12:21.890 DEBUG2 : 		<Call to execUserCoreConnect: macro undefined
+apr 30/16:12:21.890 DEBUG2 : 		  LowLevelReset(): Core 0: CpuStatus(status = <0x80: CPU_STATUS_MERR>) = 0
+apr 30/16:12:21.890 DEBUG2 : 		<-   LowLevelReset(): WaitForCpuResetToComplete(core 0)
+apr 30/16:12:21.890 ERROR  : LowLevelReset() returned Failure while executing the operation
+apr 30/16:12:21.890 DEBUG2 : 		<-   LowLevelReset(system, delay 200)
+apr 30/16:12:21.920 DEBUG2 : 		ClearCodeBreak(<9:0xf000000000000000>, 1 units)
+apr 30/16:12:21.922 DEBUG2 : 		>Calling _ExecDevicePreload
+apr 30/16:12:21.922 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x40240000, 4 bytes [by 4] = [ 40 b9 38 dd ])
+apr 30/16:12:21.922 ERROR  : MemRead() returned Called in wrong context ;   ReadPostCache(): 
+apr 30/16:12:21.922 INFO   : Debug Log(error): D:\IAR_System\IAR_9.4\arm/config/debugger/Infineon/CYTVII_Common.dmac(111,49): Error: Operation error. 
+apr 30/16:12:21.922 DEBUG2 : 		<Call to _ExecDevicePreload failed
+apr 30/16:12:21.922 INFO   : Debug Log(warning): Error while calling macro execUserPreload
+apr 30/16:12:22.556 INFO   : Debug Log(info): Loaded debugee: F:\LQ_Project\CYT\CYT4\LQ_CYT4BB7_Library260421\iar_project\Debug_m0_plus\Exe\cyt4bb7_cm0_plus.out
+apr 30/16:12:22.577 INFO   : Debug Log(info): Loaded extra image: F:\LQ_Project\CYT\CYT4\LQ_CYT4BB7_Library260421\iar_project\Debug_m7_0\Exe\cyt4bb7_cm7_0.hex, image ID 3
+apr 30/16:12:22.579 INFO   : Debug Log(info): Loaded extra image: F:\LQ_Project\CYT\CYT4\LQ_CYT4BB7_Library260421\iar_project\Debug_m7_1\Exe\cyt4bb7_cm7_1.hex, image ID 4
+apr 30/16:12:22.596 DEBUG2 : 		-------------- Download, suppress = 1
+apr 30/16:12:22.596 DEBUG2 : 		-------------- Verify 1
+apr 30/16:12:22.597 DEBUG2 : 		  ReadPostCache(): MemRead(core 0, 0:0x10000000, 42708 bytes [by 0] = [ 00 00 00 00 00 00 00 00 ... ])
+apr 30/16:12:22.597 ERROR  : MemRead() returned Called in wrong context ;   ReadPostCache(): 
+apr 30/16:12:22.597 DEBUG2 : 		StopDownload()
+apr 30/16:12:22.597 DEBUG2 : 		VectorCatchGet(core 0, allowed mask 0xff, current mask 0x0)
+apr 30/16:12:22.597 DEBUG2 : 		VectorCatchSet(core 0, mask 0x80)
+apr 30/16:12:22.704 INFO   : Debug Log(info): LowLevelReset(software, delay 200)
+apr 30/16:12:22.704 INFO   : Debug Log(info): LowLevelReset(system, delay 200)
+apr 30/16:12:22.704 INFO   : Debug Log(info): Processor did not stop on system reset.
+
+apr 30/16:12:22.704 INFO   : Debug Log(info): CPU status FAILED
+apr 30/16:12:22.704 INFO   : Debug Log(info): Cannot initialize DAP access.
+
+apr 30/16:12:22.704 INFO   : Debug Log(warning): Reading memory at 0x1000'0000 failed while verifying download.
+apr 30/16:17:05.787 INFO   : Debug Log(info): Unloaded macro file: D:\IAR_System\IAR_9.4\arm/config/debugger/Infineon/CYT4BB_M0.dmac
+apr 30/16:17:05.787 INFO   : Debug Log(info): Unloaded macro file: D:\IAR_System\IAR_9.4\arm/config/debugger/Infineon/CYTVII_M0.dmac
+apr 30/16:17:05.787 INFO   : Debug Log(info): Unloaded macro file: D:\IAR_System\IAR_9.4\arm/config/debugger/Infineon/CYTVII_Common.dmac
+apr 30/16:17:06.242 DEBUG2 : 		-> AboutToStopSession()
+apr 30/16:17:06.243 DEBUG2 : 		<- AboutToStopSession()
+apr 30/16:17:06.248 DEBUG2 : 		-> PrepareStopSession()
+apr 30/16:17:06.248 DEBUG2 : 		<- PrepareStopSession()
+apr 30/16:17:06.283 DEBUG2 : 		StopGui()
+apr 30/16:17:06.340 DEBUG2 : 		-> StopSession()
+apr 30/16:17:06.350 DEBUG2 : 		-> TerminateHardware()
+apr 30/16:17:06.350 DEBUG2 : 		  ISigEmu::ReleaseInterface(sigWpt)
+apr 30/16:17:06.350 DEBUG2 : 		  ISigEmu::ReleaseInterface(sigVect)
+apr 30/16:17:06.350 DEBUG2 : 		  ISigEmu::IceTerm()
+apr 30/16:17:06.351 DEBUG2 : 		Core 0: sigEmu->LinkAttach(ISigProbe)
+apr 30/16:17:06.351 DEBUG2 : 		  ISigApi::ReleaseInstance(sigEmu)
+apr 30/16:17:06.351 DEBUG2 : 		  SigAPITerm()
+apr 30/16:17:06.352 DEBUG2 : 		<- TerminateHardware()
+apr 30/16:17:06.352 DEBUG2 : 		<- StopSession()
+apr 30/16:17:06.352 DEBUG2 : 		-> ~TdJetDriver()
+apr 30/16:17:06.352 DEBUG2 : 		-> TerminateHardware()
+apr 30/16:17:06.352 DEBUG2 : 		<- TerminateHardware()

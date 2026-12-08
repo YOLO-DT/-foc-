@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\Exe\lqcyt2bl3cm0p.out</Path>
+            <Output>
+                <Path>D:\桌面\无刷电机学习\CYT2BL3_foc\firmware\cm0plus_cm4\debug\List\lqcyt2bl3cm0p.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>

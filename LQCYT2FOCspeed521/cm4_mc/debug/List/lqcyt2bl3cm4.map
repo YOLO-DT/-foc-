@@ -1,0 +1,1084 @@
+###############################################################################
+#
+# IAR ELF Linker V9.40.1.364/W64 for ARM                  19/Oct/2026  16:38:45
+# Copyright 2007-2023 IAR Systems AB.
+#
+#    Output file  =  D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Exe\lqcyt2bl3cm4.out
+#    Map file     =  D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\List\lqcyt2bl3cm4.map
+#    Command line =
+#        -f D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Exe\lqcyt2bl3cm4.out.rsp
+#        (D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\adc_1156576016067624573.dir\cy_adc.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\canfd_10233433437108052004.dir\cy_canfd.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\cpu_889128160371034900.dir\cy_cpu.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\crypto_16086985470715705885.dir\cy_crypto_config.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\cxpi_2444393533405624800.dir\cy_cxpi.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\evtgen_334823483382997616.dir\cy_evtgen.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\flash_10771900796023901406.dir\cy_flash.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\gpio_7767138475947869699.dir\cy_gpio.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\rev_a_3149401780912056222.dir\cy_interrupt_map.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\ipc_10127663802532944517.dir\cy_ipc_drv.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\ipc_10127663802532944517.dir\cy_ipc_pipe.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\ipc_10127663802532944517.dir\cy_ipc_sema.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lin_8200394899258153020.dir\cy_lin.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lvd_6956398666230766099.dir\cy_lvd.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\mcwdt_1345752545237883416.dir\cy_mcwdt.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\dma_4155879149181253644.dir\cy_mdma.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\mpu_18232046351963915028.dir\cy_mpu.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\flash_2118235965851946798.dir\cy_mw_flash.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\dma_4155879149181253644.dir\cy_pdma.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\prot_12064970501132512912.dir\cy_prot.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir\cy_scb_common.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir\cy_scb_ezi2c.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir\cy_scb_i2c.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir\cy_scb_spi.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir\cy_scb_uart.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\semihosting_12082109071974072162.dir\cy_semihosting.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\smartio_7086124066709229425.dir\cy_smartio.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\srom_4398536432118695858.dir\cy_srom.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sw_timer_8738516842358506273.dir\cy_sw_tmr.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysclk_13813994980502423378.dir\cy_sysclk.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysflt_8397175726863736672.dir\cy_sysflt.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysint_9887598671781806691.dir\cy_sysint.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syslib_9257125598890002547.dir\cy_syslib.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syslib_9257125598890002547.dir\cy_syslib_iar.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syspm_12106361516953655693.dir\cy_syspm.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysreset_16093452661247008466.dir\cy_sysreset.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysrtc_12671704776804296374.dir\cy_sysrtc.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\systick_9027353831800503133.dir\cy_systick.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syswdt_7847643897677045957.dir\cy_syswdt.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_counter.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_pwm.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_quaddec.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir\cy_tcpwm_sr.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\trigmux_13069766844612980316.dir\cy_trigmux.o
+#        D:\桌面\LQCYT2FOCspeed521\LQ_Foc\Foc\foc_calib_flash.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir\foc_can.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir\foc_control.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir\foc_homing.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir\foc_pwm_adc.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir\foc_transform.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir\lq_adc.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir\lq_as5047p.o
+#        D:\桌面\LQCYT2FOCspeed521\LQ_Foc\Driver\lq_can.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir\lq_led_key.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir\lq_timer.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir\lq_uart.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\main_cm4.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\startup_18000311003899089109.dir\startup.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\startup_18000311003899089109.dir\startup_cm4.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir\sys_tick.o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\rev_a_6382579372787222559.dir\system_tviibe4m_cm4.o
+#        --no_out_extension -o
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Exe\lqcyt2bl3cm4.out --config_def
+#        _CORE_cm4_=0 --config_def _LINK_flash_=0 --map
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\List\lqcyt2bl3cm4.map --config
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\..\common\linker_directives_tviibe4m.icf
+#        --semihosting
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\..\src\drivers\crypto\libs\libcrypto_client_cm4_iar.a
+#        --entry __iar_program_start --vfe --text_out locale --cpu=Cortex-M4
+#        --fpu=VFPv4_sp) --dependencies=n
+#        D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Exe\lqcyt2bl3cm4.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, there are calls to deallocation functions in the
+application, and the application appears to be primarily
+optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at start of [from 0x1008'0000 to 0x1040'ffff] { section .intvec };
+"P1":  place in [from 0x1008'0000 to 0x1040'ffff] { ro };
+"P2":  place in [from 0x802'0000 to 0x807'ffff] { rw };
+define block HEAP with size = 1K, alignment = 8 { };
+define block CSTACK with size = 8K, alignment = 8 { };
+define block HEAP_STACK { block HEAP, last block CSTACK };
+"A1":  place at end of [from 0x802'0000 to 0x807'ffff] { block HEAP_STACK };
+do not initialize { section .intvec_ram };
+initialize by copy { rw };
+
+No sections matched the following patterns:
+
+  ro section .sflash_app_prot  in "P6"
+  ro section .sflash_nar       in "P4"
+  ro section .sflash_pkey      in "P5"
+  ro section .sflash_toc2      in "P7"
+  ro section .sflash_uf_rows   in "P3"
+  ro section .work_flash       in "P8"
+
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"P2", part 1 of 3:                          0xb08
+  P2-1                         0x802'0000   0xb08  <Init block>
+    .data            inited    0x802'0000    0xc0  cy_canfd.o [5]
+    .data            inited    0x802'00c0   0x5fc  cy_interrupt_map.o [22]
+    .data            inited    0x802'06bc     0x4  cy_interrupt_map.o [22]
+    .data            inited    0x802'06c0    0x14  foc_can.o [17]
+    .data            inited    0x802'06d4    0x4c  foc_control.o [17]
+    .data            inited    0x802'0720    0xd0  lq_led_key.o [16]
+    .data            inited    0x802'07f0   0x304  lq_uart.o [16]
+    .data            inited    0x802'0af4    0x14  system_tviibe4m_cm4.o [23]
+                             - 0x802'0b08   0xb08
+
+"P2", part 2 of 3:                         0x59c0
+  .bss               zero      0x802'0b08  0x5460  foc_transform.o [17]
+  .bss               zero      0x802'5f68   0x280  foc_control.o [17]
+  .bss               zero      0x802'61e8    0x80  lq_uart.o [16]
+  .bss               zero      0x802'6268    0x70  cy_syslib.o [33]
+  .bss               zero      0x802'62d8    0x4c  lq_can.o [1]
+  .bss               zero      0x802'6324    0x40  foc_transform.o [17]
+  .bss               zero      0x802'6364    0x3c  foc_can.o [17]
+  .bss               zero      0x802'63a0    0x34  lq_as5047p.o [16]
+  .bss               zero      0x802'63d4    0x30  foc_homing.o [17]
+  .bss               zero      0x802'6404    0x1c  foc_can.o [17]
+  .bss               zero      0x802'6420    0x1c  foc_pwm_adc.o [17]
+  .bss               zero      0x802'643c    0x19  cy_sysclk.o [30]
+  .bss               zero      0x802'6455     0x2  cy_mw_flash.o [12]
+  .bss               zero      0x802'6457     0x1  cy_systick.o [37]
+  .bss               zero      0x802'6458    0x18  cy_syslib.o [33]
+  .bss               zero      0x802'6470    0x10  cy_canfd.o [5]
+  .bss               zero      0x802'6480    0x10  cy_srom.o [27]
+  .bss               zero      0x802'6490    0x10  foc_control.o [17]
+  .bss               zero      0x802'64a0     0xc  foc_control.o [17]
+  .bss               zero      0x802'64ac     0xc  foc_transform.o [17]
+  .bss               zero      0x802'64b8     0x4  cy_srom.o [27]
+  .bss               zero      0x802'64bc     0x4  cy_syslib.o [33]
+  .bss               zero      0x802'64c0     0x4  xfail_s.o [41]
+  .bss               zero      0x802'64c4     0x1  foc_calib_flash.o [2]
+  .bss               zero      0x802'64c5     0x1  foc_transform.o [17]
+                             - 0x802'64c6  0x59be
+
+"P2", part 3 of 3:                           0x80
+  .intvec_ram        uninit    0x802'6800    0x80  startup_cm4.o [28]
+                             - 0x802'6880    0x80
+
+"A1":                                      0x2000
+  HEAP_STACK                   0x807'e000  0x2000  <Block>
+    CSTACK                     0x807'e000  0x2000  <Block>
+      CSTACK         uninit    0x807'e000  0x2000  <Block tail>
+                             - 0x808'0000  0x2000
+
+"A0":                                        0x80
+  .intvec            ro code  0x1008'0000    0x80  startup_cm4.o [28]
+                            - 0x1008'0080    0x80
+
+"P1":                                      0x8bef
+  .text              ro code  0x1008'0080   0xeae  xprintffull_nomb.o [41]
+  .text              ro code  0x1008'0f2e    0x7e  lz77_init_single.o [43]
+  .text              ro code  0x1008'0fac    0x16  strchr.o [43]
+  .text              ro code  0x1008'0fc2    0x1a  xsnprout.o [41]
+  .text              ro code  0x1008'0fdc    0x40  xfail_s.o [41]
+  .text              ro code  0x1008'101c    0x36  strlen.o [43]
+  .text              ro code  0x1008'1052     0xa  xsprout.o [41]
+  .text              ro code  0x1008'105c    0x58  memchr.o [43]
+  .text              ro code  0x1008'10b4    0xa6  ABImemcpy.o [43]
+  .text              ro code  0x1008'115c    0x70  frexp.o [42]
+  .text              ro code  0x1008'11cc    0x34  DblCmpLe.o [42]
+  .text              ro code  0x1008'1200    0x34  DblCmpGe.o [42]
+  .text              ro code  0x1008'1234   0x13a  ldexp.o [42]
+  .text              ro code  0x1008'1370    0x36  DblToS32.o [42]
+  .text              ro code  0x1008'13a8    0x22  S32ToDbl.o [42]
+  .text              ro code  0x1008'13cc   0x24e  DblAddSub.o [42]
+  .text              ro code  0x1008'161c   0x246  DblDiv.o [42]
+  .text              ro code  0x1008'1864    0x22  DblToU32.o [42]
+  .text              ro code  0x1008'1888    0x1c  U32ToDbl.o [42]
+  .text              ro code  0x1008'18a4   0x1aa  DblMul.o [42]
+  .text              ro code  0x1008'1a50   0x230  I64DivMod.o [43]
+  .text              ro code  0x1008'1c80     0x6  abort.o [41]
+  .text              ro code  0x1008'1c88     0x2  I64DivZer.o [43]
+  .text              ro code  0x1008'1c8c    0x14  exit.o [44]
+  .text              ro code  0x1008'1ca0   0xe60  foc_control.o [17]
+  .text              ro code  0x1008'2b00    0xf0  sys_tick.o [16]
+  .text              ro code  0x1008'2bf0   0xa28  foc_transform.o [17]
+  .text              ro code  0x1008'3618   0x61c  foc_pwm_adc.o [17]
+  .text              ro code  0x1008'3c34     0x6  ABImemclr4.o [43]
+  .text              ro code  0x1008'3c3c     0x6  ABImemclr.o [43]
+  .text              ro code  0x1008'3c44   0x194  lq_as5047p.o [16]
+  .text              ro code  0x1008'3dd8   0x254  lq_uart.o [16]
+  .text              ro code  0x1008'402c   0x894  foc_calib_flash.o [2]
+  .text              ro code  0x1008'48c0    0x84  foc_homing.o [17]
+  .text              ro code  0x1008'4944    0x48  FltToDbl.o [42]
+  .text              ro code  0x1008'498c   0x534  lq_can.o [1]
+  .text              ro code  0x1008'4ec0    0x2c  fmaxf.o [42]
+  .text              ro code  0x1008'4eec    0x44  snprintf.o [41]
+  .text              ro code  0x1008'4f30    0xc8  cy_systick.o [37]
+  .text              ro code  0x1008'4ff8    0xcc  fmodf.o [42]
+  .text              ro code  0x1008'50c4   0x1d0  cos_sin32.o [42]
+  .text              ro code  0x1008'5294    0x1e  sqrtf.o [42]
+  .text              ro code  0x1008'52b4    0x6a  atan2f.o [42]
+  .text              ro code  0x1008'5320    0x50  cy_sysint.o [32]
+  .text              ro code  0x1008'5370   0x128  cy_gpio.o [13]
+  .text              ro code  0x1008'5498   0x1e0  cy_tcpwm_pwm.o [39]
+  .text              ro code  0x1008'5678   0x258  cy_adc.o [4]
+  .text              ro code  0x1008'58d0    0x28  fminf.o [42]
+  .text              ro code  0x1008'58f8    0x32  ABImemset48.o [43]
+  .text              ro code  0x1008'592c    0x5e  ABImemset.o [43]
+  .text              ro code  0x1008'598c   0x21c  cy_scb_spi.o [24]
+  .text              ro code  0x1008'5ba8   0x7c4  cy_scb_uart.o [24]
+  .text              ro code  0x1008'636c    0x34  vsprintf.o [41]
+  .text              ro code  0x1008'63a0    0xa0  cy_scb_common.o [24]
+  .text              ro code  0x1008'6440   0x128  cy_mw_flash.o [12]
+  .text              ro code  0x1008'6568    0xbc  cy_syslib.o [33]
+  .text              ro code  0x1008'6624   0xb68  cy_canfd.o [5]
+  .text              ro code  0x1008'718c    0x70  strncpy.o [43]
+  .text              ro code  0x1008'71fc    0xa4  xatanf.o [42]
+  .text              ro code  0x1008'72a0    0x1e  cy_syslib_iar.o [33]
+  .text              ro code  0x1008'72c0   0x320  cy_flash.o [11]
+  .text              ro code  0x1008'75e0     0x2  cy_syslib.o [33]
+  .text              ro code  0x1008'75e4   0x140  cy_srom.o [27]
+  .text              ro code  0x1008'7724    0x30  cy_ipc_drv.o [14]
+  .text              ro code  0x1008'7754   0x42c  cy_sysclk.o [30]
+  .rodata            const    0x1008'7b80   0x260  foc_calib_flash.o [2]
+  .text              ro code  0x1008'7de0   0x220  foc_can.o [17]
+  .rodata            const    0x1008'8000   0x20c  foc_transform.o [17]
+  .text              ro code  0x1008'820c   0x11c  cy_interrupt_map.o [22]
+  .text              ro code  0x1008'8328    0xd4  system_tviibe4m_cm4.o [23]
+  .text              ro code  0x1008'83fc     0x8  startup_cm4.o [28]
+  .text              ro code  0x1008'8404     0x6  startup_cm4.o [28]
+  .text              ro code  0x1008'840c    0xc0  main_cm4.o [3]
+  .text              ro code  0x1008'84cc    0x50  lq_led_key.o [16]
+  .text              ro code  0x1008'851c    0xb8  startup.o [28]
+  .rodata            const    0x1008'85d4    0x78  cy_sysclk.o [30]
+  .rodata            const    0x1008'864c    0x70  foc_control.o [17]
+  .rodata            const    0x1008'86bc    0x48  foc_control.o [17]
+  .rodata            const    0x1008'8704    0x44  cy_scb_uart.o [24]
+  .rodata            const    0x1008'8748    0x44  cy_systick.o [37]
+  .rodata            const    0x1008'878c    0x44  system_tviibe4m_cm4.o [23]
+  .text              ro code  0x1008'87d0    0x44  startup_cm4.o [28]
+  .rodata            const    0x1008'8814    0x40  cy_mw_flash.o [12]
+  .rodata            const    0x1008'8854    0x3c  lq_as5047p.o [16]
+  .rodata            const    0x1008'8890    0x38  foc_homing.o [17]
+  .text              ro code  0x1008'88c8    0x38  zero_init3.o [43]
+  .rodata            const    0x1008'8900    0x28  foc_homing.o [17]
+  .rodata            const    0x1008'8928    0x28  foc_pwm_adc.o [17]
+  .text              ro code  0x1008'8950    0x28  data_init.o [43]
+  .rodata            const    0x1008'8978    0x24  main_cm4.o [3]
+  .text              ro code  0x1008'899c    0x22  fpinit_M.o [42]
+  .iar.init_table    const    0x1008'89c0    0x20  - Linker created -
+  .text              ro code  0x1008'89e0    0x20  startup_cm4.o [28]
+  .text              ro code  0x1008'8a00    0x1e  cmain.o [43]
+  .text              ro code  0x1008'8a20     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a24     0x4  exit.o [41]
+  .text              ro code  0x1008'8a28     0xa  cexit.o [43]
+  .text              ro code  0x1008'8a34    0x1c  startup_cm4.o [28]
+  .text              ro code  0x1008'8a50    0x1c  cstartup_M.o [43]
+  .text              ro code  0x1008'8a6c     0xc  cy_syslib.o [33]
+  .text              ro code  0x1008'8a78     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a7c     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a80     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a84     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a88     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a8c     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a90     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a94     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a98     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8a9c     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8aa0     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8aa4     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8aa8     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8aac     0x4  startup_cm4.o [28]
+  .text              ro code  0x1008'8ab0     0x4  startup_cm4.o [28]
+  .rodata            const    0x1008'8ab4     0x0  zero_init3.o [43]
+  .rodata            const    0x1008'8ab4     0x0  lz77_init_single.o [43]
+  Initializer bytes  const    0x1008'8ab4    0x76  <for P2-1>
+                            - 0x1008'8b2a  0x8aaa
+
+Unused ranges:
+
+         From           To       Size
+         ----           --       ----
+   0x802'64c8   0x802'67ff      0x338
+   0x802'6880   0x807'dfff   0x5'7780
+  0x1008'8c6f  0x1040'ffff  0x38'7391
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x59be:
+           0x802'0b08  0x59be
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x76 (4% of destination):
+          0x1008'8ab4    0x76
+    1 destination range, total size 0xb08:
+           0x802'0000   0xb08
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                 ro code  ro data  rw data
+    ------                 -------  -------  -------
+command line/config:
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\LQ_Foc\Driver: [1]
+    lq_can.o                 1'332                76
+    ------------------------------------------------
+    Total:                   1'332                76
+
+D:\桌面\LQCYT2FOCspeed521\LQ_Foc\Foc: [2]
+    foc_calib_flash.o        2'196      608        1
+    ------------------------------------------------
+    Total:                   2'196      608        1
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj: [3]
+    main_cm4.o                 192       36
+    ------------------------------------------------
+    Total:                     192       36
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\adc_1156576016067624573.dir: [4]
+    cy_adc.o                   600
+    ------------------------------------------------
+    Total:                     600
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\canfd_10233433437108052004.dir: [5]
+    cy_canfd.o               2'920        8      208
+    ------------------------------------------------
+    Total:                   2'920        8      208
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\cpu_889128160371034900.dir: [6]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\crypto_16086985470715705885.dir: [7]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\cxpi_2444393533405624800.dir: [8]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\dma_4155879149181253644.dir: [9]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\evtgen_334823483382997616.dir: [10]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\flash_10771900796023901406.dir: [11]
+    cy_flash.o                 800
+    ------------------------------------------------
+    Total:                     800
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\flash_2118235965851946798.dir: [12]
+    cy_mw_flash.o              296       64        2
+    ------------------------------------------------
+    Total:                     296       64        2
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\gpio_7767138475947869699.dir: [13]
+    cy_gpio.o                  296
+    ------------------------------------------------
+    Total:                     296
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\ipc_10127663802532944517.dir: [14]
+    cy_ipc_drv.o                48
+    ------------------------------------------------
+    Total:                      48
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lin_8200394899258153020.dir: [15]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir: [16]
+    lq_as5047p.o               404       60       52
+    lq_led_key.o                80        8      208
+    lq_uart.o                  596       33      900
+    sys_tick.o                 240
+    ------------------------------------------------
+    Total:                   1'320      101    1'160
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir: [17]
+    foc_can.o                  544        1      108
+    foc_control.o            3'680      187      744
+    foc_homing.o               132       96       48
+    foc_pwm_adc.o            1'564       40       28
+    foc_transform.o          2'600      524   21'677
+    ------------------------------------------------
+    Total:                   8'520      848   22'605
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lvd_6956398666230766099.dir: [18]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\mcwdt_1345752545237883416.dir: [19]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\mpu_18232046351963915028.dir: [20]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\prot_12064970501132512912.dir: [21]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\rev_a_3149401780912056222.dir: [22]
+    cy_interrupt_map.o         284       64    1'536
+    ------------------------------------------------
+    Total:                     284       64    1'536
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\rev_a_6382579372787222559.dir: [23]
+    system_tviibe4m_cm4.o      212       69       20
+    ------------------------------------------------
+    Total:                     212       69       20
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir: [24]
+    cy_scb_common.o            160
+    cy_scb_spi.o               540
+    cy_scb_uart.o            1'988       68
+    ------------------------------------------------
+    Total:                   2'688       68
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\semihosting_12082109071974072162.dir: [25]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\smartio_7086124066709229425.dir: [26]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\srom_4398536432118695858.dir: [27]
+    cy_srom.o                  320                20
+    ------------------------------------------------
+    Total:                     320                20
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\startup_18000311003899089109.dir: [28]
+    startup.o                  184
+    startup_cm4.o              334               128
+    ------------------------------------------------
+    Total:                     518               128
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sw_timer_8738516842358506273.dir: [29]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysclk_13813994980502423378.dir: [30]
+    cy_sysclk.o              1'068      120       25
+    ------------------------------------------------
+    Total:                   1'068      120       25
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysflt_8397175726863736672.dir: [31]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysint_9887598671781806691.dir: [32]
+    cy_sysint.o                 80
+    ------------------------------------------------
+    Total:                      80
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syslib_9257125598890002547.dir: [33]
+    cy_syslib.o                202               140
+    cy_syslib_iar.o             30
+    ------------------------------------------------
+    Total:                     232               140
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syspm_12106361516953655693.dir: [34]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysreset_16093452661247008466.dir: [35]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysrtc_12671704776804296374.dir: [36]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\systick_9027353831800503133.dir: [37]
+    cy_systick.o               200       68        1
+    ------------------------------------------------
+    Total:                     200       68        1
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syswdt_7847643897677045957.dir: [38]
+    ------------------------------------------------
+    Total:
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir: [39]
+    cy_tcpwm_pwm.o             480
+    ------------------------------------------------
+    Total:                     480
+
+D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\trigmux_13069766844612980316.dir: [40]
+    ------------------------------------------------
+    Total:
+
+dl7M_tln.a: [41]
+    abort.o                      6
+    exit.o                       4
+    snprintf.o                  68
+    vsprintf.o                  52
+    xfail_s.o                   64                 4
+    xprintffull_nomb.o       3'758
+    xsnprout.o                  26
+    xsprout.o                   10
+    ------------------------------------------------
+    Total:                   3'988                 4
+
+m7M_tls.a: [42]
+    DblAddSub.o                590
+    DblCmpGe.o                  52
+    DblCmpLe.o                  52
+    DblDiv.o                   582
+    DblMul.o                   426
+    DblToS32.o                  54
+    DblToU32.o                  34
+    FltToDbl.o                  72
+    S32ToDbl.o                  34
+    U32ToDbl.o                  28
+    atan2f.o                   106
+    cos_sin32.o                464
+    fmaxf.o                     44
+    fminf.o                     40
+    fmodf.o                    204
+    fpinit_M.o                  34
+    frexp.o                    112
+    ldexp.o                    314
+    sqrtf.o                     30
+    xatanf.o                   164
+    ------------------------------------------------
+    Total:                   3'436
+
+rt7M_tl.a: [43]
+    ABImemclr.o                  6
+    ABImemclr4.o                 6
+    ABImemcpy.o                166
+    ABImemset.o                 94
+    ABImemset48.o               50
+    I64DivMod.o                560
+    I64DivZer.o                  2
+    cexit.o                     10
+    cmain.o                     30
+    cstartup_M.o                28
+    data_init.o                 40
+    lz77_init_single.o         126
+    memchr.o                    88
+    strchr.o                    22
+    strlen.o                    54
+    strncpy.o                  112
+    zero_init3.o                56
+    ------------------------------------------------
+    Total:                   1'450
+
+shb_l.a: [44]
+    exit.o                      20
+    ------------------------------------------------
+    Total:                      20
+
+    Gaps                        42        2
+    Linker created                       32    8'192
+----------------------------------------------------
+    Grand Total:            33'538    2'088   34'118
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address    Size  Type      Object
+-----                       -------    ----  ----      ------
+.iar.init_table$$Base   0x1008'89c0           --   Gb  - Linker created -
+.iar.init_table$$Limit  0x1008'89e0           --   Gb  - Linker created -
+?main                   0x1008'8a01          Code  Gb  cmain.o [43]
+AS5047P_SCB3_Init       0x1008'3ce3    0x64  Code  Gb  lq_as5047p.o [16]
+BusFault_Handler        0x1008'8a81          Code  Wk  startup_cm4.o [28]
+CANFD0_RxMsgCallback    0x1008'7de1    0xbe  Code  Gb  foc_can.o [17]
+CSTACK$$Base             0x807'e000           --   Gb  - Linker created -
+CSTACK$$Limit            0x808'0000           --   Gb  - Linker created -
+CalcBaudTiming          0x1008'498d    0x84  Code  Lc  lq_can.o [1]
+CalcBaudTiming::cfg     0x1008'4e94     0xc  Data  Lc  lq_can.o [1]
+Canfd0_Ch0_IRQHandler   0x1008'4a61    0x16  Code  Gb  lq_can.o [1]
+Canfd0_Ch1_IRQHandler   0x1008'4a77    0x18  Code  Gb  lq_can.o [1]
+Canfd0_Ch2_IRQHandler   0x1008'4a8f    0x18  Code  Gb  lq_can.o [1]
+Canfd0_Ch3_IRQHandler   0x1008'4aa7    0x18  Code  Gb  lq_can.o [1]
+Canfd1_Ch0_IRQHandler   0x1008'4abf    0x18  Code  Gb  lq_can.o [1]
+Canfd1_Ch1_IRQHandler   0x1008'4ad7     0x4  Code  Gb  lq_can.o [1]
+Canfd1_Ch2_IRQHandler   0x1008'4adb     0x2  Code  Gb  lq_can.o [1]
+Canfd1_Ch3_IRQHandler   0x1008'4ae1     0x4  Code  Gb  lq_can.o [1]
+CanfdIrqHandler_Common  0x1008'4a45    0x1c  Code  Lc  lq_can.o [1]
+CpuUserInt0_Handler     0x1008'820f    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt10_Handler    0x1008'8a9d          Code  Wk  startup_cm4.o [28]
+CpuUserInt11_Handler    0x1008'8aa1          Code  Wk  startup_cm4.o [28]
+CpuUserInt12_Handler    0x1008'8aa5          Code  Wk  startup_cm4.o [28]
+CpuUserInt13_Handler    0x1008'8aa9          Code  Wk  startup_cm4.o [28]
+CpuUserInt14_Handler    0x1008'8aad          Code  Wk  startup_cm4.o [28]
+CpuUserInt15_Handler    0x1008'8ab1          Code  Wk  startup_cm4.o [28]
+CpuUserInt1_Handler     0x1008'822d    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt2_Handler     0x1008'824b    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt3_Handler     0x1008'8269    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt4_Handler     0x1008'8287    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt5_Handler     0x1008'82a5    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt6_Handler     0x1008'82c3    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt7_Handler     0x1008'82e1    0x1e  Code  Gb  cy_interrupt_map.o [22]
+CpuUserInt8_Handler     0x1008'8a95          Code  Wk  startup_cm4.o [28]
+CpuUserInt9_Handler     0x1008'8a99          Code  Wk  startup_cm4.o [28]
+Cy_Adc_Channel_Enable   0x1008'582f     0xa  Code  Gb  cy_adc.o [4]
+Cy_Adc_Channel_Init     0x1008'56fd   0x132  Code  Gb  cy_adc.o [4]
+Cy_Adc_Channel_SetInterruptMask
+                        0x1008'5839    0x68  Code  Gb  cy_adc.o [4]
+Cy_Adc_Init             0x1008'5679    0x84  Code  Gb  cy_adc.o [4]
+Cy_CANFD_CalcRxBufAdrs  0x1008'667f    0x36  Code  Lc  cy_canfd.o [5]
+Cy_CANFD_DeInit         0x1008'6e91   0x12a  Code  Gb  cy_canfd.o [5]
+Cy_CANFD_ExtractMsgFromRXBuffer
+                        0x1008'66b5    0x4e  Code  Gb  cy_canfd.o [5]
+Cy_CANFD_GetContext     0x1008'6625    0x5a  Code  Lc  cy_canfd.o [5]
+Cy_CANFD_Init           0x1008'6981   0x50a  Code  Gb  cy_canfd.o [5]
+Cy_CANFD_IrqHandler     0x1008'6703   0x278  Code  Gb  cy_canfd.o [5]
+Cy_CANFD_UpdateAndTransmitMsgBuffer
+                        0x1008'6fbd   0x12a  Code  Gb  cy_canfd.o [5]
+Cy_DefaultUserHandler   0x1008'820d     0x2  Code  Gb  cy_interrupt_map.o [22]
+Cy_FlashSectorErase     0x1008'6441    0x70  Code  Gb  cy_mw_flash.o [12]
+Cy_FlashWriteWork       0x1008'64b1    0x96  Code  Gb  cy_mw_flash.o [12]
+Cy_Flash_CallSromApiForFlashWrite
+                        0x1008'72c1    0x60  Code  Lc  cy_flash.o [11]
+Cy_Flash_EraseSector    0x1008'7505    0x56  Code  Gb  cy_flash.o [11]
+Cy_Flash_MainBoundsCheck
+                        0x1008'7401    0x50  Code  Gb  cy_flash.o [11]
+Cy_Flash_ProcessOpcode  0x1008'7451    0xb4  Code  Gb  cy_flash.o [11]
+Cy_Flash_ProgramRow     0x1008'7321    0x86  Code  Gb  cy_flash.o [11]
+Cy_Flash_WorkBoundsCheck
+                        0x1008'73b1    0x50  Code  Gb  cy_flash.o [11]
+Cy_GPIO_Pin_Init        0x1008'5371   0x11a  Code  Gb  cy_gpio.o [13]
+Cy_IPC_Drv_SendMsgWord_2
+                        0x1008'7731    0x10  Code  Gb  cy_ipc_drv.o [14]
+Cy_RestoreIRQ           0x1008'8405          Code  Gb  startup_cm4.o [28]
+Cy_SCB_ReadArray        0x1008'63cd    0x1c  Code  Gb  cy_scb_common.o [24]
+Cy_SCB_ReadArrayNoCheck
+                        0x1008'63a1    0x2c  Code  Gb  cy_scb_common.o [24]
+Cy_SCB_SPI_ClearRxFifo  0x1008'3c45    0x1e  Code  Lc  lq_as5047p.o [16]
+Cy_SCB_SPI_DeInit       0x1008'5b3d    0x3e  Code  Gb  cy_scb_spi.o [24]
+Cy_SCB_SPI_Init         0x1008'598d   0x1b0  Code  Gb  cy_scb_spi.o [24]
+Cy_SCB_UART_DeInit      0x1008'5de9    0x50  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_GetNumInRingBuffer
+                        0x1008'5ebb    0x12  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_Init        0x1008'5ba9   0x240  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_Interrupt   0x1008'60d1   0x272  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_Receive     0x1008'5ecd   0x13c  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_StartRingBuffer
+                        0x1008'5e39    0x82  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_Transmit    0x1008'6009    0x8e  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_WriteArray       0x1008'6415    0x2c  Code  Gb  cy_scb_common.o [24]
+Cy_SCB_WriteArrayNoCheck
+                        0x1008'63e9    0x2c  Code  Gb  cy_scb_common.o [24]
+Cy_SaveIRQ              0x1008'83fd          Code  Gb  startup_cm4.o [28]
+Cy_Srom_CallApi         0x1008'75e5    0xc2  Code  Gb  cy_srom.o [27]
+Cy_Srom_CallApi_NonBlock
+                        0x1008'76a7    0x54  Code  Gb  cy_srom.o [27]
+Cy_Srom_ConvertRespToStatus
+                        0x1008'76fb    0x1a  Code  Gb  cy_srom.o [27]
+Cy_SysClk_ClkPathGetSource
+                        0x1008'7771    0x4a  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_FllGetConfiguration
+                        0x1008'77bd    0x5c  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetCoreFrequency
+                        0x1008'7b3f     0x2  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetEcoFrequency
+                        0x1008'789b    0x20  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetFastFrequency
+                        0x1008'7ab9    0x70  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetFllOutputFrequency
+                        0x1008'798d    0x66  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetIlo0Frequency
+                        0x1008'78c9    0x1a  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetIlo1Frequency
+                        0x1008'78e3    0x1a  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetImoFrequency
+                        0x1008'787d    0x1e  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetPathFrequency
+                        0x1008'7a8d    0x16  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetPathSourceFrequency
+                        0x1008'791f    0x5c  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetPllInputFrequency
+                        0x1008'797b    0x12  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetPllOutputFrequency
+                        0x1008'79f9    0x8c  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_GetWcoFrequency
+                        0x1008'78ff    0x18  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_InitGetFreqParams
+                        0x1008'7865    0x18  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'3619    0x42  Code  Lc  foc_pwm_adc.o [17]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'3c63    0x40  Code  Lc  lq_as5047p.o [16]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'365b    0x44  Code  Lc  foc_pwm_adc.o [17]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'3ca3    0x40  Code  Lc  lq_as5047p.o [16]
+Cy_SysClk_PllGetConfiguration
+                        0x1008'781b    0x3c  Code  Gb  cy_sysclk.o [30]
+Cy_SysClk_PllGetLockStatus
+                        0x1008'7755    0x1c  Code  Lc  cy_sysclk.o [30]
+Cy_SysInt_InitIRQ       0x1008'5321    0x2e  Code  Gb  cy_sysint.o [32]
+Cy_SysInt_SetSystemIrqVector
+                        0x1008'5353     0xc  Code  Gb  cy_sysint.o [32]
+Cy_SysInt_SystemIrqUserTableRamPointer
+                         0x802'06bc     0x4  Data  Gb  cy_interrupt_map.o [22]
+Cy_SysLib_CleanCoreDCacheByAddr
+                        0x1008'6623     0x2  Code  Gb  cy_syslib.o [33]
+Cy_SysLib_DelayCycles   0x1008'72a1          Code  Gb  cy_syslib_iar.o [33]
+Cy_SysLib_DelayUs       0x1008'6569     0xa  Code  Gb  cy_syslib.o [33]
+Cy_SysLib_EnterCriticalSection
+                        0x1008'72b1          Code  Gb  cy_syslib_iar.o [33]
+Cy_SysLib_ExitCriticalSection
+                        0x1008'72b9          Code  Gb  cy_syslib_iar.o [33]
+Cy_SysLib_FaultHandler  0x1008'6579    0x90  Code  Gb  cy_syslib.o [33]
+Cy_SysLib_Halt          0x1008'6575     0x4  Code  Gb  cy_syslib.o [33]
+Cy_SysLib_InvalidateCoreDCacheByAddr
+                        0x1008'6621     0x2  Code  Gb  cy_syslib.o [33]
+Cy_SysLib_ProcessingFault
+                        0x1008'75e1     0x2  Code  Wk  cy_syslib.o [33]
+Cy_SysLib_SvcHandler    0x1008'8a6d     0xc  Code  Wk  cy_syslib.o [33]
+Cy_SysTick_DelayCoreCycle
+                        0x1008'4f31    0x68  Code  Gb  cy_systick.o [37]
+Cy_SysTick_DelayCoreCycle::isThisBeingCalled
+                         0x802'6457     0x1  Data  Lc  cy_systick.o [37]
+Cy_SysTick_DelayInUs    0x1008'4fa3    0x32  Code  Gb  cy_systick.o [37]
+Cy_SystemInitFpuEnable  0x1008'83a3    0x20  Code  Gb  system_tviibe4m_cm4.o [23]
+Cy_SystemIrqUserTable    0x802'00c0   0x5fc  Data  Gb  cy_interrupt_map.o [22]
+Cy_Tcpwm_Pwm_Enable     0x1008'5659     0xa  Code  Gb  cy_tcpwm_pwm.o [39]
+Cy_Tcpwm_Pwm_Init       0x1008'5499   0x1ba  Code  Gb  cy_tcpwm_pwm.o [39]
+Cy_u32StartupStackEndAddress
+                        0x1008'8810          Data  Gb  startup_cm4.o [28]
+Cy_u32StartupStackStartAddress
+                        0x1008'880c          Data  Gb  startup_cm4.o [28]
+DLC2Bytes::dlc_table    0x1008'4e84    0x10  Data  Lc  lq_can.o [1]
+DebugMon_Handler        0x1008'8a89          Code  Wk  startup_cm4.o [28]
+FOC_CAN_BusOff_Check    0x1008'7f33    0xb0  Code  Gb  foc_can.o [17]
+FOC_CAN_CheckWatchdog   0x1008'7f0b    0x28  Code  Gb  foc_can.o [17]
+FOC_CAN_TxStatus        0x1008'7ea7    0x64  Code  Gb  foc_can.o [17]
+HEAP_STACK$$Base         0x807'e000           --   Gb  - Linker created -
+HEAP_STACK$$Limit        0x808'0000           --   Gb  - Linker created -
+HardFault_Handler       0x1008'89e1          Code  Wk  startup_cm4.o [28]
+InternalRxCallback      0x1008'4a11    0x34  Code  Lc  lq_can.o [1]
+LQ_CAN_Init             0x1008'4ae5   0x2ac  Code  Gb  lq_can.o [1]
+LQ_CAN_Init::irq_handlers
+                        0x1008'4ea0    0x20  Data  Lc  lq_can.o [1]
+LQ_CAN_Register_RxCallback
+                        0x1008'4d91    0x16  Code  Gb  lq_can.o [1]
+LQ_CAN_Send             0x1008'4da7    0xa0  Code  Gb  lq_can.o [1]
+MemManage_Handler       0x1008'8a7d          Code  Wk  startup_cm4.o [28]
+NMI_Handler             0x1008'8a79          Code  Wk  startup_cm4.o [28]
+PWM_Mid_Point_Handler   0x1008'369f    0x8a  Code  Gb  foc_pwm_adc.o [17]
+PendSV_Handler          0x1008'8a8d          Code  Wk  startup_cm4.o [28]
+Peripheral_Initialization
+                        0x1008'3e31   0x128  Code  Gb  lq_uart.o [16]
+Region$$Table$$Base     0x1008'89c0           --   Gb  - Linker created -
+Region$$Table$$Limit    0x1008'89e0           --   Gb  - Linker created -
+Reset_Handler           0x1008'87d1          Code  Wk  startup_cm4.o [28]
+SCB_SPI_cfg             0x1008'8854    0x3c  Data  Lc  lq_as5047p.o [16]
+SPI_port_pin_cfg         0x802'63a0    0x34  Data  Lc  lq_as5047p.o [16]
+SVC_Handler             0x1008'8a35          Code  Wk  startup_cm4.o [28]
+Scb_UART_Event          0x1008'3fa9     0xe  Code  Gb  lq_uart.o [16]
+Scb_UART_IntrISR        0x1008'3f59    0x4e  Code  Gb  lq_uart.o [16]
+Startup_Init            0x1008'851d    0x96  Code  Gb  startup.o [28]
+SysTick_Handler         0x1008'8a91          Code  Wk  startup_cm4.o [28]
+SystemCoreClock          0x802'0af4     0x4  Data  Gb  system_tviibe4m_cm4.o [23]
+SystemCoreClockUpdate   0x1008'8329    0x7a  Code  Gb  system_tviibe4m_cm4.o [23]
+UsageFault_Handler      0x1008'8a85          Code  Wk  startup_cm4.o [28]
+_LC                     0x1008'0081     0x6  Code  Lc  xprintffull_nomb.o [41]
+_LitobFullNoMb          0x1008'0d4d   0x114  Code  Lc  xprintffull_nomb.o [41]
+_PrintfFullNoMb         0x1008'0087   0xc98  Code  Gb  xprintffull_nomb.o [41]
+_PutcharsFullNoMb       0x1008'0eb9    0x2e  Code  Lc  xprintffull_nomb.o [41]
+_SNProut                0x1008'0fc3    0x1a  Code  Gb  xsnprout.o [41]
+_SProut                 0x1008'1053     0xa  Code  Gb  xsprout.o [41]
+__Vectors               0x1008'0000           --   Gb  startup_cm4.o [28]
+__Vectors_End           0x1008'0080          Data  Gb  startup_cm4.o [28]
+__Vectors_Size {Abs}           0x80           --   Gb  startup_cm4.o [28]
+__aeabi_cdcmple         0x1008'11cd          Code  Gb  DblCmpLe.o [42]
+__aeabi_cdrcmple        0x1008'1201          Code  Gb  DblCmpGe.o [42]
+__aeabi_d2iz            0x1008'1371          Code  Gb  DblToS32.o [42]
+__aeabi_d2uiz           0x1008'1865          Code  Gb  DblToU32.o [42]
+__aeabi_ddiv            0x1008'161d          Code  Gb  DblDiv.o [42]
+__aeabi_dmul            0x1008'18a5          Code  Gb  DblMul.o [42]
+__aeabi_dsub            0x1008'1539          Code  Gb  DblAddSub.o [42]
+__aeabi_f2d             0x1008'4945          Code  Gb  FltToDbl.o [42]
+__aeabi_i2d             0x1008'13a9          Code  Gb  S32ToDbl.o [42]
+__aeabi_ldiv0           0x1008'1c89          Code  Gb  I64DivZer.o [43]
+__aeabi_memclr          0x1008'3c3d          Code  Gb  ABImemclr.o [43]
+__aeabi_memclr4         0x1008'3c35          Code  Gb  ABImemclr4.o [43]
+__aeabi_memcpy          0x1008'10b5          Code  Gb  ABImemcpy.o [43]
+__aeabi_memcpy4         0x1008'10d5          Code  Gb  ABImemcpy.o [43]
+__aeabi_memcpy8         0x1008'10d5          Code  Gb  ABImemcpy.o [43]
+__aeabi_ui2d            0x1008'1889          Code  Gb  U32ToDbl.o [42]
+__aeabi_uldivmod        0x1008'1a51          Code  Gb  I64DivMod.o [43]
+__cmain                 0x1008'8a01          Code  Gb  cmain.o [43]
+__ecc_init_sram_end_address {Abs}
+                         0x807'ffff          Data  Gb  <internal module>
+__ecc_init_sram_start_address {Abs}
+                         0x802'0000          Data  Gb  <internal module>
+__exit                  0x1008'1c8d    0x14  Code  Gb  exit.o [44]
+__iar_Fail_s            0x1008'0fdd    0x1c  Code  Gb  xfail_s.o [41]
+__iar_Memchr            0x1008'105d          Code  Gb  memchr.o [43]
+__iar_Memset4_word      0x1008'58f9          Code  Gb  ABImemset48.o [43]
+__iar_Memset8_word      0x1008'58f9          Code  Gb  ABImemset48.o [43]
+__iar_Memset_word       0x1008'592d          Code  Gb  ABImemset.o [43]
+__iar_Sin32             0x1008'50c5   0x18c  Code  Lc  cos_sin32.o [42]
+__iar_Strchr            0x1008'0fad          Code  Gb  strchr.o [43]
+__iar_atan2_32          0x1008'52b5          Code  Gb  atan2f.o [42]
+__iar_data_init3        0x1008'8951    0x28  Code  Gb  data_init.o [43]
+__iar_fmax32            0x1008'4ec1          Code  Gb  fmaxf.o [42]
+__iar_fmin32            0x1008'58d1          Code  Gb  fminf.o [42]
+__iar_fmod32            0x1008'5009          Code  Gb  fmodf.o [42]
+__iar_frexp             0x1008'1169          Code  Gb  frexp.o [42]
+__iar_frexpl            0x1008'1169          Code  Gb  frexp.o [42]
+__iar_init_vfp          0x1008'899d          Code  Gb  fpinit_M.o [42]
+__iar_ldexp64           0x1008'1235          Code  Gb  ldexp.o [42]
+__iar_lz77_init_single3
+                        0x1008'0f2f    0x7e  Code  Gb  lz77_init_single.o [43]
+__iar_program_start     0x1008'8a51          Code  Gb  cstartup_M.o [43]
+__iar_scalbln64         0x1008'1235          Code  Gb  ldexp.o [42]
+__iar_scalbn64          0x1008'1235          Code  Gb  ldexp.o [42]
+__iar_sin32             0x1008'5291     0x4  Code  Gb  cos_sin32.o [42]
+__iar_sin_medium32      0x1008'5291     0x4  Code  Gb  cos_sin32.o [42]
+__iar_sin_mediumf       0x1008'5291     0x4  Code  Gb  cos_sin32.o [42]
+__iar_softfp___iar_frexp64
+                        0x1008'115d          Code  Gb  frexp.o [42]
+__iar_softfp_frexp      0x1008'115d          Code  Gb  frexp.o [42]
+__iar_softfp_frexpl     0x1008'115d          Code  Gb  frexp.o [42]
+__iar_sqrt32            0x1008'5295          Code  Gb  sqrtf.o [42]
+__iar_vfp___iar_fmod32  0x1008'4ff9          Code  Gb  fmodf.o [42]
+__iar_vfp_fmodf         0x1008'4ff9          Code  Gb  fmodf.o [42]
+__iar_xatanf            0x1008'71fd          Code  Gb  xatanf.o [42]
+__iar_zero_init3        0x1008'88c9    0x38  Code  Gb  zero_init3.o [43]
+__low_level_init        0x1008'8a21          Code  Gb  startup_cm4.o [28]
+__ramVectors             0x802'6800          Data  Gb  startup_cm4.o [28]
+__vector_table          0x1008'0000          Data  Gb  startup_cm4.o [28]
+__vector_table_0x1c     0x1008'001c          Data  Gb  startup_cm4.o [28]
+_call_main              0x1008'8a0d          Code  Gb  cmain.o [43]
+_exit                   0x1008'8a29          Code  Gb  cexit.o [43]
+abort                   0x1008'1c81     0x6  Code  Gb  abort.o [41]
+as5047p_scb3_read_data  0x1008'3d69    0x44  Code  Gb  lq_as5047p.o [16]
+as5047p_update          0x1008'2bf1    0xd0  Code  Gb  foc_transform.o [17]
+as5047p_update::initialized
+                         0x802'64ac     0x1  Data  Lc  foc_transform.o [17]
+as5047p_update::last_angle
+                         0x802'64b0     0x4  Data  Lc  foc_transform.o [17]
+as5047p_update::round_count
+                         0x802'64b4     0x4  Data  Lc  foc_transform.o [17]
+atan2f                  0x1008'52b5          Code  Gb  atan2f.o [42]
+calib_data               0x802'06dc    0x20  Data  Gb  foc_control.o [17]
+calibration_result       0x802'64c5     0x1  Data  Gb  foc_transform.o [17]
+clarke_transform        0x1008'2d99    0x26  Code  Gb  foc_transform.o [17]
+control_mode             0x802'06d4     0x1  Data  Gb  foc_control.o [17]
+current_amplitude_calc  0x1008'30e1    0x3a  Code  Gb  foc_transform.o [17]
+current_loop            0x1008'25d1   0x166  Code  Gb  foc_control.o [17]
+current_sample          0x1008'24a5   0x11a  Code  Gb  foc_control.o [17]
+current_sample::iu_filtered
+                         0x802'6490     0x4  Data  Lc  foc_control.o [17]
+current_sample::iu_stage2
+                         0x802'6498     0x4  Data  Lc  foc_control.o [17]
+current_sample::iw_filtered
+                         0x802'6494     0x4  Data  Lc  foc_control.o [17]
+current_sample::iw_stage2
+                         0x802'649c     0x4  Data  Lc  foc_control.o [17]
+cy_assertFileName        0x802'6458    0x18  Data  Gb  cy_syslib.o [33]
+cy_assertLine            0x802'64bc     0x4  Data  Gb  cy_syslib.o [33]
+cy_delay32kMs            0x802'0b04     0x4  Data  Gb  system_tviibe4m_cm4.o [23]
+cy_delayFreqHz           0x802'0af8     0x4  Data  Gb  system_tviibe4m_cm4.o [23]
+cy_delayFreqKhz          0x802'0afc     0x4  Data  Gb  system_tviibe4m_cm4.o [23]
+cy_delayFreqMhz          0x802'0b00     0x4  Data  Gb  system_tviibe4m_cm4.o [23]
+cy_faultFrame            0x802'6268    0x70  Data  Gb  cy_syslib.o [33]
+dataBufferSizeInWord    0x1008'7138     0x8  Data  Lc  cy_canfd.o [5]
+delayms                 0x1008'2bc3     0xe  Code  Gb  sys_tick.o [16]
+ee_data                  0x802'0704    0x1c  Data  Gb  foc_control.o [17]
+el_angle_conversion     0x1008'3015    0xc2  Code  Gb  foc_transform.o [17]
+exit                    0x1008'8a25     0x4  Code  Gb  exit.o [41]
+fault_info               0x802'6324    0x40  Data  Gb  foc_transform.o [17]
+fmaxf                   0x1008'4ec1          Code  Gb  fmaxf.o [42]
+fminf                   0x1008'58d1          Code  Gb  fminf.o [42]
+fmodf                   0x1008'5009          Code  Gb  fmodf.o [42]
+foc                      0x802'5f68   0x280  Data  Gb  foc_control.o [17]
+foc_adc_init            0x1008'38fd    0xd2  Code  Gb  foc_pwm_adc.o [17]
+foc_calib_init          0x1008'402d    0x52  Code  Gb  foc_calib_flash.o [2]
+foc_calib_load          0x1008'4201    0xd8  Code  Gb  foc_calib_flash.o [2]
+foc_calib_save          0x1008'4081   0x180  Code  Gb  foc_calib_flash.o [2]
+foc_calibration_task_fixed
+                        0x1008'42ed   0x488  Code  Gb  foc_calib_flash.o [2]
+foc_duty_set            0x1008'3a59    0xe2  Code  Gb  foc_pwm_adc.o [17]
+foc_init                0x1008'1f55   0x2de  Code  Gb  foc_control.o [17]
+foc_init_motor_limits   0x1008'48c1    0x3c  Code  Gb  foc_homing.o [17]
+foc_measure_adc_offset  0x1008'290d    0xa0  Code  Gb  foc_control.o [17]
+foc_print_status        0x1008'3145   0x2e8  Code  Gb  foc_transform.o [17]
+foc_pwm_init            0x1008'376f   0x18e  Code  Gb  foc_pwm_adc.o [17]
+foc_pwm_start           0x1008'39cf    0x8a  Code  Gb  foc_pwm_adc.o [17]
+foc_set_run_mode::last_mode
+                         0x802'06d8     0x1  Data  Lc  foc_control.o [17]
+foc_set_target_speed    0x1008'2737    0x30  Code  Gb  foc_control.o [17]
+foc_sys_tick_init       0x1008'2b01    0x82  Code  Gb  sys_tick.o [16]
+foc_sys_tick_update     0x1008'2b83    0x36  Code  Gb  sys_tick.o [16]
+foc_update              0x1008'1de9   0x158  Code  Gb  foc_control.o [17]
+g_NB_ModeEnabled         0x802'6456     0x1  Data  Lc  cy_mw_flash.o [12]
+g_adc_a_result           0x802'6420     0x2  Data  Gb  foc_pwm_adc.o [17]
+g_adc_b_result           0x802'6422     0x2  Data  Gb  foc_pwm_adc.o [17]
+g_adc_c_result           0x802'6424     0x2  Data  Gb  foc_pwm_adc.o [17]
+g_can_mode               0x802'62dc     0x8  Data  Lc  lq_can.o [1]
+g_can_online             0x802'06c0     0x1  Data  Lc  foc_can.o [17]
+g_canfd_handlers         0x802'62e4    0x20  Data  Lc  lq_can.o [1]
+g_completeFlag           0x802'6455     0x1  Data  Lc  cy_mw_flash.o [12]
+g_dummy                  0x802'64b8     0x4  Data  Lc  cy_srom.o [27]
+g_heartbeat              0x802'6418     0x2  Data  Lc  foc_can.o [17]
+g_irq_ch                 0x802'62d9     0x1  Data  Lc  lq_can.o [1]
+g_irq_port               0x802'62d8     0x1  Data  Lc  lq_can.o [1]
+g_need_print             0x802'6430     0x4  Data  Gb  foc_pwm_adc.o [17]
+g_node0_rx               0x802'6364    0x30  Data  Gb  foc_can.o [17]
+g_node0_rx_prt           0x802'6394     0xc  Data  Gb  foc_can.o [17]
+g_node0_tx_status        0x802'6404    0x14  Data  Gb  foc_can.o [17]
+g_pwm_cnt_debug          0x802'6434     0x4  Data  Gb  foc_pwm_adc.o [17]
+g_pwm_period_debug       0x802'6438     0x4  Data  Gb  foc_pwm_adc.o [17]
+g_rx_callbacks           0x802'6304    0x20  Data  Lc  lq_can.o [1]
+g_scratch                0x802'6480    0x10  Data  Lc  cy_srom.o [27]
+g_stc_uart_config        0x802'07f0    0x4c  Data  Gb  lq_uart.o [16]
+g_stc_uart_context       0x802'083c    0x38  Data  Gb  lq_uart.o [16]
+g_system_tick_1ms        0x802'642c     0x4  Data  Gb  foc_pwm_adc.o [17]
+g_tx_last_tick           0x802'641c     0x4  Data  Lc  foc_can.o [17]
+g_uart_in_data           0x802'0874    0x80  Data  Gb  lq_uart.o [16]
+g_uart_out_data          0x802'61e8    0x80  Data  Gb  lq_uart.o [16]
+g_uart_rx_ring           0x802'08f4   0x200  Data  Gb  lq_uart.o [16]
+get_table_sin           0x1008'2d19    0x7e  Code  Gb  foc_transform.o [17]
+init_flag                0x802'64c4     0x1  Data  Lc  foc_calib_flash.o [2]
+init_sin_table          0x1008'2cd9    0x3e  Code  Gb  foc_transform.o [17]
+intFreqInitialized       0x802'6454     0x1  Data  Gb  cy_sysclk.o [30]
+internalBaseFreqInfo     0x802'643c    0x18  Data  Gb  cy_sysclk.o [30]
+key_scan                0x1008'1ca1   0x148  Code  Gb  foc_control.o [17]
+key_scan::both_pressed   0x802'06d7     0x1  Data  Lc  foc_control.o [17]
+key_scan::key1_pressed   0x802'06d5     0x1  Data  Lc  foc_control.o [17]
+key_scan::key2_pressed   0x802'06d6     0x1  Data  Lc  foc_control.o [17]
+ldexp                   0x1008'1235          Code  Gb  ldexp.o [42]
+ldexpl                  0x1008'1235          Code  Gb  ldexp.o [42]
+led_key_init            0x1008'84cd    0x50  Code  Gb  lq_led_key.o [16]
+ledcnt                   0x802'6428     0x2  Data  Gb  foc_pwm_adc.o [17]
+lq_printf               0x1008'3fb7    0x38  Code  Gb  lq_uart.o [16]
+m_astcCanFDChannelDataLut
+                         0x802'0000    0xc0  Data  Lc  cy_canfd.o [5]
+m_au16LastErrorCode      0x802'6470    0x10  Data  Lc  cy_canfd.o [5]
+main                    0x1008'840d    0x86  Code  Gb  main_cm4.o [3]
+memchr                  0x1008'105d          Code  Gb  memchr.o [43]
+multi_motor_homing_init
+                        0x1008'48fd    0x24  Code  Gb  foc_homing.o [17]
+park_transform          0x1008'2dc1    0x36  Code  Gb  foc_transform.o [17]
+programSizeBytesLut     0x1008'75cc    0x14  Data  Lc  cy_flash.o [11]
+protect_check           0x1008'2791   0x17a  Code  Gb  foc_control.o [17]
+protect_check_cnt        0x802'0700     0x4  Data  Lc  foc_control.o [17]
+pwm_interrupt_init      0x1008'3729    0x46  Code  Gb  foc_pwm_adc.o [17]
+s_can_busoff_flag        0x802'06c1     0x1  Data  Lc  foc_can.o [17]
+s_can_busoff_tick        0x802'06c8     0x4  Data  Lc  foc_can.o [17]
+s_can_recovery_count     0x802'06cc     0x4  Data  Lc  foc_can.o [17]
+s_can_recovery_interval
+                         0x802'06d0     0x4  Data  Lc  foc_can.o [17]
+s_last_cmd_tick          0x802'06c4     0x4  Data  Gb  foc_can.o [17]
+s_motor                  0x802'63d4    0x30  Data  Lc  foc_homing.o [17]
+scalbln                 0x1008'1235          Code  Gb  ldexp.o [42]
+scalblnl                0x1008'1235          Code  Gb  ldexp.o [42]
+scalbn                  0x1008'1235          Code  Gb  ldexp.o [42]
+scalbnl                 0x1008'1235          Code  Gb  ldexp.o [42]
+scale                   0x1008'0e61    0x46  Code  Lc  xprintffull_nomb.o [41]
+sec_hand                 0x802'64c0     0x4  Data  Lc  xfail_s.o [41]
+sin_table                0x802'0b08  0x5460  Data  Lc  foc_transform.o [17]
+sinf                    0x1008'5291     0x4  Code  Gb  cos_sin32.o [42]
+snprintf                0x1008'4eed    0x44  Code  Gb  snprintf.o [41]
+speed_loop              0x1008'2331   0x164  Code  Gb  foc_control.o [17]
+speed_update            0x1008'2239    0xee  Code  Gb  foc_control.o [17]
+speed_update::last_cum_angle
+                         0x802'64a0     0x4  Data  Lc  foc_control.o [17]
+speed_update::last_speed
+                         0x802'64a4     0x4  Data  Lc  foc_control.o [17]
+speed_update::zero_speed_cnt
+                         0x802'64a8     0x4  Data  Lc  foc_control.o [17]
+sqrtf                   0x1008'5295          Code  Gb  sqrtf.o [42]
+strchr                  0x1008'0fad          Code  Gb  strchr.o [43]
+strlen                  0x1008'101d          Code  Gb  strlen.o [43]
+strncpy                 0x1008'718d          Code  Gb  strncpy.o [43]
+svpwm_calc              0x1008'2dfd   0x212  Code  Gb  foc_transform.o [17]
+sys_time_delay_ms       0x1008'2bd1     0xe  Code  Gb  sys_tick.o [16]
+sys_time_delay_us       0x1008'2bb9     0xa  Code  Gb  sys_tick.o [16]
+system_tick_1ms_cnt      0x802'6426     0x2  Data  Gb  foc_pwm_adc.o [17]
+target_position          0x802'06fc     0x4  Data  Gb  foc_control.o [17]
+uart_init               0x1008'3dd9    0x58  Code  Gb  lq_uart.o [16]
+user_key1_port_pin_cfg   0x802'0788    0x34  Data  Gb  lq_led_key.o [16]
+user_key2_port_pin_cfg   0x802'07bc    0x34  Data  Gb  lq_led_key.o [16]
+user_led1_port_pin_cfg   0x802'0720    0x34  Data  Gb  lq_led_key.o [16]
+user_led2_port_pin_cfg   0x802'0754    0x34  Data  Gb  lq_led_key.o [16]
+vsprintf                0x1008'636d    0x34  Code  Gb  vsprintf.o [41]
+
+
+[1] = D:\桌面\LQCYT2FOCspeed521\LQ_Foc\Driver
+[2] = D:\桌面\LQCYT2FOCspeed521\LQ_Foc\Foc
+[3] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj
+[4] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\adc_1156576016067624573.dir
+[5] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\canfd_10233433437108052004.dir
+[6] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\cpu_889128160371034900.dir
+[7] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\crypto_16086985470715705885.dir
+[8] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\cxpi_2444393533405624800.dir
+[9] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\dma_4155879149181253644.dir
+[10] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\evtgen_334823483382997616.dir
+[11] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\flash_10771900796023901406.dir
+[12] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\flash_2118235965851946798.dir
+[13] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\gpio_7767138475947869699.dir
+[14] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\ipc_10127663802532944517.dir
+[15] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lin_8200394899258153020.dir
+[16] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_driver_9640745905842905491.dir
+[17] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lq_foc_16396062323989875141.dir
+[18] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\lvd_6956398666230766099.dir
+[19] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\mcwdt_1345752545237883416.dir
+[20] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\mpu_18232046351963915028.dir
+[21] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\prot_12064970501132512912.dir
+[22] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\rev_a_3149401780912056222.dir
+[23] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\rev_a_6382579372787222559.dir
+[24] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\scb_15977949093504369079.dir
+[25] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\semihosting_12082109071974072162.dir
+[26] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\smartio_7086124066709229425.dir
+[27] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\srom_4398536432118695858.dir
+[28] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\startup_18000311003899089109.dir
+[29] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sw_timer_8738516842358506273.dir
+[30] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysclk_13813994980502423378.dir
+[31] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysflt_8397175726863736672.dir
+[32] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysint_9887598671781806691.dir
+[33] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syslib_9257125598890002547.dir
+[34] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syspm_12106361516953655693.dir
+[35] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysreset_16093452661247008466.dir
+[36] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\sysrtc_12671704776804296374.dir
+[37] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\systick_9027353831800503133.dir
+[38] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\syswdt_7847643897677045957.dir
+[39] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\tcpwm_17404376965914126457.dir
+[40] = D:\桌面\LQCYT2FOCspeed521\cm4_mc\debug\Obj\trigmux_13069766844612980316.dir
+[41] = dl7M_tln.a
+[42] = m7M_tls.a
+[43] = rt7M_tl.a
+[44] = shb_l.a
+
+  33'538 bytes of readonly  code memory
+   2'088 bytes of readonly  data memory
+  34'118 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
